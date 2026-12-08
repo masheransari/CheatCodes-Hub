@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08.expansion-28games-keep-gta6-61",
+  "dataVersion": "2026.12.08.expansion-28games-keep-gta6-61-original-art-v2",
   "catalogPath": "catalog.json",
   "sourcesPath": "sources.json",
   "gameFiles": {
@@ -37,8 +37,8 @@
   "contentStatus": "research_only_no_device_testing",
   "files": {
     "catalog.json": {
-      "sha256": "58ad12dc6b892c6d8e24a5d017161b5af3c0e339fd7610ef07f88dfd84c2e181",
-      "bytes": 26140
+      "sha256": "a1afaed86b626db95357dcebdda2c711eb59dd8afe2adcf4ce3f21aae27fc459",
+      "bytes": 30312
     },
     "sources.json": {
       "sha256": "adbf6703c9886758cdf6cd8ec3a77390db42f70d33fdd4845be1ea508d24ea6b",

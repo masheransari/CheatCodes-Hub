@@ -67,164 +67,164 @@
       "rightsStatus": "review_before_release"
     },
     "sims-4": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/sims-4/icon.webp",
+      "coverLocal": "assets/games/sims-4/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-4/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-4/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "age-of-empires-ii-de": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/age-of-empires-ii-de/icon.webp",
+      "coverLocal": "assets/games/age-of-empires-ii-de/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/age-of-empires-ii-de/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/age-of-empires-ii-de/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "age-of-mythology-retold": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/age-of-mythology-retold/icon.webp",
+      "coverLocal": "assets/games/age-of-mythology-retold/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/age-of-mythology-retold/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/age-of-mythology-retold/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "warcraft-iii": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/warcraft-iii/icon.webp",
+      "coverLocal": "assets/games/warcraft-iii/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/warcraft-iii/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/warcraft-iii/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "starcraft": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/starcraft/icon.webp",
+      "coverLocal": "assets/games/starcraft/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/starcraft/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/starcraft/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "red-dead-redemption": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/red-dead-redemption/icon.webp",
+      "coverLocal": "assets/games/red-dead-redemption/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/red-dead-redemption/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/red-dead-redemption/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "undead-nightmare": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/undead-nightmare/icon.webp",
+      "coverLocal": "assets/games/undead-nightmare/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/undead-nightmare/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/undead-nightmare/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "gta-liberty-city-stories": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/gta-liberty-city-stories/icon.webp",
+      "coverLocal": "assets/games/gta-liberty-city-stories/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-liberty-city-stories/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-liberty-city-stories/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "gta-vice-city-stories": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/gta-vice-city-stories/icon.webp",
+      "coverLocal": "assets/games/gta-vice-city-stories/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-vice-city-stories/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-vice-city-stories/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "gta-chinatown-wars": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/gta-chinatown-wars/icon.webp",
+      "coverLocal": "assets/games/gta-chinatown-wars/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-chinatown-wars/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/gta-chinatown-wars/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "doom-1993": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/doom-1993/icon.webp",
+      "coverLocal": "assets/games/doom-1993/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-1993/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-1993/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "doom-ii": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/doom-ii/icon.webp",
+      "coverLocal": "assets/games/doom-ii/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-ii/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-ii/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "skyrim": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/skyrim/icon.webp",
+      "coverLocal": "assets/games/skyrim/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/skyrim/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/skyrim/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "fallout-4": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/fallout-4/icon.webp",
+      "coverLocal": "assets/games/fallout-4/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/fallout-4/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/fallout-4/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "sims-2-legacy": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/sims-2-legacy/icon.webp",
+      "coverLocal": "assets/games/sims-2-legacy/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-2-legacy/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-2-legacy/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "sims-3": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/sims-3/icon.webp",
+      "coverLocal": "assets/games/sims-3/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-3/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/sims-3/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "saints-row-2": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/saints-row-2/icon.webp",
+      "coverLocal": "assets/games/saints-row-2/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-2/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-2/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "saints-row-the-third": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/saints-row-the-third/icon.webp",
+      "coverLocal": "assets/games/saints-row-the-third/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-the-third/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-the-third/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "saints-row-iv": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/saints-row-iv/icon.webp",
+      "coverLocal": "assets/games/saints-row-iv/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-iv/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/saints-row-iv/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     },
     "doom-3": {
-      "iconLocal": "assets/games/reference/icon.webp",
-      "coverLocal": "assets/games/reference/cover.webp",
-      "iconUrl": null,
-      "coverImageUrl": null,
-      "source": "original_neutral_art",
-      "rightsStatus": "original_generic_art"
+      "iconLocal": "assets/games/doom-3/icon.webp",
+      "coverLocal": "assets/games/doom-3/cover.webp",
+      "iconUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-3/icon.webp",
+      "coverImageUrl": "https://masheransari.github.io/CheatCodes-Hub/assets/games/doom-3/cover.webp",
+      "source": "generated_original",
+      "rightsStatus": "review_before_release"
     }
   }
 }
