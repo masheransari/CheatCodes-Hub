@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gta-chinatown-wars",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "gta-chinatown-wars-collect-10-000",
+      "title": "Collect $10,000",
+      "description": "Collect $10,000.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "CASHIN",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-restore-health",
+      "title": "Restore health",
+      "description": "Restore health.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "LIFEUP",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-restore-armor",
+      "title": "Restore armor",
+      "description": "Restore armor.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "SHELLY",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L, L, R, B, B, A, A, R",
+          "platformIds": [
+            "ds"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-add-a-wanted-star",
+      "title": "Add a wanted star",
+      "description": "Add a wanted star.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "COPIN",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L, L, R, Y, Y, X, X, R",
+          "platformIds": [
+            "ds"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-remove-a-wanted-star",
+      "title": "Remove a wanted star",
+      "description": "Remove a wanted star.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "COPOUT",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, X, X, Y, Y, R, L, L",
+          "platformIds": [
+            "ds"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-toggle-explosive-desert-eagle-ammunition",
+      "title": "Toggle explosive Desert Eagle ammunition",
+      "description": "Toggle explosive Desert Eagle ammunition.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "BOOMCAN",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-move-time-forward-one-hour",
+      "title": "Move time forward one hour",
+      "description": "Move time forward one hour.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "JUMPHR",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-move-time-forward-six-hours",
+      "title": "Move time forward six hours",
+      "description": "Move time forward six hours.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "JUMPHRS",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-move-time-forward-one-day",
+      "title": "Move time forward one day",
+      "description": "Move time forward one day.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "JUMPDAY",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-freeze-the-clock",
+      "title": "Freeze the clock",
+      "description": "Freeze the clock.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "NOTIME",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-change-to-stormy-weather",
+      "title": "Change to stormy weather",
+      "description": "Change to stormy weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "TEMPEST",
+          "platformIds": [
+            "android",
+            "ios"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    },
+    {
+      "id": "gta-chinatown-wars-refill-health-and-armor",
+      "title": "Refill health and armor",
+      "description": "Refill health and armor.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-cw-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, L, R, A, A, B, B, R",
+          "platformIds": [
+            "ds"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Mobile: spell the phrase on the Mission Replay Board in a safehouse. DS: press the buttons in sequence during gameplay."
+    }
+  ]
+}

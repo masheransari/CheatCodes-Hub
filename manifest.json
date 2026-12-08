@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08.gta6-61-published",
+  "dataVersion": "2026.12.08.expansion-28games-keep-gta6-61",
   "catalogPath": "catalog.json",
   "sourcesPath": "sources.json",
   "gameFiles": {
@@ -11,50 +11,150 @@
     "gta-v": "games/gta-v.json",
     "gta-vi": "games/gta-vi.json",
     "rdr2": "games/rdr2.json",
-    "minecraft": "games/minecraft.json"
+    "minecraft": "games/minecraft.json",
+    "sims-4": "games/sims-4.json",
+    "age-of-empires-ii-de": "games/age-of-empires-ii-de.json",
+    "age-of-mythology-retold": "games/age-of-mythology-retold.json",
+    "warcraft-iii": "games/warcraft-iii.json",
+    "starcraft": "games/starcraft.json",
+    "red-dead-redemption": "games/red-dead-redemption.json",
+    "undead-nightmare": "games/undead-nightmare.json",
+    "gta-liberty-city-stories": "games/gta-liberty-city-stories.json",
+    "gta-vice-city-stories": "games/gta-vice-city-stories.json",
+    "gta-chinatown-wars": "games/gta-chinatown-wars.json",
+    "doom-1993": "games/doom-1993.json",
+    "doom-ii": "games/doom-ii.json",
+    "skyrim": "games/skyrim.json",
+    "fallout-4": "games/fallout-4.json",
+    "sims-2-legacy": "games/sims-2-legacy.json",
+    "sims-3": "games/sims-3.json",
+    "saints-row-2": "games/saints-row-2.json",
+    "saints-row-the-third": "games/saints-row-the-third.json",
+    "saints-row-iv": "games/saints-row-iv.json",
+    "doom-3": "games/doom-3.json"
   },
   "updateStrategy": "cache_first_background_revalidate",
   "contentStatus": "research_only_no_device_testing",
   "files": {
     "catalog.json": {
-      "sha256": "5cb8817ec4961aee33ee4f697dcfe31a4ba560fe18d0313ef7728986ca519387",
-      "bytes": 7738
+      "sha256": "58ad12dc6b892c6d8e24a5d017161b5af3c0e339fd7610ef07f88dfd84c2e181",
+      "bytes": 26140
     },
     "sources.json": {
-      "sha256": "6309184143bd435a1959c2b69a998ea61effdcc751338e7ef6ef3aa0ae8108b3",
-      "bytes": 9093
+      "sha256": "adbf6703c9886758cdf6cd8ec3a77390db42f70d33fdd4845be1ea508d24ea6b",
+      "bytes": 26701
     },
-    "games/rdr2.json": {
-      "sha256": "bf346b76bf73edb0644697b8c41da22e2daa6bc3fc65e79dd47191933a8fd4b8",
-      "bytes": 2936
-    },
-    "games/gta-v.json": {
-      "sha256": "ffeec119f8a19185d345547d7eb81d6ebe57708d018d203796edb04d63057db0",
-      "bytes": 53173
-    },
-    "games/minecraft.json": {
-      "sha256": "847bac0987fb3d3e395ad4c10c434ced5903cb70c731213b04e3b2fda8521361",
-      "bytes": 2087
+    "games/gta-iii.json": {
+      "sha256": "9704916d2b448ed5f37ef2483218332e7f40f4f62f0e8f3cae6a1018a06fd292",
+      "bytes": 32916
     },
     "games/gta-vice-city.json": {
-      "sha256": "c7ddfa0dedb726ef432663914bc5a3fa11ae65eef7865fb77a165bf38b79dacc",
-      "bytes": 7887
+      "sha256": "f7b2020dcc478b114942a9ffd2b1f7378d2e1a8b0a4ba2862e9cfaff55b8b5e3",
+      "bytes": 56738
+    },
+    "games/gta-san-andreas.json": {
+      "sha256": "16d6318c5460b8ae6890f5ce779028e3f616aa102be61c5cd93353d3100f335e",
+      "bytes": 166605
     },
     "games/gta-iv.json": {
-      "sha256": "ab926141f0fe2baa2d751c213b853e3dea462ad25264531fec007ac0640029b2",
-      "bytes": 5074
+      "sha256": "8b4e887cb387b0ded6f6f14df758284267fcaa9c0431ef032ee87532dbfb0024",
+      "bytes": 41105
+    },
+    "games/gta-v.json": {
+      "sha256": "4c5069270c63030e526745a138d6b1bc7f557f9b5e6b1b9d531bf7a02bdb546c",
+      "bytes": 73085
     },
     "games/gta-vi.json": {
       "sha256": "f9f175cd076437ba36606dc789d0c9c0a2ddcee8f8b6245d419bf7ae2d11b029",
       "bytes": 63780
     },
-    "games/gta-san-andreas.json": {
-      "sha256": "f43013e2785abfc7752afa024138e01e344a101d9b07395c408d6ea4d65bec1e",
-      "bytes": 8346
+    "games/rdr2.json": {
+      "sha256": "92bf6c85217df5687b718ec004bdcaa239a841d4e2865a3623fbe8a5dfae7380",
+      "bytes": 44901
     },
-    "games/gta-iii.json": {
-      "sha256": "692d3c54786c18cd0d55f680cb40ce92fee5bb2be98e1d98edaaaeb8aebb6a42",
-      "bytes": 7578
+    "games/minecraft.json": {
+      "sha256": "4fa652aad0f3120a5857cfc3fd53b5fa93f2738d1fa559a07ca324e9c9d1da28",
+      "bytes": 13878
+    },
+    "games/sims-4.json": {
+      "sha256": "075f3ede0f719868f0ccf923715aaa29ad241be31ded2984f19179a4821af64a",
+      "bytes": 7475
+    },
+    "games/age-of-empires-ii-de.json": {
+      "sha256": "fbbc302c16a5de5ef221c9207a547955dbc35e8137b060943d070e5c04d7f11a",
+      "bytes": 16443
+    },
+    "games/age-of-mythology-retold.json": {
+      "sha256": "bdb16a0241a4cdf17aecead46a5203c28de11c3a8e710c048b2473881eb769fb",
+      "bytes": 21244
+    },
+    "games/warcraft-iii.json": {
+      "sha256": "ca0e3cd04043767c7e3595555e536acb538d3936ff8711723f6fe65270072302",
+      "bytes": 12579
+    },
+    "games/starcraft.json": {
+      "sha256": "1575378ffe6798877815804a94708c346515967d4079db6bb6413b04489fe624",
+      "bytes": 14361
+    },
+    "games/red-dead-redemption.json": {
+      "sha256": "d217a7647b6b2fb4170a5eae9c46a089fc47f6611efb1542f7562a8f68e04494",
+      "bytes": 21689
+    },
+    "games/undead-nightmare.json": {
+      "sha256": "0ab772d41c4a3c67bf308615939a272798844e3d5ebad33bdc44c7975687a99c",
+      "bytes": 9505
+    },
+    "games/gta-liberty-city-stories.json": {
+      "sha256": "1815b8deac253191697252cc9f6a464852e451a5775858d8054ae24abc9ad9fc",
+      "bytes": 12126
+    },
+    "games/gta-vice-city-stories.json": {
+      "sha256": "f5cf7db1a654d9b12e60096006bf80065a16e6481cabffc52b6f9e725f24a843",
+      "bytes": 28764
+    },
+    "games/gta-chinatown-wars.json": {
+      "sha256": "d2a56a50601f878dac1fd15405871dbf6b86bf558b99520abc633e81cf4a86af",
+      "bytes": 11367
+    },
+    "games/doom-1993.json": {
+      "sha256": "e372ed09a34c4e5cf8f64f9a6f3679a27a706540f645b8684297db1a9b4cd149",
+      "bytes": 10602
+    },
+    "games/doom-ii.json": {
+      "sha256": "703f590b4edc48364b7f9d99df7b8b59e358b1c49519f58c8f71cbf8119e252a",
+      "bytes": 10574
+    },
+    "games/skyrim.json": {
+      "sha256": "55778cab96594d42f89dc9565f7ad695446bdce70fc86d66157e0459762db3b2",
+      "bytes": 5029
+    },
+    "games/fallout-4.json": {
+      "sha256": "ee8919d0e3619ac6feae13553a2061bd099731084e2de23f802c3bd13fadeccf",
+      "bytes": 5032
+    },
+    "games/sims-2-legacy.json": {
+      "sha256": "caa12b3042c67c4ef423b24f3f441c47aeefa81cff8aff511c3bb9c4d2016af2",
+      "bytes": 2575
+    },
+    "games/sims-3.json": {
+      "sha256": "72992e87c68ce7c9d1a755de8ad4f346f493273fc6dfcbb0c048c8f4039331df",
+      "bytes": 4250
+    },
+    "games/saints-row-2.json": {
+      "sha256": "50398c884ad204c8dcf69c7d281de0d75d6afb397d1c76b5baa9ff189277648a",
+      "bytes": 8045
+    },
+    "games/saints-row-the-third.json": {
+      "sha256": "b8813a3f07392902a0c046e5f672f8da890e1ae9b94246cd5c39f1b9b33ddda5",
+      "bytes": 4993
+    },
+    "games/saints-row-iv.json": {
+      "sha256": "6538e17109dc46f2ab3c91a1919dde2b44fc0f36371e64144a4030fda866b350",
+      "bytes": 3702
+    },
+    "games/doom-3.json": {
+      "sha256": "503e80d15cee1d9b245b3e6baf98fe82197c9c300b56f1994f13a7316372d2ab",
+      "bytes": 2614
     }
   }
 }

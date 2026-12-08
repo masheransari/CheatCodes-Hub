@@ -1,93 +1,421 @@
 {
   "schemaVersion": 1,
   "gameId": "minecraft",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_sample_not_complete",
   "completeness": "partial",
   "cheats": [
     {
       "id": "minecraft-gamemode",
-      "title": "Change game mode",
-      "description": "Activates change game mode.",
+      "title": "Set Creative mode",
+      "description": "Set Creative mode.",
       "category": "world",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "mc",
-          "mc2"
-        ]
+          "mc2",
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
           "method": "command",
           "value": "/gamemode creative",
           "platformIds": [
-            "pc"
+            "pc",
+            "mac",
+            "linux"
           ],
           "editionIds": [
             "java"
-          ]
+          ],
+          "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission."
+        },
+        {
+          "method": "command",
+          "value": "/gamemode creative",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game chat or command interface. Java requires commands enabled or sufficient operator permissions. Bedrock requires cheats and operator permissions.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
     },
     {
       "id": "minecraft-time",
       "title": "Set daytime",
-      "description": "Activates set daytime.",
+      "description": "Set daytime.",
       "category": "world",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "mc",
-          "mc2"
-        ]
+          "mc2",
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
           "method": "command",
           "value": "/time set day",
           "platformIds": [
-            "pc"
+            "pc",
+            "mac",
+            "linux"
           ],
           "editionIds": [
             "java"
-          ]
+          ],
+          "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission."
+        },
+        {
+          "method": "command",
+          "value": "/time set day",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game chat or command interface. Java requires commands enabled or sufficient operator permissions. Bedrock requires cheats and operator permissions.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
     },
     {
       "id": "minecraft-weather",
       "title": "Set clear weather",
-      "description": "Activates set clear weather.",
-      "category": "world",
+      "description": "Set clear weather.",
+      "category": "weather",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "mc",
-          "mc2"
-        ]
+          "mc2",
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
           "method": "command",
           "value": "/weather clear",
           "platformIds": [
-            "pc"
+            "pc",
+            "mac",
+            "linux"
           ],
           "editionIds": [
             "java"
-          ]
+          ],
+          "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission."
+        },
+        {
+          "method": "command",
+          "value": "/weather clear",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game chat or command interface. Java requires commands enabled or sufficient operator permissions. Bedrock requires cheats and operator permissions.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-set-survival-mode",
+      "title": "Set Survival mode",
+      "description": "Set Survival mode.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/gamemode survival",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-set-adventure-mode",
+      "title": "Set Adventure mode",
+      "description": "Set Adventure mode.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/gamemode adventure",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-set-spectator-mode",
+      "title": "Set Spectator mode",
+      "description": "Set Spectator mode.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/gamemode spectator",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-set-midnight",
+      "title": "Set midnight",
+      "description": "Set midnight.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/time set midnight",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-set-rain",
+      "title": "Set rain",
+      "description": "Set rain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-list",
+          "exp-mc-ms-permissions",
+          "exp-mc-ms-examples"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/weather rain",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
+    },
+    {
+      "id": "minecraft-keep-inventory-on-death",
+      "title": "Keep inventory on death",
+      "description": "Keep inventory on death.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-mc-ms-gamerule"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "/gamerule keepinventory true",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one",
+            "xbox-series",
+            "android",
+            "ios",
+            "switch"
+          ],
+          "editionIds": [
+            "bedrock"
+          ],
+          "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "warnings": [
+        "Turning on cheats disables Bedrock achievements for the world. Java and Bedrock commands have edition-specific syntax."
+      ]
     }
   ]
 }

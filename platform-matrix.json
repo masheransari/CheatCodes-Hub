@@ -1,0 +1,521 @@
+{
+  "platformUniverse": [
+    "3ds",
+    "android",
+    "ds",
+    "gamecube",
+    "ios",
+    "linux",
+    "mac",
+    "n64",
+    "nes",
+    "pc",
+    "ps-vita",
+    "ps1",
+    "ps2",
+    "ps3",
+    "ps4",
+    "ps5",
+    "psp",
+    "snes",
+    "switch",
+    "switch-2",
+    "wii",
+    "wii-u",
+    "xbox-360",
+    "xbox-one",
+    "xbox-original",
+    "xbox-series"
+  ],
+  "unlistedCell": "Unknown unless explicitly established unavailable; use the notes for known exceptions.",
+  "games": {
+    "gta-iii": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 23
+      },
+      "ps2": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 7
+      },
+      "xbox-original": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps4": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps5": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 19
+      },
+      "xbox-series": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 19
+      },
+      "switch": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "android": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ios": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "gta-vice-city": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 51
+      },
+      "ps2": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "xbox-original": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps4": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps5": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 12
+      },
+      "xbox-series": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 12
+      },
+      "switch": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "android": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ios": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "gta-san-andreas": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 164
+      },
+      "ps2": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 54
+      },
+      "xbox-original": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps4": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 52
+      },
+      "ps5": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 52
+      },
+      "switch": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 52
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 56
+      },
+      "xbox-series": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 56
+      },
+      "android": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ios": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "gta-iv": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 62
+      },
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 31
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 31
+      }
+    },
+    "gta-v": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 71
+      },
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 31
+      },
+      "ps4": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 67
+      },
+      "ps5": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 67
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 31
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 67
+      },
+      "xbox-series": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 67
+      }
+    },
+    "gta-vi": {
+      "ps5": {
+        "status": "reports_held_separately",
+        "inputAssignments": 0
+      },
+      "xbox-series": {
+        "status": "reports_held_separately",
+        "inputAssignments": 0
+      }
+    },
+    "rdr2": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 37
+      },
+      "ps4": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 37
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 37
+      }
+    },
+    "minecraft": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 12
+      },
+      "ps4": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "ps5": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "xbox-series": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "android": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "ios": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "switch": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "mac": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 3
+      },
+      "linux": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 3
+      }
+    },
+    "sims-4": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "mac": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "ps4": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "xbox-one": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      }
+    },
+    "age-of-empires-ii-de": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 18
+      },
+      "xbox-one": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "xbox-series": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps5": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "age-of-mythology-retold": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 26
+      },
+      "xbox-series": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps5": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "warcraft-iii": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 15
+      },
+      "mac": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "starcraft": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 16
+      },
+      "mac": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "red-dead-redemption": {
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 21
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 21
+      },
+      "pc": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps4": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "switch": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "undead-nightmare": {
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 9
+      },
+      "pc": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ps4": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "switch": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "gta-liberty-city-stories": {
+      "psp": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 10
+      },
+      "ps2": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 10
+      },
+      "android": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "ios": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "gta-vice-city-stories": {
+      "psp": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 24
+      },
+      "ps2": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 24
+      }
+    },
+    "gta-chinatown-wars": {
+      "ds": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 4
+      },
+      "psp": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "android": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 11
+      },
+      "ios": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 11
+      }
+    },
+    "doom-1993": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 11
+      }
+    },
+    "doom-ii": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 11
+      }
+    },
+    "skyrim": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      }
+    },
+    "fallout-4": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      }
+    },
+    "sims-2-legacy": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 3
+      }
+    },
+    "sims-3": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      },
+      "mac": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "saints-row-2": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 8
+      }
+    },
+    "saints-row-the-third": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      },
+      "ps3": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      },
+      "xbox-360": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 5
+      }
+    },
+    "saints-row-iv": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 4
+      },
+      "ps3": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      },
+      "xbox-360": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    },
+    "doom-3": {
+      "pc": {
+        "status": "guide_or_official_input_available",
+        "inputAssignments": 3
+      },
+      "xbox-original": {
+        "status": "game_available_input_unreviewed",
+        "inputAssignments": 0
+      }
+    }
+  }
+}

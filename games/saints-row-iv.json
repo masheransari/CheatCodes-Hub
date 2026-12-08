@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "gameId": "saints-row-iv",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "saints-row-iv-add-cash",
+      "title": "Add cash",
+      "description": "Add cash.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr4-cheats-co"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "cheese",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the pause menu and use Extras → Cheats → Add Cheat.",
+      "warnings": [
+        "Using cheats can disable autosave and achievement progress."
+      ]
+    },
+    {
+      "id": "saints-row-iv-grant-weapons",
+      "title": "Grant weapons",
+      "description": "Grant weapons.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr4-cheats-co"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "letsrock",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the pause menu and use Extras → Cheats → Add Cheat.",
+      "warnings": [
+        "Using cheats can disable autosave and achievement progress."
+      ]
+    },
+    {
+      "id": "saints-row-iv-enable-unlimited-sprint",
+      "title": "Enable unlimited sprint",
+      "description": "Enable unlimited sprint.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr4-cheats-co"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "runfast",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the pause menu and use Extras → Cheats → Add Cheat.",
+      "warnings": [
+        "Using cheats can disable autosave and achievement progress."
+      ]
+    },
+    {
+      "id": "saints-row-iv-clear-notoriety",
+      "title": "Clear notoriety",
+      "description": "Clear notoriety.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr4-cheats-co"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "goodygoody",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the pause menu and use Extras → Cheats → Add Cheat.",
+      "warnings": [
+        "Using cheats can disable autosave and achievement progress."
+      ]
+    }
+  ]
+}

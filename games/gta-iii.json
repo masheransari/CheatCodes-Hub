@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-iii",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_expanded_not_device_tested",
   "completeness": "partial_platform_expansion",
   "cheats": [
     {
       "id": "gta-iii-health",
       "title": "Restore health",
-      "description": "Activates restore health.",
+      "description": "Restore health.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -28,7 +31,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -40,25 +44,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, RB, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-armor",
       "title": "Restore armor",
-      "description": "Activates restore armor.",
+      "description": "Restore armor.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -68,7 +91,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -80,25 +104,55 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TURTOISE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ],
+          "limitations": "Alternate spelling reported for some original PC versions."
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, LT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-money",
       "title": "Add money",
-      "description": "Activates add money.",
+      "description": "Add money.",
       "category": "money",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -108,7 +162,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -120,25 +175,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, LB, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-weapons",
-      "title": "Get weapons",
-      "description": "Activates get weapons.",
+      "title": "Collect the weapon loadout",
+      "description": "Collect the weapon loadout.",
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -148,7 +222,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -160,25 +235,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, RT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-tank",
-      "title": "Spawn tank",
-      "description": "Activates spawn tank.",
+      "title": "Spawn a Rhino tank",
+      "description": "Spawn a Rhino tank.",
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -188,7 +282,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -200,25 +295,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, B, B, B, B, B, RB, LT, LB, Y, B, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-wanted-clear",
-      "title": "Clear wanted stars",
-      "description": "Activates clear wanted stars.",
+      "title": "Clear police attention",
+      "description": "Clear police attention.",
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -228,7 +342,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -240,25 +355,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, RT, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-wanted-add",
-      "title": "Raise wanted stars",
-      "description": "Activates raise wanted stars.",
+      "title": "Raise police attention",
+      "description": "Raise police attention.",
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
           "gta3_db",
           "gta3_rockstar",
-          "gta3_ps_vandal"
-        ]
+          "gta3_ps_vandal",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -268,7 +402,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -280,23 +415,42 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RT, LB, RT, LEFT, RIGHT, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-iii-explode-cars",
-      "title": "Explode nearby vehicles",
-      "description": "Activates explode nearby vehicles.",
+      "title": "Detonate surrounding vehicles",
+      "description": "Detonate surrounding vehicles.",
       "category": "vehicles",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta3_pc",
-          "gta3_db"
-        ]
+          "gta3_db",
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -306,12 +460,633 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LT, RT, LB, RB, LT, RT, Y, X, B, Y, LT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-cycle-claude-s-outfit",
+      "title": "Cycle Claude’s outfit",
+      "description": "Cycle Claude’s outfit.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ILIKEDRESSINGUP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, DOWN, LEFT, UP, LB, LT, UP, LEFT, DOWN, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-hide-vehicle-bodies",
+      "title": "Hide vehicle bodies",
+      "description": "Hide vehicle bodies.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ANICESETOFWHEELS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
             "classic"
           ]
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-make-cars-lift-off",
+      "title": "Make cars lift off",
+      "description": "Make cars lift off.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CHITTYCHITTYBB",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-improve-car-handling",
+      "title": "Improve car handling",
+      "description": "Improve car handling.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CORNERSLIKEMAD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, LB, RT, LB, LEFT, RB, RB, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-start-a-pedestrian-riot",
+      "title": "Start a pedestrian riot",
+      "description": "Start a pedestrian riot.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ITSALLGOINGMAAAD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, LEFT, UP, A, RB, RT, LT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-make-pedestrians-hostile",
+      "title": "Make pedestrians hostile",
+      "description": "Make pedestrians hostile.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "NOBODYLIKESME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, LEFT, UP, A, RB, RT, LB, LT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-arm-pedestrians",
+      "title": "Arm pedestrians",
+      "description": "Arm pedestrians.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "WEAPONSFORALL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, RB, Y, A, LT, LB, UP, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-slow-the-simulation",
+      "title": "Slow the simulation",
+      "description": "Slow the simulation.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BOOOOORING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, X, RB, RT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-accelerate-the-simulation",
+      "title": "Accelerate the simulation",
+      "description": "Accelerate the simulation.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TIMEFLIESWHENYOU",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, X, LB, LT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-accelerate-the-game-clock",
+      "title": "Accelerate the game clock",
+      "description": "Accelerate the game clock.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MADWEATHER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-switch-to-cloudy-skies",
+      "title": "Switch to cloudy skies",
+      "description": "Switch to cloudy skies.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ILIKESCOTLAND",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, LT, RB, RT, RT, RB, LT, X",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-bring-in-fog",
+      "title": "Bring in fog",
+      "description": "Bring in fog.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PEASOUP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, LT, RB, RT, RT, RB, LT, A",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-start-rain",
+      "title": "Start rain",
+      "description": "Start rain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ILOVESCOTLAND",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, LT, RB, RT, RT, RB, LT, B",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-iii-bring-out-the-sun",
+      "title": "Bring out the sun",
+      "description": "Bring out the sun.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iii-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "SKINCANCERFORME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, LT, RB, RT, RT, RB, LT, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     }
   ]
 }

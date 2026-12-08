@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-vice-city",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_expanded_not_device_tested",
   "completeness": "partial_platform_expansion",
   "cheats": [
     {
       "id": "gta-vice-city-health",
-      "title": "Restore health",
-      "description": "Activates restore health.",
+      "title": "Refill health and fix the occupied vehicle",
+      "description": "Refill health and fix the occupied vehicle.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -28,7 +31,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -40,25 +44,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, B, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-armor",
-      "title": "Restore armor",
-      "description": "Activates restore armor.",
+      "title": "Refill body armor",
+      "description": "Refill body armor.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -68,7 +91,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -80,25 +104,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, A, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-tank",
-      "title": "Spawn Rhino tank",
-      "description": "Activates spawn rhino tank.",
+      "title": "Spawn a Rhino tank",
+      "description": "Spawn a Rhino tank.",
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -108,7 +151,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -120,25 +164,44 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, B, LB, B, B, B, LB, LT, RB, Y, B, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-weapon1",
-      "title": "Weapon set one",
-      "description": "Activates weapon set one.",
+      "title": "Equip weapon bundle one",
+      "description": "Equip weapon bundle one.",
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -148,7 +211,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -160,25 +224,43 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, RT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-weapon2",
-      "title": "Weapon set two",
-      "description": "Activates weapon set two.",
+      "title": "Equip weapon bundle two",
+      "description": "Equip weapon bundle two.",
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -188,7 +270,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -203,22 +286,28 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-weapon3",
-      "title": "Weapon set three",
-      "description": "Activates weapon set three.",
+      "title": "Equip weapon bundle three",
+      "description": "Equip weapon bundle three.",
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -228,7 +317,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -243,22 +333,29 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-wanted-clear",
-      "title": "Clear wanted stars",
-      "description": "Activates clear wanted stars.",
+      "title": "Clear the wanted meter",
+      "description": "Clear the wanted meter.",
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -268,7 +365,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -280,25 +378,43 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RB, B, RT, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-vice-city-wanted-add",
-      "title": "Raise wanted stars",
-      "description": "Activates raise wanted stars.",
+      "title": "Add two wanted stars",
+      "description": "Add two wanted stars.",
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "vc",
           "vc2",
           "vc_ps_gtaplace",
-          "vc_ps_vandal"
-        ]
+          "vc_ps_vandal",
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -308,7 +424,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -323,7 +440,1517 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-display-the-media-attention-meter",
+      "title": "Display the media attention meter",
+      "description": "Display the media attention meter.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CHASESTAT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-bloodring-banger-a",
+      "title": "Spawn Bloodring Banger A",
+      "description": "Spawn Bloodring Banger A.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TRAVELINSTYLE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-bloodring-banger-b",
+      "title": "Spawn Bloodring Banger B",
+      "description": "Spawn Bloodring Banger B.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GETTHEREQUICKLY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-a-golf-cart",
+      "title": "Spawn a golf cart",
+      "description": "Spawn a golf cart.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BETTERTHANWALKING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-hotring-racer-a",
+      "title": "Spawn Hotring Racer A",
+      "description": "Spawn Hotring Racer A.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GETTHEREVERYFASTINDEED",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-hotring-racer-b",
+      "title": "Spawn Hotring Racer B",
+      "description": "Spawn Hotring Racer B.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GETTHEREAMAZINGLYFAST",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-romero-s-hearse",
+      "title": "Spawn Romero’s hearse",
+      "description": "Spawn Romero’s hearse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "THELASTRIDE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-a-sabre-turbo",
+      "title": "Spawn a Sabre Turbo",
+      "description": "Spawn a Sabre Turbo.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GETTHEREFAST",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-detonate-active-vehicles",
+      "title": "Detonate active vehicles",
+      "description": "Detonate active vehicles.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BIGBANG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-improve-grip-and-allow-horn-jumps",
+      "title": "Improve grip and allow horn jumps",
+      "description": "Improve grip and allow horn jumps.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GRIPISEVERYTHING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-drive-over-water",
+      "title": "Drive over water",
+      "description": "Drive over water.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "SEAWAYS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-make-cars-take-flight",
+      "title": "Make cars take flight",
+      "description": "Make cars take flight.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "COMEFLYWITHME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-make-boats-take-flight",
+      "title": "Make boats take flight",
+      "description": "Make boats take flight.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AIRSHIP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-make-traffic-drivers-aggressive",
+      "title": "Make traffic drivers aggressive",
+      "description": "Make traffic drivers aggressive.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MIAMITRAFFIC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-turn-newly-spawned-traffic-black",
+      "title": "Turn newly spawned traffic black",
+      "description": "Turn newly spawned traffic black.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IWANTITPAINTEDBLACK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-turn-newly-spawned-traffic-pink",
+      "title": "Turn newly spawned traffic pink",
+      "description": "Turn newly spawned traffic pink.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AHAIRDRESSERSCAR",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-hold-traffic-signals-on-green",
+      "title": "Hold traffic signals on green",
+      "description": "Hold traffic signals on green.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GREENLIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-attract-female-pedestrian-followers",
+      "title": "Attract female pedestrian followers",
+      "description": "Attract female pedestrian followers.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FANNYMAGNET",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-change-gang-members-to-armed-women",
+      "title": "Change gang members to armed women",
+      "description": "Change gang members to armed women.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CHICKSWITHGUNS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-arm-newly-spawned-pedestrians",
+      "title": "Arm newly spawned pedestrians",
+      "description": "Arm newly spawned pedestrians.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OURGODGIVENRIGHTTOBEARARMS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-turn-pedestrians-against-tommy",
+      "title": "Turn pedestrians against Tommy",
+      "description": "Turn pedestrians against Tommy.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "NOBODYLIKESME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-start-pedestrian-fights",
+      "title": "Start pedestrian fights",
+      "description": "Start pedestrian fights.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FIGHTFIGHTFIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-a-random-pedestrian-model",
+      "title": "Use a random pedestrian model",
+      "description": "Use a random pedestrian model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "STILLLIKEDRESSINGUP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-hilary-king-s-model",
+      "title": "Use Hilary King’s model",
+      "description": "Use Hilary King’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ILOOKLIKEHILARY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-lance-vance-s-model",
+      "title": "Use Lance Vance’s model",
+      "description": "Use Lance Vance’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LOOKLIKELANCE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-ken-rosenberg-s-model",
+      "title": "Use Ken Rosenberg’s model",
+      "description": "Use Ken Rosenberg’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MYSONISALAWYER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-jezz-torrent-s-model",
+      "title": "Use Jezz Torrent’s model",
+      "description": "Use Jezz Torrent’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ROCKANDROLLMAN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-mercedes-cortez-s-model",
+      "title": "Use Mercedes Cortez’s model",
+      "description": "Use Mercedes Cortez’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FOXYLITTLETHING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-phil-cassidy-s-model",
+      "title": "Use Phil Cassidy’s model",
+      "description": "Use Phil Cassidy’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ONEARMEDBANDIT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-ricardo-diaz-s-model",
+      "title": "Use Ricardo Diaz’s model",
+      "description": "Use Ricardo Diaz’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CHEATSHAVEBEENCRACKED",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-use-sonny-forelli-s-model",
+      "title": "Use Sonny Forelli’s model",
+      "description": "Use Sonny Forelli’s model.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IDONTHAVETHEMONEYSONNY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-set-very-sunny-weather",
+      "title": "Set very sunny weather",
+      "description": "Set very sunny weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ALOVELYDAY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-set-lightly-cloudy-weather",
+      "title": "Set lightly cloudy weather",
+      "description": "Set lightly cloudy weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "APLEASANTDAY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-set-overcast-skies",
+      "title": "Set overcast skies",
+      "description": "Set overcast skies.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ABITDRIEG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, X",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-set-foggy-weather",
+      "title": "Set foggy weather",
+      "description": "Set foggy weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CANTSEEATHING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, A",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-set-stormy-weather",
+      "title": "Set stormy weather",
+      "description": "Set stormy weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CATSANDDOGS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, B",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-run-the-clock-faster",
+      "title": "Run the clock faster",
+      "description": "Run the clock faster.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LIFEISPASSINGMEBY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-speed-up-the-action",
+      "title": "Speed up the action",
+      "description": "Speed up the action.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ONSPEED",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, LT, LB, X",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-slow-down-the-action",
+      "title": "Slow down the action",
+      "description": "Slow down the action.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BOOOOOORING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, X, RT, RB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-enable-invulnerability",
+      "title": "Enable invulnerability",
+      "description": "Enable invulnerability.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "YOUCANTLEAVEMEALONE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-enlarge-character-heads",
+      "title": "Enlarge character heads",
+      "description": "Enlarge character heads.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "EXPANDDOME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-a-skimmer-floatplane",
+      "title": "Spawn a Skimmer floatplane",
+      "description": "Spawn a Skimmer floatplane.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FLYINGWAYS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-spawn-a-hunter-attack-helicopter",
+      "title": "Spawn a Hunter attack helicopter",
+      "description": "Spawn a Hunter attack helicopter.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vc-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AMERICAHELICOPTER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     }
   ]
 }

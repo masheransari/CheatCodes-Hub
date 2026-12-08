@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "gameId": "doom-ii",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "doom-ii-enable-god-mode",
+      "title": "Enable god mode",
+      "description": "Enable god mode.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "iddqd",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-equip-weapons-ammunition-armor-and-keys",
+      "title": "Equip weapons, ammunition, armor and keys",
+      "description": "Equip weapons, ammunition, armor and keys.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idkfa",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-equip-weapons-ammunition-and-armor",
+      "title": "Equip weapons, ammunition and armor",
+      "description": "Equip weapons, ammunition and armor.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idfa",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-walk-through-solid-geometry",
+      "title": "Walk through solid geometry",
+      "description": "Walk through solid geometry.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idclip",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-activate-temporary-invulnerability",
+      "title": "Activate temporary invulnerability",
+      "description": "Activate temporary invulnerability.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholdv",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-activate-berserk",
+      "title": "Activate Berserk",
+      "description": "Activate Berserk.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholds",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-activate-partial-invisibility",
+      "title": "Activate partial invisibility",
+      "description": "Activate partial invisibility.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholdi",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-activate-radiation-protection",
+      "title": "Activate radiation protection",
+      "description": "Activate radiation protection.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholdr",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-reveal-the-automap",
+      "title": "Reveal the automap",
+      "description": "Reveal the automap.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholda",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-activate-light-amplification",
+      "title": "Activate light amplification",
+      "description": "Activate light amplification.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "idbeholdl",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    },
+    {
+      "id": "doom-ii-cycle-automap-visibility",
+      "title": "Cycle automap visibility",
+      "description": "Cycle automap visibility.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom-reference"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "iddt",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original-dos"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type during gameplay. For IDDT, open the automap first.",
+      "warnings": [
+        "Most effects are unavailable on Nightmare difficulty. Re-release and source-port mappings vary."
+      ]
+    }
+  ]
+}

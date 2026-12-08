@@ -1,0 +1,6 @@
+PASS: 28 games, 488 sample cheat entries, 82 sources, assets and hashes checked
+PASS: 28 game files, 488 effects, 999 input records, 1692 platform assignments.
+PASS: 82 source IDs, exact evidence-route coverage, 34 templates, 10 staged entries, and 61 segregated GTA VI reports.
+PASS: All manifest byte counts and SHA-256 hashes, catalog relationships, edition IDs, asset paths, and duplicate scoped inputs.
+Scope: structural and provenance validation. No Android app or game-device testing ran.
+PASS: All 138 original cheat IDs retained in active or quarantined data.

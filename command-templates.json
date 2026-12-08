@@ -1,0 +1,822 @@
+{
+  "reviewDate": "2026-12-08",
+  "templates": [
+    {
+      "id": "minecraft-give-an-item-bedrock",
+      "gameId": "minecraft",
+      "title": "Give an item",
+      "syntax": "/give <player> <itemName> [amount] [data] [components]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Target, item ID and optional quantity; Bedrock accepts optional data and components.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-set-mode-bedrock",
+      "gameId": "minecraft",
+      "title": "Set mode",
+      "syntax": "/gamemode <gameMode> [player]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Mode and optional target.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-teleport-to-coordinates-bedrock",
+      "gameId": "minecraft",
+      "title": "Teleport to coordinates",
+      "syntax": "/tp <victim> <destination> [checkForBlocks]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Target and destination coordinates; optional Bedrock collision check.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-apply-an-effect-bedrock",
+      "gameId": "minecraft",
+      "title": "Apply an effect",
+      "syntax": "/effect <player> <effect> [seconds] [amplifier] [hideParticles]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Target, effect ID, duration, amplifier and particle visibility.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-summon-an-entity-bedrock",
+      "gameId": "minecraft",
+      "title": "Summon an entity",
+      "syntax": "/summon <entityType> [spawnPos]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Entity ID and optional coordinates. These are basic forms.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-change-weather-bedrock",
+      "gameId": "minecraft",
+      "title": "Change weather",
+      "syntax": "/weather <clear|rain|thunder> [duration]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Choose one condition. Optional duration is seconds in Bedrock; Java accepts a time argument with unit syntax.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-set-time-bedrock",
+      "gameId": "minecraft",
+      "title": "Set time",
+      "syntax": "/time set <amount>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "A numeric game-time value. Named presets are edition-specific.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-enchant-held-item-bedrock",
+      "gameId": "minecraft",
+      "title": "Enchant held item",
+      "syntax": "/enchant <player> <enchantmentName> [level]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Target with compatible held item, enchantment ID and optional permitted level.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-fill-a-region-bedrock",
+      "gameId": "minecraft",
+      "title": "Fill a region",
+      "syntax": "/fill <from> <to> <tileName>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Two corners and block ID. This is the basic form; volume and block states depend on edition and version.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-locate-a-structure-bedrock",
+      "gameId": "minecraft",
+      "title": "Locate a structure",
+      "syntax": "/locate structure <structure> [useNewChunksOnly]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Structure ID and optional Bedrock flag for new chunks.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-change-a-game-rule-bedrock",
+      "gameId": "minecraft",
+      "title": "Change a game rule",
+      "syntax": "/gamerule <rule> [value]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Rule name and valid Boolean or integer; omit value to read the current setting.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-set-world-spawn-bedrock",
+      "gameId": "minecraft",
+      "title": "Set world spawn",
+      "syntax": "/setworldspawn [spawnPoint]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "ps4",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios",
+        "switch"
+      ],
+      "editionIds": [
+        "bedrock"
+      ],
+      "sourceIds": [
+        "exp-mc-ms-list",
+        "exp-mc-ms-permissions",
+        "exp-mc-ms-examples"
+      ],
+      "activationInstructions": "Open the world’s chat or command screen and submit the slash command. Enable cheats and use an operator-capable account.",
+      "parameters": "Optional coordinates; defaults to current position.",
+      "requiredPermission": "Game Directors / operator, cheats enabled",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "sims-4-set-household-funds-base",
+      "gameId": "sims-4",
+      "title": "Set household funds",
+      "syntax": "Money <amount>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "ps4",
+        "xbox-one"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "sourceIds": [
+        "exp-sims4-ea"
+      ],
+      "activationInstructions": "Open the cheat console with Ctrl+Shift+C on Windows or Mac. On PS4 hold L1+L2+R1+R2. On Xbox One hold LB+LT+RB+RT. Type the command and submit.",
+      "parameters": "Whole-number Simoleon balance.",
+      "requiredPermission": "testingcheats true",
+      "copyAsExecutable": false
+    },
+    {
+      "id": "warcraft-iii-grant-gold-classic",
+      "gameId": "warcraft-iii",
+      "title": "Grant gold",
+      "syntax": "KeyserSoze [amount]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "sourceIds": [
+        "exp-wc-blizzard"
+      ],
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again.",
+      "parameters": "[amount]",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "warcraft-iii-grant-lumber-classic",
+      "gameId": "warcraft-iii",
+      "title": "Grant lumber",
+      "syntax": "LeafitToMe [amount]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "sourceIds": [
+        "exp-wc-blizzard"
+      ],
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again.",
+      "parameters": "[amount]",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "warcraft-iii-grant-gold-and-lumber-classic",
+      "gameId": "warcraft-iii",
+      "title": "Grant gold and lumber",
+      "syntax": "GreedIsGood [amount]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "sourceIds": [
+        "exp-wc-blizzard"
+      ],
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again.",
+      "parameters": "[amount]",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "warcraft-iii-jump-to-a-campaign-level-classic",
+      "gameId": "warcraft-iii",
+      "title": "Jump to a campaign level",
+      "syntax": "Motherland [race] [level]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "sourceIds": [
+        "exp-wc-blizzard"
+      ],
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again.",
+      "parameters": "[race] [level]",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "warcraft-iii-set-an-exact-time-of-day-classic",
+      "gameId": "warcraft-iii",
+      "title": "Set an exact time of day",
+      "syntax": "DayLightSavings [time]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "sourceIds": [
+        "exp-wc-blizzard"
+      ],
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again.",
+      "parameters": "[time]",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "doom-1993-warp-to-level-original-dos",
+      "gameId": "doom-1993",
+      "title": "Warp to level",
+      "syntax": "idclev<episode><map>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-dos"
+      ],
+      "sourceIds": [
+        "exp-doom-reference"
+      ],
+      "activationInstructions": "Type during gameplay.",
+      "parameters": "Original DOOM takes an episode digit and map digit. DOOM II takes a two-digit map number.",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "doom-ii-warp-to-level-original-dos",
+      "gameId": "doom-ii",
+      "title": "Warp to level",
+      "syntax": "idclev<two-digit-map>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-dos"
+      ],
+      "sourceIds": [
+        "exp-doom-reference"
+      ],
+      "activationInstructions": "Type during gameplay.",
+      "parameters": "Original DOOM takes an episode digit and map digit. DOOM II takes a two-digit map number.",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "skyrim-add-an-item-original-pc",
+      "gameId": "skyrim",
+      "title": "Add an item",
+      "syntax": "player.additem <form-id> <quantity>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-pc"
+      ],
+      "sourceIds": [
+        "exp-skyrim-pcg"
+      ],
+      "activationInstructions": "Open the Windows developer console and submit the command.",
+      "parameters": "Existing hexadecimal form ID and positive item count.",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "fallout-4-add-an-item-base",
+      "gameId": "fallout-4",
+      "title": "Add an item",
+      "syntax": "player.additem <form-id> <quantity>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "sourceIds": [
+        "exp-fallout4-pcg"
+      ],
+      "activationInstructions": "Open the Windows developer console and submit the command.",
+      "parameters": "Existing hexadecimal form ID and positive item count.",
+      "requiredPermission": null,
+      "copyAsExecutable": false
+    },
+    {
+      "id": "minecraft-change-a-game-rule-java",
+      "gameId": "minecraft",
+      "title": "Change a game rule",
+      "syntax": "/gamerule <rule> [value]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-gamerule"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Java rule identifier and matching value. Java 1.21.11 introduced namespaced snake_case rule IDs. Older versions use legacy spellings.",
+      "requiredPermission": "Permission level 2 / cheats enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-give-an-item-java",
+      "gameId": "minecraft",
+      "title": "Give an item",
+      "syntax": "/give <targets> <item> [count]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-mojang-commands",
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Target, item ID or item component expression, and optional quantity.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-set-mode-java",
+      "gameId": "minecraft",
+      "title": "Set mode",
+      "syntax": "/gamemode <gamemode> [target]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "One valid mode and optional player selector.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-teleport-to-coordinates-java",
+      "gameId": "minecraft",
+      "title": "Teleport to coordinates",
+      "syntax": "/teleport <targets> <location>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Target selector and absolute, relative or local coordinates.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-apply-an-effect-java",
+      "gameId": "minecraft",
+      "title": "Apply an effect",
+      "syntax": "/effect give <targets> <effect> [seconds] [amplifier] [hideParticles]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Target, effect ID and optional duration, strength and particle setting.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-summon-an-entity-java",
+      "gameId": "minecraft",
+      "title": "Summon an entity",
+      "syntax": "/summon <entity> [pos]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Entity ID and optional coordinates. Basic form without entity data.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-change-weather-java",
+      "gameId": "minecraft",
+      "title": "Change weather",
+      "syntax": "/weather <clear|rain|thunder> [duration]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Choose one condition and optionally specify time using supported units.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-set-time-java",
+      "gameId": "minecraft",
+      "title": "Set time",
+      "syntax": "/time set <time>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Provide a valid duration or use the day, noon, night or midnight preset.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-enchant-held-item-java",
+      "gameId": "minecraft",
+      "title": "Enchant held item",
+      "syntax": "/enchant <targets> <enchantment> [level]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Player with a compatible item in hand, enchantment ID, and optional level.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-fill-a-region-java",
+      "gameId": "minecraft",
+      "title": "Fill a region",
+      "syntax": "/fill <from> <to> <block>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Two corners and a block ID. Basic form without optional fill modes.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-locate-a-structure-java",
+      "gameId": "minecraft",
+      "title": "Locate a structure",
+      "syntax": "/locate structure <structure>",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-mojang-commands",
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Namespaced structure ID or structure tag.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    },
+    {
+      "id": "minecraft-set-world-spawn-java",
+      "gameId": "minecraft",
+      "title": "Set world spawn",
+      "syntax": "/setworldspawn [pos]",
+      "inputKind": "command_template",
+      "platformIds": [
+        "pc",
+        "mac",
+        "linux"
+      ],
+      "editionIds": [
+        "java"
+      ],
+      "sourceIds": [
+        "exp-mc-java-index"
+      ],
+      "activationInstructions": "Open Java Edition chat and submit the slash command. Enable commands for the world or use an operator with sufficient permission.",
+      "parameters": "Coordinates. Omit them to use the current position.",
+      "requiredPermission": "Permission level 2 / commands enabled",
+      "copyAsExecutable": false,
+      "versionScope": "Modern Java syntax. Consult the target version’s in-game suggestions and the cited command documentation."
+    }
+  ]
+}

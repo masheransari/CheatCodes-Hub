@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "gameId": "fallout-4",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "fallout-4-toggle-god-mode",
+      "title": "Toggle god mode",
+      "description": "Toggle god mode.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-fallout4-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "tgm",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the Windows developer console with the tilde key or localized equivalent, type the command and press Enter.",
+      "warnings": [
+        "Keep a separate save. Console commands can disrupt quests or place the player in a test cell."
+      ]
+    },
+    {
+      "id": "fallout-4-toggle-collision",
+      "title": "Toggle collision",
+      "description": "Toggle collision.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-fallout4-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "tcl",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the Windows developer console with the tilde key or localized equivalent, type the command and press Enter.",
+      "warnings": [
+        "Keep a separate save. Console commands can disrupt quests or place the player in a test cell."
+      ]
+    },
+    {
+      "id": "fallout-4-toggle-the-free-camera",
+      "title": "Toggle the free camera",
+      "description": "Toggle the free camera.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-fallout4-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "tfc",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the Windows developer console with the tilde key or localized equivalent, type the command and press Enter.",
+      "warnings": [
+        "Keep a separate save. Console commands can disrupt quests or place the player in a test cell."
+      ]
+    },
+    {
+      "id": "fallout-4-reveal-map-markers",
+      "title": "Reveal map markers",
+      "description": "Reveal map markers.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-fallout4-console-guide"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "tmm 1",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the Windows developer console with the tilde key or localized equivalent, type the command and press Enter.",
+      "warnings": [
+        "Keep a separate save. Console commands can disrupt quests or place the player in a test cell."
+      ]
+    },
+    {
+      "id": "fallout-4-travel-to-the-developer-test-cell",
+      "title": "Travel to the developer test cell",
+      "description": "Travel to the developer test cell.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-fallout4-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "coc qasmoke",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the Windows developer console with the tilde key or localized equivalent, type the command and press Enter.",
+      "warnings": [
+        "Keep a separate save. Console commands can disrupt quests or place the player in a test cell."
+      ]
+    }
+  ]
+}

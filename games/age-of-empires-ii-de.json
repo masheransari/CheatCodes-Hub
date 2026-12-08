@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "gameId": "age-of-empires-ii-de",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "age-of-empires-ii-de-collect-10-000-gold",
+      "title": "Collect 10,000 gold",
+      "description": "Collect 10,000 gold.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "robin hood",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-collect-10-000-wood",
+      "title": "Collect 10,000 wood",
+      "description": "Collect 10,000 wood.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "lumberjack",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-collect-10-000-stone",
+      "title": "Collect 10,000 stone",
+      "description": "Collect 10,000 stone.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "rock on",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-the-cobra-car",
+      "title": "Spawn the Cobra Car",
+      "description": "Spawn the Cobra Car.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "how do you turn this on",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-a-saboteur",
+      "title": "Spawn a Saboteur",
+      "description": "Spawn a Saboteur.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "to smithereens",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-the-high-damage-monkey",
+      "title": "Spawn the high-damage monkey",
+      "description": "Spawn the high-damage monkey.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "furious the monkey boy",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-a-vmdl-scout",
+      "title": "Spawn a VMDL scout",
+      "description": "Spawn a VMDL scout.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "i love the monkey head",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-alfred-the-alpaca",
+      "title": "Spawn Alfred the Alpaca",
+      "description": "Spawn Alfred the Alpaca.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "alpaca simulator",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-spawn-photon-man-at-the-town-center",
+      "title": "Spawn Photon Man at the Town Center",
+      "description": "Spawn Photon Man at the Town Center.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "photon man",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-summon-sharkatzor",
+      "title": "Summon Sharkatzor",
+      "description": "Summon Sharkatzor.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "catzor",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-turn-villagers-into-monks",
+      "title": "Turn villagers into monks",
+      "description": "Turn villagers into monks.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "flemish reformation",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-turn-infantry-into-elite-teutonic-knights",
+      "title": "Turn infantry into Elite Teutonic Knights",
+      "description": "Turn infantry into Elite Teutonic Knights.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "put on your capes",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-speed-up-building-and-gathering",
+      "title": "Speed up building and gathering",
+      "description": "Speed up building and gathering.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "aegis",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-reveal-the-terrain",
+      "title": "Reveal the terrain",
+      "description": "Reveal the terrain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "marco",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-turn-off-fog-of-war",
+      "title": "Turn off fog of war",
+      "description": "Turn off fog of war.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "polo",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-win-the-match",
+      "title": "Win the match",
+      "description": "Win the match.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "i r winner",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-eliminate-your-own-side",
+      "title": "Eliminate your own side",
+      "description": "Eliminate your own side.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "wimpywimpywimpy",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    },
+    {
+      "id": "age-of-empires-ii-de-eliminate-opponents",
+      "title": "Eliminate opponents",
+      "description": "Eliminate opponents.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aoe-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "black death",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open match chat with Enter, type the phrase and submit in single-player.",
+      "warnings": [
+        "Cheats disable achievements for the match."
+      ]
+    }
+  ]
+}

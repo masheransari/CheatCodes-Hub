@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 1,
+  "gameId": "age-of-mythology-retold",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "age-of-mythology-retold-collect-1-000-gold",
+      "title": "Collect 1,000 gold",
+      "description": "Collect 1,000 gold.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ATM OF EREBUS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-collect-1-000-wood",
+      "title": "Collect 1,000 wood",
+      "description": "Collect 1,000 wood.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TROJAN HORSE FOR SALE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-collect-1-000-food",
+      "title": "Collect 1,000 food",
+      "description": "Collect 1,000 food.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "JUNK FOOD NIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-fatten-herd-animals",
+      "title": "Fatten herd animals",
+      "description": "Fatten herd animals.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ENGINEERED GRAIN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-gain-10-000-of-each-resource",
+      "title": "Gain 10,000 of each resource",
+      "description": "Gain 10,000 of each resource.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "STONKS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-a-football-and-a-mountain-giant",
+      "title": "Spawn a football and a Mountain Giant",
+      "description": "Spawn a football and a Mountain Giant.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FOOTY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-summon-osiris",
+      "title": "Summon Osiris",
+      "description": "Summon Osiris.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PIECE CARTS?",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-summon-kronos",
+      "title": "Summon Kronos",
+      "description": "Summon Kronos.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "KRO NO!",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-summon-prometheus",
+      "title": "Summon Prometheus",
+      "description": "Summon Prometheus.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BIG PROMO",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-summon-gaia",
+      "title": "Summon Gaia",
+      "description": "Summon Gaia.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MOTHER NATURE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-a-flying-hippo",
+      "title": "Spawn a flying hippo",
+      "description": "Spawn a flying hippo.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "WUV WOO",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-a-forkboy",
+      "title": "Spawn a Forkboy",
+      "description": "Spawn a Forkboy.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TINES OF POWER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-a-lazer-bear",
+      "title": "Spawn a Lazer Bear",
+      "description": "Spawn a Lazer Bear.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "O CANADA",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-bella-the-superdog",
+      "title": "Spawn Bella the Superdog",
+      "description": "Spawn Bella the Superdog.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BARKBARKBARKBARKBARK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-spawn-a-titan",
+      "title": "Spawn a Titan",
+      "description": "Spawn a Titan.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TITANOMACHY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-shuffle-ownership-of-units",
+      "title": "Shuffle ownership of units",
+      "description": "Shuffle ownership of units.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "TINFOIL HAT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-add-a-charge-to-unlocked-god-powers",
+      "title": "Add a charge to unlocked god powers",
+      "description": "Add a charge to unlocked god powers.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "DIVINE INTERVENTION",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-gain-the-power-to-turn-units-into-goats",
+      "title": "Gain the power to turn units into goats",
+      "description": "Gain the power to turn units into goats.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GOATUNHEIM",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-toggle-full-map-visibility",
+      "title": "Toggle full map visibility",
+      "description": "Toggle full map visibility.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CLEAR SKIES",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-reveal-terrain",
+      "title": "Reveal terrain",
+      "description": "Reveal terrain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LAY OF THE LAND",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-hide-terrain",
+      "title": "Hide terrain",
+      "description": "Hide terrain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "UNCERTAINTY AND DOUBT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-win-the-current-game",
+      "title": "Win the current game",
+      "description": "Win the current game.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "THRILL OF VICTORY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-speed-up-economic-actions-and-production",
+      "title": "Speed up economic actions and production",
+      "description": "Speed up economic actions and production.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "L33T SUPA H4X0R",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-double-game-speed",
+      "title": "Double game speed",
+      "description": "Double game speed.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LETS GO! NOW!",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-reduce-game-speed",
+      "title": "Reduce game speed",
+      "description": "Reduce game speed.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CONSIDER THE INTERNET",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    },
+    {
+      "id": "age-of-mythology-retold-cycle-scene-lighting",
+      "title": "Cycle scene lighting",
+      "description": "Cycle scene lighting.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-aom-ms"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IN DARKEST NIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "retold"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open chat in a solo match. Type the code in uppercase and submit."
+    }
+  ]
+}

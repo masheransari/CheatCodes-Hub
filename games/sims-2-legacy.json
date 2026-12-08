@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "gameId": "sims-2-legacy",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "sims-2-legacy-add-1-000-simoleons",
+      "title": "Add 1,000 Simoleons",
+      "description": "Add 1,000 Simoleons.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims2-ea"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "kaching",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "legacy"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C during gameplay, enter the code, and press Enter."
+    },
+    {
+      "id": "sims-2-legacy-add-50-000-simoleons",
+      "title": "Add 50,000 Simoleons",
+      "description": "Add 50,000 Simoleons.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims2-ea"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "motherlode",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "legacy"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C during gameplay, enter the code, and press Enter."
+    },
+    {
+      "id": "sims-2-legacy-list-known-cheat-commands",
+      "title": "List known cheat commands",
+      "description": "List known cheat commands.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims2-ea"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "help -all",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "legacy"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C during gameplay, enter the code, and press Enter."
+    }
+  ]
+}

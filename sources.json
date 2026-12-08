@@ -1,5 +1,5 @@
 {
-  "reviewDate": "2026-11-22",
+  "reviewDate": "2026-12-08",
   "sources": [
     {
       "id": "gta3_pc",
@@ -252,6 +252,420 @@
       "url": "https://github.com/teekamsuthar/awesome-gta-6",
       "reusePermission": "repository_claims_CC0_verify_per_file",
       "purpose": "Research corroboration; original descriptions written for CheatCodes Hub"
+    },
+    {
+      "id": "exp-rdr2-gr",
+      "title": "Red Dead Redemption 2 cheats | GamesRadar+",
+      "url": "https://www.gamesradar.com/red-dead-redemption-2-cheats/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-iv-sixstars",
+      "title": "GTA IV cheats: every code, checked | SixStarsWanted",
+      "url": "https://sixstarswanted.com/gta4-cheats.html",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-iii-pcg",
+      "title": "GTA 3 – The Definitive Edition cheats for PC | PC Gamer",
+      "url": "https://www.pcgamer.com/gta-3-cheats-pc/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vc-vandal",
+      "title": "GTA Vice City PC Cheats: All 62 Classic & Definitive Codes",
+      "url": "https://vandal.elespanol.com/en/grand-theft-auto-vice-city/grand-theft-auto-vice-city-pc-cheats.html",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sa-pcg",
+      "title": "GTA San Andreas cheats—every vehicle, weapon and stat boost code | PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/san-andreas-cheats/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sims4-ea",
+      "title": "The Sims™ 4 Cheats - Frequently Asked Questions - Electronic Arts",
+      "url": "https://www.ea.com/games/the-sims/the-sims-4/faq/cheats",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-aoe-ms",
+      "title": "Cheat codes for Age of Empires II: Definitive Edition – Age of Empires Support",
+      "url": "https://support.ageofempires.com/hc/en-us/articles/24726304415892-Cheat-codes-for-Age-of-Empires-II-Definitive-Edition",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-wc-blizzard",
+      "title": "Warcraft III - Cheat Codes",
+      "url": "https://classic.battle.net/war3/cheatcodes.shtml",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-aom-ms",
+      "title": "Cheats for Age of Mythology: Retold – Age of Empires Support",
+      "url": "https://support.ageofempires.com/hc/en-us/articles/26890202481300-Cheats-for-Age-of-Mythology-Retold",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-v-gr",
+      "title": "All GTA 5 cheats, codes, and phone numbers | GamesRadar+",
+      "url": "https://www.gamesradar.com/gta-5-cheats/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-v-powerpyx",
+      "title": "GTA V All Cheats List",
+      "url": "https://www.powerpyx.com/gta-v-all-cheats-list/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-ms-list",
+      "title": "Commands Documentation - Commands | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/minecraft/creator/reference/content/commandsreference/examples/commandlist",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-ms-permissions",
+      "title": "Introduction to Commands | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsintroduction?view=minecraft-bedrock-stable",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-ms-examples",
+      "title": "Popular Commands | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/minecraft/creator/documents/commandsnewexecute?view=minecraft-bedrock-stable",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sims2-ea",
+      "title": "The Sims 2: Legacy Collection game control and cheats guide",
+      "url": "https://help.ea.com/en/articles/the-sims/the-sims-2-legacy-collection/the-sims-2-legacy-controls/",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-lcs-gtaside",
+      "title": "GTA Liberty City Stories Cheats: PSP & PS2 | GTAside",
+      "url": "https://gtaside.com/tips/liberty-city-stories/cheat-codes/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vcs-gtatop",
+      "title": "GTA Vice City Stories Cheats: All PSP and PS2 Codes | GTA Top",
+      "url": "https://gta-top.com/en/gta-vice-city-stories/cheats",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-fallout4-pcg",
+      "title": "Fallout 4 cheats and console commands | PC Gamer",
+      "url": "https://www.pcgamer.com/fallout-4-cheats-and-console-commands-can-turn-you-into-a-superhero/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-doom-reference",
+      "title": "Doom Cheat Codes: God Mode, IDKFA, Noclip & Warps | Skulltag",
+      "url": "https://www.skulltag.com/doom/cheats/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-undead-ireddead",
+      "title": "Undead Nightmare - Cheats",
+      "url": "https://www.ireddead.com/undeadnightmare/cheats",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-skyrim-pcg",
+      "title": "Skyrim console commands: your handy Tamriel cheat sheet | PC Gamer",
+      "url": "https://www.pcgamer.com/skyrim-console-commands-let-you-cheat-and-do-other-stuff/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sims3-pcg",
+      "title": "Full Sims 3 cheats list | PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-sims/sims-3-cheats/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-cw-gtaside",
+      "title": "GTA Chinatown Wars Cheats: DS, PSP and Mobile | GTAside",
+      "url": "https://gtaside.com/tips/chinatown-wars/cheat-codes/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-rdr-gr",
+      "title": "Red Dead Redemption cheats | GamesRadar+",
+      "url": "https://www.gamesradar.com/red-dead-redemption-cheat-codes/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-iv-sixstar",
+      "title": "GTA 4 Cheats: Every Phone Number That Works | Six Star Games",
+      "url": "https://sixstargames.com/gta-4/cheats/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vi-pcg",
+      "title": "All GTA 6 cheats and how to unlock them | PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vi-hub",
+      "title": "GTA 6 Cheat Codes: Every Verified Code (PS5 & Xbox)",
+      "url": "https://hubinfocenter.com/gta-6-cheats/",
+      "tier": 4,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vi-taketwo",
+      "title": "Rockstar Games Announces Grand Theft Auto VI Now Available",
+      "url": "https://taketwointeractivesoftwareinc.gcs-web.com/node/32696/pdf#page=1",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-vi-rockstar",
+      "title": "Rockstar Games GTA VI",
+      "url": "https://www.rockstargames.com/VI",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-rdr2-mgame",
+      "title": "RDR2 Cheats: All 37 Cheat Codes and How to Use Them · Red Dead Redemption 2",
+      "url": "https://rdr2.mgame.gg/guides/cheats",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sc-blizzard",
+      "title": "Blizzard Classic Battle.net StarCraft cheat codes",
+      "url": "https://classic.battle.net/scc/pcheat.html",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr2-wiki",
+      "title": "Saints Row Wiki: Saints Row 2",
+      "url": "https://www.saintsrow.wiki/wiki/Cheats_in_Saints_Row_2",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr3-gr",
+      "title": "Saints Row The Third cheats - all the codes you can use | GamesRadar+",
+      "url": "https://www.gamesradar.com/saints-row-the-third-cheats-3/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr4-wiki",
+      "title": "Saints Row Wiki: Saints Row IV",
+      "url": "https://www.saintsrow.wiki/wiki/Cheats_in_Saints_Row_IV",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr22-plaion",
+      "title": "BOOT HILL UPDATE : Plaion",
+      "url": "https://playersupport.plaion.com/en/support/solutions/articles/10000010357-boot-hill-update",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-bully-gr",
+      "title": "Bully: Scholarship Edition cheats | GamesRadar+",
+      "url": "https://www.gamesradar.com/bully-scholarship-edition-cheats/",
+      "tier": 2,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-doom3-ca",
+      "title": "Doom 3 Cheats: Console Commands for PC and Xbox Codes",
+      "url": "https://cheatarcade.com/doom-3-cheats",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-trilogy-rockstar",
+      "title": "Rockstar Games: The Trilogy launch",
+      "url": "https://www.rockstargames.com/newswire/article/25ak3481oa1384/grand-theft-auto-the-trilogy-the-definitive-edition-now-available",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-java-gamerule",
+      "title": "Minecraft Wiki: Java and Bedrock gamerule syntax",
+      "url": "https://minecraft.wiki/w/Commands/gamerule",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-mojang-commands",
+      "title": "Mojang: How to Use Commands in Minecraft",
+      "url": "https://www.minecraft.net/en-us/article/minecraft-commands",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-java-index",
+      "title": "Minecraft Wiki: Commands",
+      "url": "https://minecraft.wiki/w/Commands",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr4-cheats-co",
+      "title": "Saints Row IV Hints - Cheats.co",
+      "url": "https://www.cheats.co/game/saints-row-iv",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-trilogy-xb-vandal",
+      "title": "GTA Trilogy Xbox Cheats: Definitive Edition Codes",
+      "url": "https://vandal.elespanol.com/en/grand-theft-auto-san-andreas/gta-the-trilogy-cheats-xbox-series-x-s-one-all-cheat-codes.html",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-sr2-supercheats",
+      "title": "Cheats - Saints Row 2 Guide and Walkthrough",
+      "url": "https://www.supercheats.com/guides/saints-row-2/cheats",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-fallout4-console-guide",
+      "title": "Fallout 4 console commands and cheats (PC): the ones you actually need",
+      "url": "https://playtested.guide/fallout-4/guides/console-commands/",
+      "tier": 3,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
+    },
+    {
+      "id": "exp-mc-ms-gamerule",
+      "title": "gamerule Command | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/minecraft/creator/commands/commands/gamerule?view=minecraft-bedrock-stable",
+      "tier": 1,
+      "reviewDate": "2026-12-08",
+      "reusePermission": "reference_only",
+      "purpose": "Input, effect, or activation evidence as identified in the evidence register"
     }
   ]
 }

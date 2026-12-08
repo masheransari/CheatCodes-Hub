@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "gameId": "starcraft",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "starcraft-enable-god-mode",
+      "title": "Enable god mode",
+      "description": "Enable god mode.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Power overwhelming",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-collect-10-000-minerals-and-10-000-gas",
+      "title": "Collect 10,000 minerals and 10,000 gas",
+      "description": "Collect 10,000 minerals and 10,000 gas.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Show me the money",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-accelerate-training-and-construction",
+      "title": "Accelerate training and construction",
+      "description": "Accelerate training and construction.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Operation CWAL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-give-casters-unlimited-energy",
+      "title": "Give casters unlimited energy",
+      "description": "Give casters unlimited energy.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "The Gathering",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-end-the-mission-in-defeat",
+      "title": "End the mission in defeat",
+      "description": "End the mission in defeat.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Game over man",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-prevent-the-mission-from-ending-normally",
+      "title": "Prevent the mission from ending normally",
+      "description": "Prevent the mission from ending normally.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Staying Alive",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-finish-the-current-mission",
+      "title": "Finish the current mission",
+      "description": "Finish the current mission.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "There is no cow level",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-collect-additional-minerals",
+      "title": "Collect additional minerals",
+      "description": "Collect additional minerals.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Whats mine is mine",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-collect-additional-vespene-gas",
+      "title": "Collect additional Vespene gas",
+      "description": "Collect additional Vespene gas.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Breathe deep",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-gain-available-upgrades",
+      "title": "Gain available upgrades",
+      "description": "Gain available upgrades.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Something for nothing",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-reveal-the-map",
+      "title": "Reveal the map",
+      "description": "Reveal the map.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Black Sheep Wall",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-apply-unit-upgrades",
+      "title": "Apply unit upgrades",
+      "description": "Apply unit upgrades.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Medieval man",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-bypass-building-prerequisites",
+      "title": "Bypass building prerequisites",
+      "description": "Bypass building prerequisites.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Modify the phase variance",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-remove-fog-of-war",
+      "title": "Remove fog of war",
+      "description": "Remove fog of war.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "War aint what it used to be",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-ignore-supply-limits",
+      "title": "Ignore supply limits",
+      "description": "Ignore supply limits.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Food for thought",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    },
+    {
+      "id": "starcraft-enable-campaign-mission-selection",
+      "title": "Enable campaign mission selection",
+      "description": "Enable campaign mission selection.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Ophelia",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "In a single-player match, press Enter, type the phrase, and press Enter again. For Ophelia, enter the mission identifier afterward."
+    }
+  ]
+}

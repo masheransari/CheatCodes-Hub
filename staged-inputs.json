@@ -1,0 +1,233 @@
+{
+  "reviewDate": "2026-12-08",
+  "entries": [
+    {
+      "id": "bully-scholarship-unlock-the-weapon-set",
+      "gameId": "bully-scholarship",
+      "title": "Unlock the weapon set",
+      "platformIds": [
+        "xbox-360"
+      ],
+      "editionIds": [
+        "scholarship"
+      ],
+      "inputKind": "controller_hold",
+      "hold": [
+        "LB"
+      ],
+      "press": [
+        "UP",
+        "UP",
+        "UP",
+        "UP"
+      ],
+      "controllerIndex": 2,
+      "sourceIds": [
+        "exp-bully-gr"
+      ],
+      "activationInstructions": "During active gameplay, hold LB on controller two and press the sequence."
+    },
+    {
+      "id": "bully-scholarship-restore-standard-health",
+      "gameId": "bully-scholarship",
+      "title": "Restore standard health",
+      "platformIds": [
+        "xbox-360"
+      ],
+      "editionIds": [
+        "scholarship"
+      ],
+      "inputKind": "controller_hold",
+      "hold": [
+        "LB"
+      ],
+      "press": [
+        "RT",
+        "RT",
+        "RT"
+      ],
+      "controllerIndex": 2,
+      "sourceIds": [
+        "exp-bully-gr"
+      ],
+      "activationInstructions": "During active gameplay, hold LB on controller two and press the sequence."
+    },
+    {
+      "id": "bully-scholarship-toggle-unlimited-ammunition",
+      "gameId": "bully-scholarship",
+      "title": "Toggle unlimited ammunition",
+      "platformIds": [
+        "xbox-360"
+      ],
+      "editionIds": [
+        "scholarship"
+      ],
+      "inputKind": "controller_hold",
+      "hold": [
+        "LB"
+      ],
+      "press": [
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN"
+      ],
+      "controllerIndex": 2,
+      "sourceIds": [
+        "exp-bully-gr"
+      ],
+      "activationInstructions": "During active gameplay, hold LB on controller two and press the sequence."
+    },
+    {
+      "id": "bully-scholarship-add-money",
+      "gameId": "bully-scholarship",
+      "title": "Add money",
+      "platformIds": [
+        "xbox-360"
+      ],
+      "editionIds": [
+        "scholarship"
+      ],
+      "inputKind": "controller_hold",
+      "hold": [
+        "LB"
+      ],
+      "press": [
+        "Y",
+        "X",
+        "B",
+        "A"
+      ],
+      "controllerIndex": 2,
+      "sourceIds": [
+        "exp-bully-gr"
+      ],
+      "activationInstructions": "During active gameplay, hold LB on controller two and press the sequence."
+    },
+    {
+      "id": "doom-3-xbox-god-mode",
+      "gameId": "doom-3",
+      "title": "Toggle invulnerability",
+      "platformIds": [
+        "xbox-original"
+      ],
+      "editionIds": [
+        "original"
+      ],
+      "inputKind": "controller_hold",
+      "hold": [
+        "L"
+      ],
+      "press": [
+        "X",
+        "Y",
+        "B",
+        "A"
+      ],
+      "sourceIds": [
+        "exp-doom3-ca"
+      ],
+      "activationInstructions": "After the opening elevator sequence, hold L and press the face buttons in order. Repeat after loading a new area if needed."
+    },
+    {
+      "id": "saints-row-2022-time-of-day",
+      "gameId": "saints-row-2022",
+      "title": "Time of day",
+      "inputKind": "menu_toggle",
+      "menuPath": [
+        "Phone",
+        "Cheats"
+      ],
+      "inputValue": null,
+      "classification": "clean",
+      "platformIds": [],
+      "editionIds": [
+        "boot-hill-or-newer"
+      ],
+      "sourceIds": [
+        "exp-sr22-plaion"
+      ],
+      "activationInstructions": "Use the in-game phone’s Cheats app. Publisher confirms the effect category; exact localized UI label and platform/build pairing need review."
+    },
+    {
+      "id": "saints-row-2022-weather",
+      "gameId": "saints-row-2022",
+      "title": "Weather",
+      "inputKind": "menu_toggle",
+      "menuPath": [
+        "Phone",
+        "Cheats"
+      ],
+      "inputValue": null,
+      "classification": "clean",
+      "platformIds": [],
+      "editionIds": [
+        "boot-hill-or-newer"
+      ],
+      "sourceIds": [
+        "exp-sr22-plaion"
+      ],
+      "activationInstructions": "Use the in-game phone’s Cheats app. Publisher confirms the effect category; exact localized UI label and platform/build pairing need review."
+    },
+    {
+      "id": "saints-row-2022-aggressive-pedestrians",
+      "gameId": "saints-row-2022",
+      "title": "Aggressive pedestrians",
+      "inputKind": "menu_toggle",
+      "menuPath": [
+        "Phone",
+        "Cheats"
+      ],
+      "inputValue": null,
+      "classification": "clean",
+      "platformIds": [],
+      "editionIds": [
+        "boot-hill-or-newer"
+      ],
+      "sourceIds": [
+        "exp-sr22-plaion"
+      ],
+      "activationInstructions": "Use the in-game phone’s Cheats app. Publisher confirms the effect category; exact localized UI label and platform/build pairing need review."
+    },
+    {
+      "id": "saints-row-2022-low-gravity",
+      "gameId": "saints-row-2022",
+      "title": "Low gravity",
+      "inputKind": "menu_toggle",
+      "menuPath": [
+        "Phone",
+        "Cheats"
+      ],
+      "inputValue": null,
+      "classification": "dirty",
+      "platformIds": [],
+      "editionIds": [
+        "boot-hill-or-newer"
+      ],
+      "sourceIds": [
+        "exp-sr22-plaion"
+      ],
+      "activationInstructions": "Use the in-game phone’s Cheats app. Publisher confirms the effect category; exact localized UI label and platform/build pairing need review."
+    },
+    {
+      "id": "saints-row-2022-infinite-vehicle-mass",
+      "gameId": "saints-row-2022",
+      "title": "Infinite vehicle mass",
+      "inputKind": "menu_toggle",
+      "menuPath": [
+        "Phone",
+        "Cheats"
+      ],
+      "inputValue": null,
+      "classification": "dirty",
+      "platformIds": [],
+      "editionIds": [
+        "boot-hill-or-newer"
+      ],
+      "sourceIds": [
+        "exp-sr22-plaion"
+      ],
+      "activationInstructions": "Use the in-game phone’s Cheats app. Publisher confirms the effect category; exact localized UI label and platform/build pairing need review."
+    }
+  ]
+}

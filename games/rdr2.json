@@ -1,22 +1,25 @@
 {
   "schemaVersion": 1,
   "gameId": "rdr2",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_sample_not_complete",
   "completeness": "partial",
   "cheats": [
     {
       "id": "rdr2-money",
       "title": "Add $500",
-      "description": "Activates add $500.",
+      "description": "Add $500.",
       "category": "money",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "rdr",
-          "rdr2"
-        ]
+          "rdr2",
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -33,20 +36,27 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
     },
     {
       "id": "rdr2-cores",
       "title": "Refill player meters",
-      "description": "Activates refill player meters.",
+      "description": "Refill player meters.",
       "category": "health",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "rdr",
-          "rdr2"
-        ]
+          "rdr2",
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -63,20 +73,27 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
     },
     {
       "id": "rdr2-weapons",
-      "title": "Equip basic weapons",
-      "description": "Activates equip basic weapons.",
+      "title": "Basic weapon loadout",
+      "description": "Basic weapon loadout.",
       "category": "weapons",
       "verification": {
-        "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "status": "reported_with_source_conflict_not_device_tested",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "rdr",
-          "rdr2"
-        ]
+          "rdr2",
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "conflicting_reports"
       },
       "inputs": [
         {
@@ -93,20 +110,27 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Some guides also require the early New Hanover Gazette for this phrase."
+      ]
     },
     {
       "id": "rdr2-deadeye2",
-      "title": "Set Dead Eye level two",
-      "description": "Activates set dead eye level two.",
+      "title": "Set Dead Eye level 2",
+      "description": "Set Dead Eye level 2.",
       "category": "player",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "rdr",
-          "rdr2"
-        ]
+          "rdr2",
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -123,7 +147,1174 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-unlimited-ammunition",
+      "title": "Unlimited ammunition",
+      "description": "Unlimited ammunition.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Abundance is the dullest desire",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the earliest story newspaper containing this code. Sources describe timing as early story or from Chapter 1. Newspaper vendors are accessible in free roam.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-heavy-weapon-loadout",
+      "title": "Heavy weapon loadout",
+      "description": "Heavy weapon loadout.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Greed is American virtue",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after Advertising, the New American Art (Chapter 3).",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-stealth-weapon-loadout",
+      "title": "Stealth weapon loadout",
+      "description": "Stealth weapon loadout.",
+      "category": "weapons",
+      "verification": {
+        "status": "reported_with_source_conflict_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "conflicting_reports"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Death is silence",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Some guides also require the early New Hanover Gazette for this phrase."
+      ]
+    },
+    {
+      "id": "rdr2-gunslinger-weapon-loadout",
+      "title": "Gunslinger weapon loadout",
+      "description": "Gunslinger weapon loadout.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "History is written by fools",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-reveal-the-world-map",
+      "title": "Reveal the world map",
+      "description": "Reveal the world map.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You long for sight and see nothing",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after Blood Feuds, Ancient and Modern (Chapter 3).",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-unlock-outfits",
+      "title": "Unlock outfits",
+      "description": "Unlock outfits.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Vanity. All is vanity",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-learn-crafting-recipes",
+      "title": "Learn crafting recipes",
+      "description": "Learn crafting recipes.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Eat of knowledge",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-unlock-camp-upgrades",
+      "title": "Unlock camp upgrades",
+      "description": "Unlock camp upgrades.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Share",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-honor-to-maximum",
+      "title": "Set honor to maximum",
+      "description": "Set honor to maximum.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Virtue unearned is not virtue",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after Urban Pleasures (Chapter 4).",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-honor-to-minimum",
+      "title": "Set honor to minimum",
+      "description": "Set honor to minimum.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You revel in your disgrace, I see",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-reset-honor-to-neutral",
+      "title": "Reset honor to neutral",
+      "description": "Reset honor to neutral.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Balance. All is balance",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-unlimited-dead-eye",
+      "title": "Unlimited Dead Eye",
+      "description": "Unlimited Dead Eye.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Be greedy only for foresight",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-unlimited-stamina",
+      "title": "Unlimited stamina",
+      "description": "Unlimited stamina.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "The lucky be strong evermore",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after Chapter 5.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-dead-eye-level-1",
+      "title": "Set Dead Eye level 1",
+      "description": "Set Dead Eye level 1.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Guide me better",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-dead-eye-level-3",
+      "title": "Set Dead Eye level 3",
+      "description": "Set Dead Eye level 3.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "I shall be better",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-dead-eye-level-4",
+      "title": "Set Dead Eye level 4",
+      "description": "Set Dead Eye level 4.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "I still seek more",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-set-dead-eye-level-5",
+      "title": "Set Dead Eye level 5",
+      "description": "Set Dead Eye level 5.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "I seek and I find",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-increase-maximum-player-meters",
+      "title": "Increase maximum player meters",
+      "description": "Increase maximum player meters.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Seek all the bounty of this place",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-refill-meters-and-fortify-cores",
+      "title": "Refill meters and fortify cores",
+      "description": "Refill meters and fortify cores.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You seek more than the world offers",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after The King’s Son (Chapter 6).",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-raise-horse-bonding",
+      "title": "Raise horse bonding",
+      "description": "Raise horse bonding.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "My kingdom is a horse",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-extend-horse-whistle-range",
+      "title": "Extend horse whistle range",
+      "description": "Extend horse whistle range.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Better than my dog",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-become-drunk",
+      "title": "Become drunk",
+      "description": "Become drunk.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "A fool on command",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-racehorse",
+      "title": "Spawn a racehorse",
+      "description": "Spawn a racehorse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Run! Run! Run!",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-warhorse",
+      "title": "Spawn a warhorse",
+      "description": "Spawn a warhorse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You are a beast built for war",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper associated with the epilogue. Exact epilogue milestone differs by guide.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-superior-horse",
+      "title": "Spawn a superior horse",
+      "description": "Spawn a superior horse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You want more than you have",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-random-horse",
+      "title": "Spawn a random horse",
+      "description": "Spawn a random horse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You want something new",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-stagecoach",
+      "title": "Spawn a stagecoach",
+      "description": "Spawn a stagecoach.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "The best of the old ways",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-wagon",
+      "title": "Spawn a wagon",
+      "description": "Spawn a wagon.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Keep your dreams simple",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-buggy",
+      "title": "Spawn a buggy",
+      "description": "Spawn a buggy.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Keep your dreams light",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-spawn-a-circus-wagon",
+      "title": "Spawn a circus wagon",
+      "description": "Spawn a circus wagon.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "Would you be happier as a clown?",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "unlockRequirement": "Buy the newspaper available after the epilogue.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-raise-wanted-level",
+      "title": "Raise wanted level",
+      "description": "Raise wanted level.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You want punishment",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-reduce-wanted-level",
+      "title": "Reduce wanted level",
+      "description": "Reduce wanted level.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You want freedom",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
+    },
+    {
+      "id": "rdr2-clear-bounties-and-notoriety",
+      "title": "Clear bounties and notoriety",
+      "description": "Clear bounties and notoriety.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr2-gr",
+          "exp-rdr2-mgame"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "You want everyone to go away",
+          "platformIds": [
+            "pc",
+            "ps4",
+            "xbox-one"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause in Story Mode and open Settings → Cheats. Use Triangle on PS4, Y on Xbox One, or the displayed PC prompt. Open the phrase field, type the phrase with punctuation, then select the unlocked entry.",
+      "warnings": [
+        "Activating cheats prevents normal progress saving and achievement/trophy earning. Capitalization may be ignored, but keep the punctuation."
+      ]
     }
   ]
 }

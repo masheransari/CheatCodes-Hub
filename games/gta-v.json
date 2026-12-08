@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-v",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_expanded_not_device_tested",
   "completeness": "platform_coverage_extended_pending_testing",
   "cheats": [
@@ -12,12 +12,15 @@
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -28,11 +31,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "CIRCLE, L1, TRIANGLE, R2, X, SQUARE, CIRCLE, RIGHT, SQUARE, L1, L1, L1",
+          "value": "CIRCLE, L1, TRIANGLE, R2, CROSS, SQUARE, CIRCLE, RIGHT, SQUARE, L1, L1, L1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -70,7 +74,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-weapons",
@@ -79,12 +87,15 @@
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -95,11 +106,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "TRIANGLE, R2, LEFT, L1, X, RIGHT, TRIANGLE, DOWN, SQUARE, L1, L1, L1",
+          "value": "TRIANGLE, R2, LEFT, L1, CROSS, RIGHT, TRIANGLE, DOWN, SQUARE, L1, L1, L1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -137,21 +149,28 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-invincible",
       "title": "Temporary invincibility",
-      "description": "Temporary invincibility.",
+      "description": "Blocks ordinary damage for five minutes.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -162,11 +181,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "RIGHT, X, RIGHT, LEFT, RIGHT, R1, RIGHT, LEFT, X, TRIANGLE",
+          "value": "RIGHT, CROSS, RIGHT, LEFT, RIGHT, R1, RIGHT, LEFT, CROSS, TRIANGLE",
           "platformIds": [
             "ps3",
             "ps4",
@@ -204,7 +224,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-wanted-up",
@@ -213,12 +237,15 @@
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -229,7 +256,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -271,7 +299,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-wanted-down",
@@ -280,12 +312,15 @@
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -296,7 +331,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -338,7 +374,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-ability",
@@ -347,12 +387,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -363,11 +406,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "X, X, SQUARE, R1, L1, X, RIGHT, LEFT, X",
+          "value": "CROSS, CROSS, SQUARE, R1, L1, CROSS, RIGHT, LEFT, CROSS",
           "platformIds": [
             "ps3",
             "ps4",
@@ -405,7 +449,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-gravity",
@@ -414,12 +462,15 @@
       "category": "world",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -430,7 +481,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -472,7 +524,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-jump",
@@ -481,12 +537,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -497,7 +556,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -539,7 +599,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-run",
@@ -548,12 +612,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -564,7 +631,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -606,7 +674,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-swim",
@@ -615,12 +687,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -631,7 +706,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -673,7 +749,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-melee",
@@ -682,12 +762,15 @@
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -698,11 +781,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "RIGHT, LEFT, X, TRIANGLE, R1, CIRCLE, CIRCLE, CIRCLE, L2",
+          "value": "RIGHT, LEFT, CROSS, TRIANGLE, R1, CIRCLE, CIRCLE, CIRCLE, L2",
           "platformIds": [
             "ps3",
             "ps4",
@@ -740,7 +824,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-parachute",
@@ -749,12 +837,15 @@
       "category": "equipment",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -765,7 +856,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -807,7 +899,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-fall",
@@ -816,12 +912,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -832,7 +931,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -874,7 +974,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-drunk",
@@ -883,12 +987,15 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -899,7 +1006,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -941,7 +1049,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-aim-slow",
@@ -950,12 +1062,15 @@
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -966,11 +1081,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "SQUARE, L2, R1, TRIANGLE, LEFT, SQUARE, L2, RIGHT, X",
+          "value": "SQUARE, L2, R1, TRIANGLE, LEFT, SQUARE, L2, RIGHT, CROSS",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1008,7 +1124,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-explode",
@@ -1017,12 +1137,15 @@
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1033,11 +1156,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "RIGHT, SQUARE, X, LEFT, R1, R2, LEFT, RIGHT, RIGHT, L1, L1, L1",
+          "value": "RIGHT, SQUARE, CROSS, LEFT, R1, R2, LEFT, RIGHT, RIGHT, L1, L1, L1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1075,7 +1199,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-fire",
@@ -1084,12 +1212,15 @@
       "category": "weapons",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1100,7 +1231,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1142,7 +1274,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-slowmotion",
@@ -1151,12 +1287,15 @@
       "category": "world",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1167,7 +1306,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1209,21 +1349,28 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-weather",
       "title": "Cycle weather patterns",
       "description": "Cycle weather patterns.",
-      "category": "world",
+      "category": "weather",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1234,11 +1381,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "R2, X, L1, L1, L2, L2, L2, SQUARE",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, SQUARE",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1276,7 +1424,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-slide",
@@ -1285,12 +1437,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1301,7 +1456,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1343,7 +1499,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-director",
@@ -1352,12 +1512,15 @@
       "category": "world",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1368,7 +1531,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "phone_number",
@@ -1386,7 +1550,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-black-phone",
@@ -1395,12 +1563,15 @@
       "category": "world",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1419,7 +1590,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-dodo",
@@ -1428,12 +1603,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1444,7 +1622,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "phone_number",
@@ -1462,7 +1641,12 @@
         }
       ],
       "requiresUnlock": true,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ],
+      "unlockRequirement": "Complete the Sea Plane random event."
     },
     {
       "id": "gta-v-buzzard",
@@ -1471,12 +1655,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1487,7 +1674,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1529,7 +1717,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-stunt-plane",
@@ -1538,12 +1730,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1554,11 +1749,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "CIRCLE, RIGHT, L1, L2, LEFT, R1, L1, L1, LEFT, LEFT, X, TRIANGLE",
+          "value": "CIRCLE, RIGHT, L1, L2, LEFT, R1, L1, L1, LEFT, LEFT, CROSS, TRIANGLE",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1596,7 +1792,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-duster",
@@ -1605,12 +1805,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1621,11 +1824,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "RIGHT, LEFT, R1, R1, R1, LEFT, TRIANGLE, TRIANGLE, X, CIRCLE, L1, L1",
+          "value": "RIGHT, LEFT, R1, R1, R1, LEFT, TRIANGLE, TRIANGLE, CROSS, CIRCLE, L1, L1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1663,7 +1867,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-kraken",
@@ -1672,12 +1880,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1688,7 +1899,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "phone_number",
@@ -1706,7 +1918,12 @@
         }
       ],
       "requiresUnlock": true,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ],
+      "unlockRequirement": "Complete the Wildlife Photography Challenge."
     },
     {
       "id": "gta-v-deathcar",
@@ -1715,12 +1932,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1731,7 +1951,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "phone_number",
@@ -1749,7 +1970,12 @@
         }
       ],
       "requiresUnlock": true,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ],
+      "unlockRequirement": "Complete the Duel random event."
     },
     {
       "id": "gta-v-comet",
@@ -1758,12 +1984,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1774,11 +2003,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "R1, CIRCLE, R2, RIGHT, L1, L2, X, X, SQUARE, R1",
+          "value": "R1, CIRCLE, R2, RIGHT, L1, L2, CROSS, CROSS, SQUARE, R1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -1816,7 +2046,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-rapidgt",
@@ -1825,12 +2059,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1841,7 +2078,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1883,7 +2121,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-limo",
@@ -1892,12 +2134,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1908,7 +2153,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -1950,7 +2196,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-pcj",
@@ -1959,12 +2209,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -1975,11 +2228,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "CIRCLE, X, L1, CIRCLE, CIRCLE, L1, CIRCLE, R1, R2, L2, L1, L1",
+          "value": "CIRCLE, CROSS, L1, CIRCLE, CIRCLE, L1, CIRCLE, R1, R2, L2, L1, L1",
           "platformIds": [
             "ps3",
             "ps4",
@@ -2017,7 +2271,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-sanchez",
@@ -2026,12 +2284,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -2042,7 +2303,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -2084,7 +2346,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-trash",
@@ -2093,12 +2359,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -2109,7 +2378,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -2151,7 +2421,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-caddy",
@@ -2160,12 +2434,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -2176,11 +2453,12 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
-          "value": "CIRCLE, L1, LEFT, R1, L2, X, R1, L1, CIRCLE, X",
+          "value": "CIRCLE, L1, LEFT, R1, L2, CROSS, R1, L1, CIRCLE, CROSS",
           "platformIds": [
             "ps3",
             "ps4",
@@ -2218,7 +2496,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     },
     {
       "id": "gta-v-bmx",
@@ -2227,12 +2509,15 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "gta5_gamesradar",
           "gta5_ps",
-          "gta5_xbox"
-        ]
+          "gta5_xbox",
+          "exp-v-gr",
+          "exp-v-powerpyx"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -2243,7 +2528,8 @@
           ],
           "editionIds": [
             "story"
-          ]
+          ],
+          "activationInstructions": "Open the PC Story Mode cheat console with the tilde key and type the code."
         },
         {
           "method": "button_sequence",
@@ -2285,7 +2571,11 @@
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "In Story Mode, enter the controller sequence during gameplay, type a PC code into the tilde console, or dial the numeric code on a supported in-game phone.",
+      "warnings": [
+        "Achievement and trophy progress is disabled for the current session after using cheats."
+      ]
     }
   ]
 }

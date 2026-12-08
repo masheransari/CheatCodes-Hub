@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gta-vice-city-stories",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "gta-vice-city-stories-refill-health-and-fix-the-occupied-vehicle",
+      "title": "Refill health and fix the occupied vehicle",
+      "description": "Refill health and fix the occupied vehicle.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, CIRCLE, CIRCLE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, CIRCLE, CIRCLE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-refill-armor",
+      "title": "Refill armor",
+      "description": "Refill armor.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, SQUARE, SQUARE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, SQUARE, SQUARE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-collect-250-000",
+      "title": "Collect $250,000",
+      "description": "Collect $250,000.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, CROSS, CROSS, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LEFT, RIGHT, CROSS, CROSS, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-prevent-wanted-stars",
+      "title": "Prevent wanted stars",
+      "description": "Prevent wanted stars.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, RIGHT, TRIANGLE, TRIANGLE, DOWN, LEFT, CROSS, CROSS",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, RIGHT, TRIANGLE, TRIANGLE, DOWN, LEFT, CROSS, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-add-two-wanted-stars",
+      "title": "Add two wanted stars",
+      "description": "Add two wanted stars.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, RIGHT, SQUARE, SQUARE, DOWN, LEFT, CIRCLE, CIRCLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, RIGHT, SQUARE, SQUARE, DOWN, LEFT, CIRCLE, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-equip-weapon-bundle-one",
+      "title": "Equip weapon bundle one",
+      "description": "Equip weapon bundle one.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, CROSS, UP, DOWN, SQUARE, LEFT, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, CROSS, UP, DOWN, SQUARE, LEFT, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-equip-weapon-bundle-two",
+      "title": "Equip weapon bundle two",
+      "description": "Equip weapon bundle two.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, SQUARE, UP, DOWN, TRIANGLE, LEFT, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, SQUARE, UP, DOWN, TRIANGLE, LEFT, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-equip-weapon-bundle-three",
+      "title": "Equip weapon bundle three",
+      "description": "Equip weapon bundle three.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, TRIANGLE, UP, DOWN, CIRCLE, LEFT, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, TRIANGLE, UP, DOWN, CIRCLE, LEFT, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-spawn-a-rhino",
+      "title": "Spawn a Rhino",
+      "description": "Spawn a Rhino.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, L, DOWN, R, LEFT, L, RIGHT, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, L1, DOWN, R1, LEFT, L1, RIGHT, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-spawn-a-trashmaster",
+      "title": "Spawn a Trashmaster",
+      "description": "Spawn a Trashmaster.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, RIGHT, TRIANGLE, L, TRIANGLE, L, TRIANGLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, RIGHT, TRIANGLE, L1, TRIANGLE, L1, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-improve-handling-and-enable-vehicle-jumps",
+      "title": "Improve handling and enable vehicle jumps",
+      "description": "Improve handling and enable vehicle jumps.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, L, R, TRIANGLE, CIRCLE, CROSS",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, L1, R1, TRIANGLE, CIRCLE, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-apply-chrome-bodies-to-cars",
+      "title": "Apply chrome bodies to cars",
+      "description": "Apply chrome bodies to cars.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, LEFT, DOWN, TRIANGLE, TRIANGLE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, LEFT, DOWN, TRIANGLE, TRIANGLE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-detonate-nearby-cars",
+      "title": "Detonate nearby cars",
+      "description": "Detonate nearby cars.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, R, R, LEFT, RIGHT, SQUARE, DOWN, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, R1, R1, LEFT, RIGHT, SQUARE, DOWN, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-start-a-pedestrian-riot",
+      "title": "Start a pedestrian riot",
+      "description": "Start a pedestrian riot.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "R, L, L, DOWN, LEFT, CIRCLE, DOWN, L",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, L1, L1, DOWN, LEFT, CIRCLE, DOWN, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-make-pedestrians-hostile",
+      "title": "Make pedestrians hostile",
+      "description": "Make pedestrians hostile.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, TRIANGLE, UP, CROSS, L, R, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, TRIANGLE, UP, CROSS, L1, R1, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-arm-pedestrians",
+      "title": "Arm pedestrians",
+      "description": "Arm pedestrians.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, L, DOWN, R, LEFT, CIRCLE, RIGHT, TRIANGLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, L1, DOWN, R1, LEFT, CIRCLE, RIGHT, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-set-sunny-weather",
+      "title": "Set sunny weather",
+      "description": "Set sunny weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, R, L, RIGHT, UP, LEFT, CIRCLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, R1, L1, RIGHT, UP, LEFT, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-set-clear-weather",
+      "title": "Set clear weather",
+      "description": "Set clear weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, R, L, RIGHT, UP, LEFT, CROSS",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, R1, L1, RIGHT, UP, LEFT, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-set-overcast-weather",
+      "title": "Set overcast weather",
+      "description": "Set overcast weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, L, R, RIGHT, UP, LEFT, SQUARE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, L1, R1, RIGHT, UP, LEFT, SQUARE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-set-rain",
+      "title": "Set rain",
+      "description": "Set rain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, L, R, RIGHT, UP, LEFT, TRIANGLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, L1, R1, RIGHT, UP, LEFT, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-set-fog",
+      "title": "Set fog",
+      "description": "Set fog.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, TRIANGLE, CROSS, RIGHT, UP, LEFT, L",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, DOWN, TRIANGLE, CROSS, RIGHT, UP, LEFT, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-accelerate-the-clock",
+      "title": "Accelerate the clock",
+      "description": "Accelerate the clock.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "R, L, L, DOWN, UP, CROSS, DOWN, L",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, L1, L1, DOWN, UP, CROSS, DOWN, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-speed-up-the-action",
+      "title": "Speed up the action",
+      "description": "Speed up the action.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, R, R, UP, TRIANGLE, DOWN, CROSS",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, R1, R1, UP, TRIANGLE, DOWN, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-vice-city-stories-slow-down-the-action",
+      "title": "Slow down the action",
+      "description": "Slow down the action.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-vcs-gtatop"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, CIRCLE, CIRCLE, DOWN, UP, TRIANGLE, CROSS",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, CIRCLE, CIRCLE, DOWN, UP, TRIANGLE, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Enter the sequence during active story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    }
+  ]
+}

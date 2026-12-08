@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.11.23.gta6-reported1",
-  "generatedAt": "2026-11-22",
+  "dataVersion": "2026.12.08.expansion-28games-keep-gta6-61",
+  "generatedAt": "2026-12-08",
   "publisher": "Independent reference project — not affiliated with publishers",
   "games": [
     {
@@ -16,7 +16,14 @@
       "supportedPlatformIds": [
         "pc",
         "ps2",
-        "xbox-original"
+        "xbox-original",
+        "ps4",
+        "ps5",
+        "xbox-one",
+        "xbox-series",
+        "switch",
+        "android",
+        "ios"
       ],
       "editionIds": [
         "classic",
@@ -27,8 +34,8 @@
       "localIconAsset": "assets/games/gta-iii/icon.webp",
       "localCoverAsset": "assets/games/gta-iii/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial_research_expanded",
-      "displayCheatCount": 8,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 22,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
@@ -43,7 +50,14 @@
       "supportedPlatformIds": [
         "pc",
         "ps2",
-        "xbox-original"
+        "xbox-original",
+        "ps4",
+        "ps5",
+        "xbox-one",
+        "xbox-series",
+        "switch",
+        "android",
+        "ios"
       ],
       "editionIds": [
         "classic",
@@ -54,8 +68,8 @@
       "localIconAsset": "assets/games/gta-vice-city/icon.webp",
       "localCoverAsset": "assets/games/gta-vice-city/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial_research_expanded",
-      "displayCheatCount": 8,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 51,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
@@ -70,7 +84,14 @@
       "supportedPlatformIds": [
         "pc",
         "ps2",
-        "xbox-original"
+        "xbox-original",
+        "ps4",
+        "ps5",
+        "switch",
+        "xbox-one",
+        "xbox-series",
+        "android",
+        "ios"
       ],
       "editionIds": [
         "classic",
@@ -81,8 +102,8 @@
       "localIconAsset": "assets/games/gta-san-andreas/icon.webp",
       "localCoverAsset": "assets/games/gta-san-andreas/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial_research_expanded",
-      "displayCheatCount": 11,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 84,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
@@ -100,15 +121,18 @@
         "xbox-360"
       ],
       "editionIds": [
-        "base"
+        "base",
+        "tlad",
+        "tbogt",
+        "complete"
       ],
       "dataFile": "games/gta-iv.json",
       "dataStatus": "research_not_device_tested",
       "localIconAsset": "assets/games/gta-iv/icon.webp",
       "localCoverAsset": "assets/games/gta-iv/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial_research_expanded",
-      "displayCheatCount": 7,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 31,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
@@ -137,7 +161,7 @@
       "localIconAsset": "assets/games/gta-v/icon.webp",
       "localCoverAsset": "assets/games/gta-v/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial_research_expanded",
+      "cheatCoverage": "partial_research",
       "displayCheatCount": 36,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
@@ -155,14 +179,15 @@
         "xbox-series"
       ],
       "editionIds": [
-        "base"
+        "base",
+        "story"
       ],
       "dataFile": "games/gta-vi.json",
-      "dataStatus": "research_only_reported_codes_not_device_tested",
+      "dataStatus": "published_reports_not_device_tested",
       "localIconAsset": "assets/games/gta-vi/icon.webp",
       "localCoverAsset": "assets/games/gta-vi/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "61 published PS5/Xbox inputs; none device-tested; no native PC version",
+      "cheatCoverage": "61_published_research_inputs_ps5_xbox_not_device_tested",
       "displayCheatCount": 61,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
@@ -188,8 +213,8 @@
       "localIconAsset": "assets/games/rdr2/icon.webp",
       "localCoverAsset": "assets/games/rdr2/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial",
-      "displayCheatCount": 4,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 37,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
@@ -208,7 +233,10 @@
         "xbox-one",
         "xbox-series",
         "android",
-        "ios"
+        "ios",
+        "switch",
+        "mac",
+        "linux"
       ],
       "editionIds": [
         "java",
@@ -219,9 +247,522 @@
       "localIconAsset": "assets/games/minecraft/icon.webp",
       "localCoverAsset": "assets/games/minecraft/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "partial",
-      "displayCheatCount": 3,
+      "cheatCoverage": "partial_research",
+      "displayCheatCount": 9,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
+    },
+    {
+      "id": "sims-4",
+      "name": "The Sims 4",
+      "shortName": "The Sims 4",
+      "description": "Household life simulation with separate Live and Build tools.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "mac",
+        "ps4",
+        "xbox-one"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "dataFile": "games/sims-4.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 7,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "age-of-empires-ii-de",
+      "name": "Age of Empires II: Definitive Edition",
+      "shortName": "Age of Empires II DE",
+      "description": "Remastered historical strategy game with single-player chat codes.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "xbox-one",
+        "xbox-series",
+        "ps5"
+      ],
+      "editionIds": [
+        "definitive"
+      ],
+      "dataFile": "games/age-of-empires-ii-de.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 18,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "age-of-mythology-retold",
+      "name": "Age of Mythology: Retold",
+      "shortName": "Age of Mythology",
+      "description": "Mythological strategy remaster with scenario and chat cheats.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "xbox-series",
+        "ps5"
+      ],
+      "editionIds": [
+        "retold"
+      ],
+      "dataFile": "games/age-of-mythology-retold.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 26,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "warcraft-iii",
+      "name": "Warcraft III: Reign of Chaos",
+      "shortName": "Warcraft III",
+      "description": "Fantasy strategy campaign with chat-entered single-player cheats.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "mac"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "dataFile": "games/warcraft-iii.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 15,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "starcraft",
+      "name": "StarCraft",
+      "shortName": "StarCraft",
+      "description": "Science-fiction strategy game with campaign and custom-match cheat phrases.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "mac"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "dataFile": "games/starcraft.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 16,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "red-dead-redemption",
+      "name": "Red Dead Redemption",
+      "shortName": "Red Dead Redemption",
+      "description": "Western open-world story with an Options menu for cheat phrases.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "ps3",
+        "xbox-360",
+        "pc",
+        "ps4",
+        "switch"
+      ],
+      "editionIds": [
+        "story"
+      ],
+      "dataFile": "games/red-dead-redemption.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 21,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "undead-nightmare",
+      "name": "Red Dead Redemption: Undead Nightmare",
+      "shortName": "Undead Nightmare",
+      "description": "Horror campaign set in the Red Dead Redemption world.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "ps3",
+        "xbox-360",
+        "pc",
+        "ps4",
+        "switch"
+      ],
+      "editionIds": [
+        "standalone"
+      ],
+      "dataFile": "games/undead-nightmare.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 9,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "gta-liberty-city-stories",
+      "name": "Grand Theft Auto: Liberty City Stories",
+      "shortName": "Liberty City Stories",
+      "description": "Portable Liberty City campaign with gameplay button sequences.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "psp",
+        "ps2",
+        "android",
+        "ios"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "dataFile": "games/gta-liberty-city-stories.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 10,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "gta-vice-city-stories",
+      "name": "Grand Theft Auto: Vice City Stories",
+      "shortName": "Vice City Stories",
+      "description": "Vice City prequel with portable and PS2 controller inputs.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "psp",
+        "ps2"
+      ],
+      "editionIds": [
+        "classic"
+      ],
+      "dataFile": "games/gta-vice-city-stories.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 24,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "gta-chinatown-wars",
+      "name": "Grand Theft Auto: Chinatown Wars",
+      "shortName": "Chinatown Wars",
+      "description": "Liberty City adventure with device-specific cheat entry methods.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "ds",
+        "psp",
+        "android",
+        "ios"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "dataFile": "games/gta-chinatown-wars.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 12,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "doom-1993",
+      "name": "DOOM",
+      "shortName": "DOOM",
+      "description": "Original DOS release of the first-person action game.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-dos"
+      ],
+      "dataFile": "games/doom-1993.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 11,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "doom-ii",
+      "name": "DOOM II",
+      "shortName": "DOOM II",
+      "description": "Original DOS release of the first-person action game.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-dos"
+      ],
+      "dataFile": "games/doom-ii.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 11,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "skyrim",
+      "name": "The Elder Scrolls V: Skyrim",
+      "shortName": "Skyrim",
+      "description": "Fantasy role-playing game with a Windows developer console.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "original-pc"
+      ],
+      "dataFile": "games/skyrim.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 5,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "fallout-4",
+      "name": "Fallout 4",
+      "shortName": "Fallout 4",
+      "description": "Open-world role-playing game with a Windows developer console.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "dataFile": "games/fallout-4.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 5,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "sims-2-legacy",
+      "name": "The Sims 2: Legacy Collection",
+      "shortName": "The Sims 2 Legacy",
+      "description": "Windows rerelease of the household simulation with an in-game cheat bar.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc"
+      ],
+      "editionIds": [
+        "legacy"
+      ],
+      "dataFile": "games/sims-2-legacy.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 3,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "sims-3",
+      "name": "The Sims 3",
+      "shortName": "The Sims 3",
+      "description": "Household simulation with an in-game cheat console.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "mac"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "dataFile": "games/sims-3.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 5,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "saints-row-2",
+      "name": "Saints Row 2",
+      "shortName": "Saints Row 2",
+      "description": "Stilwater campaign with phone-dialed cheats.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "ps3",
+        "xbox-360"
+      ],
+      "editionIds": [
+        "base"
+      ],
+      "dataFile": "games/saints-row-2.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 8,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "saints-row-the-third",
+      "name": "Saints Row: The Third",
+      "shortName": "Saints Row: The Third",
+      "description": "Steelport campaign with codes entered in the in-game phone.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "ps3",
+        "xbox-360"
+      ],
+      "editionIds": [
+        "original"
+      ],
+      "dataFile": "games/saints-row-the-third.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 5,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "saints-row-iv",
+      "name": "Saints Row IV",
+      "shortName": "Saints Row IV",
+      "description": "Open-world simulation campaign with text cheats in the Extras menu.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "ps3",
+        "xbox-360"
+      ],
+      "editionIds": [
+        "original"
+      ],
+      "dataFile": "games/saints-row-iv.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 4,
+      "cheatCoverage": "partial_research"
+    },
+    {
+      "id": "doom-3",
+      "name": "DOOM 3",
+      "shortName": "DOOM 3",
+      "description": "Horror action game with a PC console and separate Xbox inputs.",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "artworkRights": "original_neutral_geometric_asset",
+      "themeColor": "#294863",
+      "supportedPlatformIds": [
+        "pc",
+        "xbox-original"
+      ],
+      "editionIds": [
+        "original"
+      ],
+      "dataFile": "games/doom-3.json",
+      "dataStatus": "research_not_device_tested",
+      "localIconAsset": "assets/games/reference/icon.webp",
+      "localCoverAsset": "assets/games/reference/cover.webp",
+      "imageAttribution": "Original generic controller illustration",
+      "platformDisplayPolicy": "show_only_if_inputs_exist",
+      "displayCheatCount": 3,
+      "cheatCoverage": "partial_research"
     }
   ]
 }

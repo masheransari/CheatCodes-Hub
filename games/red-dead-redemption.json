@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "gameId": "red-dead-redemption",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "red-dead-redemption-enable-invincibility",
+      "title": "Enable invincibility",
+      "description": "Enable invincibility.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "he gives strength to the weak",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-give-unlimited-dead-eye",
+      "title": "Give unlimited Dead Eye",
+      "description": "Give unlimited Dead Eye.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i don't understand imnfinity",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-give-horses-unlimited-stamina",
+      "title": "Give horses unlimited stamina",
+      "description": "Give horses unlimited stamina.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "make hay while the sun shines",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-give-unlimited-ammunition",
+      "title": "Give unlimited ammunition",
+      "description": "Give unlimited ammunition.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "abundance is everywhere",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-spawn-a-horse",
+      "title": "Spawn a horse",
+      "description": "Spawn a horse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "beasts and man together",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-equip-the-first-weapon-bundle",
+      "title": "Equip the first weapon bundle",
+      "description": "Equip the first weapon bundle.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "it's my constitutional right",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-equip-the-second-weapon-bundle",
+      "title": "Equip the second weapon bundle",
+      "description": "Equip the second weapon bundle.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i'm an american. i need guns",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-apply-a-sepia-tint",
+      "title": "Apply a sepia tint",
+      "description": "Apply a sepia tint.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "the old ways is the best ways",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-give-the-player-a-drunken-effect",
+      "title": "Give the player a drunken effect",
+      "description": "Give the player a drunken effect.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i'm drunk as a skunk and twice as smelly",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-collect-500",
+      "title": "Collect $500",
+      "description": "Collect $500.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "the root of all evil, we thank you!",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-spawn-a-wagon-or-stagecoach",
+      "title": "Spawn a wagon or stagecoach",
+      "description": "Spawn a wagon or stagecoach.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "now who put that there?",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-prevent-wanted-levels-and-bounties",
+      "title": "Prevent wanted levels and bounties",
+      "description": "Prevent wanted levels and bounties.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i wish i worked for uncle sam",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-reduce-the-bounty",
+      "title": "Reduce the bounty",
+      "description": "Reduce the bounty.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "they sell souls cheap here",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-set-maximum-fame",
+      "title": "Set maximum fame",
+      "description": "Set maximum fame.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i am one of them famous fellas",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-clear-fame",
+      "title": "Clear fame",
+      "description": "Clear fame.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "humility before the lord",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-maximize-honor",
+      "title": "Maximize honor",
+      "description": "Maximize honor.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "it aint pride. it's honor",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-unlock-formal-outfits",
+      "title": "Unlock formal outfits",
+      "description": "Unlock formal outfits.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "don't you look fine and dandy",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-unlock-uniform-outfits",
+      "title": "Unlock uniform outfits",
+      "description": "Unlock uniform outfits.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i love a man in uniform",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-unlock-gang-outfits",
+      "title": "Unlock gang outfits",
+      "description": "Unlock gang outfits.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "you think you tough, mister?",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-unlock-the-whole-map",
+      "title": "Unlock the whole map",
+      "description": "Unlock the whole map.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "you got yourself a fine pair of eyes",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    },
+    {
+      "id": "red-dead-redemption-switch-to-jack-marston-and-complete-the-story",
+      "title": "Switch to Jack Marston and complete the story",
+      "description": "Switch to Jack Marston and complete the story.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-rdr-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "oh my son, my blessed son",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Cheats can disable normal saving and trophy or achievement progress. Jack Attack changes story progress."
+      ]
+    }
+  ]
+}

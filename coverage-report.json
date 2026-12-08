@@ -1,16 +1,338 @@
 {
   "generatedAt": "2026-12-08",
+  "baselineCommit": "b21d8ee4a5d9b3ebf2a1b1db90085e28c66013ed",
   "gameCounts": {
-    "gta-iii": 8,
-    "gta-vice-city": 8,
-    "gta-san-andreas": 11,
-    "gta-iv": 7,
+    "gta-iii": 22,
+    "gta-vice-city": 51,
+    "gta-san-andreas": 84,
+    "gta-iv": 31,
     "gta-v": 36,
     "gta-vi": 61,
-    "rdr2": 4,
-    "minecraft": 3
+    "rdr2": 37,
+    "minecraft": 9,
+    "sims-4": 7,
+    "age-of-empires-ii-de": 18,
+    "age-of-mythology-retold": 26,
+    "warcraft-iii": 15,
+    "starcraft": 16,
+    "red-dead-redemption": 21,
+    "undead-nightmare": 9,
+    "gta-liberty-city-stories": 10,
+    "gta-vice-city-stories": 24,
+    "gta-chinatown-wars": 12,
+    "doom-1993": 11,
+    "doom-ii": 11,
+    "skyrim": 5,
+    "fallout-4": 5,
+    "sims-2-legacy": 3,
+    "sims-3": 5,
+    "saints-row-2": 8,
+    "saints-row-the-third": 5,
+    "saints-row-iv": 4,
+    "doom-3": 3
   },
-  "totalEntries": 138,
-  "deviceTestedGtaVI": 0,
-  "reportedGtaVI": 61
+  "byGame": {
+    "gta-iii": {
+      "before": 8,
+      "after": 22,
+      "inputRecords": 49,
+      "previousInputRecords": 15,
+      "platformAssignments": 68,
+      "uncoveredPlatforms": [
+        "android",
+        "ios",
+        "ps4",
+        "ps5",
+        "switch",
+        "xbox-original"
+      ]
+    },
+    "gta-vice-city": {
+      "before": 8,
+      "after": 51,
+      "inputRecords": 71,
+      "previousInputRecords": 16,
+      "platformAssignments": 83,
+      "uncoveredPlatforms": [
+        "android",
+        "ios",
+        "ps4",
+        "ps5",
+        "switch",
+        "xbox-original"
+      ]
+    },
+    "gta-san-andreas": {
+      "before": 11,
+      "after": 84,
+      "inputRecords": 378,
+      "previousInputRecords": 14,
+      "platformAssignments": 486,
+      "uncoveredPlatforms": [
+        "android",
+        "ios",
+        "xbox-original"
+      ]
+    },
+    "gta-iv": {
+      "before": 7,
+      "after": 31,
+      "inputRecords": 62,
+      "previousInputRecords": 7,
+      "platformAssignments": 124,
+      "uncoveredPlatforms": []
+    },
+    "gta-v": {
+      "before": 36,
+      "after": 36,
+      "inputRecords": 133,
+      "previousInputRecords": 133,
+      "platformAssignments": 401,
+      "uncoveredPlatforms": []
+    },
+    "gta-vi": {
+      "before": 61,
+      "after": 61,
+      "inputRecords": 61,
+      "previousInputRecords": 61,
+      "platformAssignments": 122,
+      "uncoveredPlatforms": []
+    },
+    "rdr2": {
+      "before": 4,
+      "after": 37,
+      "inputRecords": 37,
+      "previousInputRecords": 4,
+      "platformAssignments": 111,
+      "uncoveredPlatforms": []
+    },
+    "minecraft": {
+      "before": 3,
+      "after": 9,
+      "inputRecords": 12,
+      "previousInputRecords": 3,
+      "platformAssignments": 72,
+      "uncoveredPlatforms": [
+        "ps5"
+      ]
+    },
+    "sims-4": {
+      "before": 0,
+      "after": 7,
+      "inputRecords": 9,
+      "previousInputRecords": 0,
+      "platformAssignments": 32,
+      "uncoveredPlatforms": []
+    },
+    "age-of-empires-ii-de": {
+      "before": 0,
+      "after": 18,
+      "inputRecords": 18,
+      "previousInputRecords": 0,
+      "platformAssignments": 18,
+      "uncoveredPlatforms": [
+        "ps5",
+        "xbox-one",
+        "xbox-series"
+      ]
+    },
+    "age-of-mythology-retold": {
+      "before": 0,
+      "after": 26,
+      "inputRecords": 26,
+      "previousInputRecords": 0,
+      "platformAssignments": 26,
+      "uncoveredPlatforms": [
+        "ps5",
+        "xbox-series"
+      ]
+    },
+    "warcraft-iii": {
+      "before": 0,
+      "after": 15,
+      "inputRecords": 15,
+      "previousInputRecords": 0,
+      "platformAssignments": 15,
+      "uncoveredPlatforms": [
+        "mac"
+      ]
+    },
+    "starcraft": {
+      "before": 0,
+      "after": 16,
+      "inputRecords": 16,
+      "previousInputRecords": 0,
+      "platformAssignments": 16,
+      "uncoveredPlatforms": [
+        "mac"
+      ]
+    },
+    "red-dead-redemption": {
+      "before": 0,
+      "after": 21,
+      "inputRecords": 21,
+      "previousInputRecords": 0,
+      "platformAssignments": 42,
+      "uncoveredPlatforms": [
+        "pc",
+        "ps4",
+        "switch"
+      ]
+    },
+    "undead-nightmare": {
+      "before": 0,
+      "after": 9,
+      "inputRecords": 9,
+      "previousInputRecords": 0,
+      "platformAssignments": 18,
+      "uncoveredPlatforms": [
+        "pc",
+        "ps4",
+        "switch"
+      ]
+    },
+    "gta-liberty-city-stories": {
+      "before": 0,
+      "after": 10,
+      "inputRecords": 20,
+      "previousInputRecords": 0,
+      "platformAssignments": 20,
+      "uncoveredPlatforms": [
+        "android",
+        "ios"
+      ]
+    },
+    "gta-vice-city-stories": {
+      "before": 0,
+      "after": 24,
+      "inputRecords": 48,
+      "previousInputRecords": 0,
+      "platformAssignments": 48,
+      "uncoveredPlatforms": []
+    },
+    "gta-chinatown-wars": {
+      "before": 0,
+      "after": 12,
+      "inputRecords": 15,
+      "previousInputRecords": 0,
+      "platformAssignments": 26,
+      "uncoveredPlatforms": [
+        "psp"
+      ]
+    },
+    "doom-1993": {
+      "before": 0,
+      "after": 11,
+      "inputRecords": 11,
+      "previousInputRecords": 0,
+      "platformAssignments": 11,
+      "uncoveredPlatforms": []
+    },
+    "doom-ii": {
+      "before": 0,
+      "after": 11,
+      "inputRecords": 11,
+      "previousInputRecords": 0,
+      "platformAssignments": 11,
+      "uncoveredPlatforms": []
+    },
+    "skyrim": {
+      "before": 0,
+      "after": 5,
+      "inputRecords": 5,
+      "previousInputRecords": 0,
+      "platformAssignments": 5,
+      "uncoveredPlatforms": []
+    },
+    "fallout-4": {
+      "before": 0,
+      "after": 5,
+      "inputRecords": 5,
+      "previousInputRecords": 0,
+      "platformAssignments": 5,
+      "uncoveredPlatforms": []
+    },
+    "sims-2-legacy": {
+      "before": 0,
+      "after": 3,
+      "inputRecords": 3,
+      "previousInputRecords": 0,
+      "platformAssignments": 3,
+      "uncoveredPlatforms": []
+    },
+    "sims-3": {
+      "before": 0,
+      "after": 5,
+      "inputRecords": 5,
+      "previousInputRecords": 0,
+      "platformAssignments": 5,
+      "uncoveredPlatforms": [
+        "mac"
+      ]
+    },
+    "saints-row-2": {
+      "before": 0,
+      "after": 8,
+      "inputRecords": 8,
+      "previousInputRecords": 0,
+      "platformAssignments": 24,
+      "uncoveredPlatforms": []
+    },
+    "saints-row-the-third": {
+      "before": 0,
+      "after": 5,
+      "inputRecords": 5,
+      "previousInputRecords": 0,
+      "platformAssignments": 15,
+      "uncoveredPlatforms": []
+    },
+    "saints-row-iv": {
+      "before": 0,
+      "after": 4,
+      "inputRecords": 4,
+      "previousInputRecords": 0,
+      "platformAssignments": 4,
+      "uncoveredPlatforms": [
+        "ps3",
+        "xbox-360"
+      ]
+    },
+    "doom-3": {
+      "before": 0,
+      "after": 3,
+      "inputRecords": 3,
+      "previousInputRecords": 0,
+      "platformAssignments": 3,
+      "uncoveredPlatforms": [
+        "xbox-original"
+      ]
+    }
+  },
+  "totalEntries": 549,
+  "totalInputRecords": 1060,
+  "totalPlatformAssignments": 1814,
+  "evidenceClassCounts": {
+    "legacy_unclassified_not_device_tested": 76,
+    "single_source_reported": 319,
+    "conflicting_reports": 2,
+    "officially_documented": 91,
+    "legacy_multi_source_not_device_tested": 59,
+    "legacy_conflicting_reports_not_device_tested": 2
+  },
+  "inputMethodCounts": {
+    "button_sequence": 455,
+    "command": 42,
+    "phone_number": 106,
+    "phrase": 78,
+    "typed_code": 379
+  },
+  "deviceTested": 0,
+  "reportedGtaVI": 61,
+  "gtaVIGamesRadarMatches": 61,
+  "gtaVIPowerPyxMatches": 58,
+  "stagedInputs": 10,
+  "commandTemplates": 34,
+  "newGameCount": 20,
+  "activeGtaVI": 61,
+  "gtaVIArchiveNote": "Original 61 GTA VI records kept byte-for-byte in games/gta-vi.json; gta-vi-reports.json preserved for audit only, not manifest referenced."
 }

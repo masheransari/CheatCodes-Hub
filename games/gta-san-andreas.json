@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-san-andreas",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_expanded_not_device_tested",
   "completeness": "partial_platform_expansion",
   "cheats": [
     {
       "id": "gta-san-andreas-health-money",
-      "title": "Health armor and cash",
-      "description": "Activates health armor and cash.",
+      "title": "Fill health and armor and collect $250,000",
+      "description": "Fill health and armor and collect $250,000.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
           "sa2",
           "sa_ps_gtamaster",
-          "sa_ps_vandal"
-        ]
+          "sa_ps_vandal",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -28,7 +31,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -40,25 +44,76 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "typed_code",
+          "value": "INEEDSOMEHELP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R2, L1, CROSS, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, ZR, L, B, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, A, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-jetpack",
-      "title": "Equip jetpack",
-      "description": "Activates equip jetpack.",
+      "title": "Equip a jetpack",
+      "description": "Equip a jetpack.",
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
           "sa2",
           "sa_ps_gtamaster",
-          "sa_ps_vandal"
-        ]
+          "sa_ps_vandal",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -68,7 +123,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -80,25 +136,76 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "typed_code",
+          "value": "YECGAA",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, L2, R1, R2, UP, DOWN, LEFT, RIGHT, L1, L2, R1, R2, UP, DOWN, LEFT, RIGHT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L, ZL, R, ZR, UP, DOWN, LEFT, RIGHT, L, ZL, R, ZR, UP, DOWN, LEFT, RIGHT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, LB, LT, RB, RT, UP, DOWN, LEFT, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-tank",
-      "title": "Spawn Rhino tank",
-      "description": "Activates spawn rhino tank.",
+      "title": "Spawn a Rhino",
+      "description": "Spawn a Rhino.",
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
           "sa2",
           "sa_ps_gtamaster",
-          "sa_ps_vandal"
-        ]
+          "sa_ps_vandal",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -108,7 +215,8 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
         },
         {
@@ -120,23 +228,53 @@
           "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TIMETOKICKASS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, B, LB, B, B, B, LB, LT, RB, Y, B, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-weapons1",
-      "title": "Weapon set one",
-      "description": "Activates weapon set one.",
+      "title": "Equip the first weapon loadout",
+      "description": "Equip the first weapon loadout.",
       "category": "weapons",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -146,25 +284,87 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "THUGSARMOURY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R2, L1, R2, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R2, L1, R2, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, ZR, L, ZR, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, RT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-weapons2",
-      "title": "Weapon set two",
-      "description": "Activates weapon set two.",
+      "title": "Equip the second weapon loadout",
+      "description": "Equip the second weapon loadout.",
       "category": "weapons",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -174,25 +374,87 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "KJKSZPJ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R2, L1, R2, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, DOWN, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R2, L1, R2, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, DOWN, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, ZR, L, ZR, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, DOWN, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, RT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, DOWN, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-weapons3",
-      "title": "Weapon set three",
-      "description": "Activates weapon set three.",
+      "title": "Equip the third weapon loadout",
+      "description": "Equip the third weapon loadout.",
       "category": "weapons",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -202,25 +464,56 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
+        },
+        {
+          "method": "typed_code",
+          "value": "NUTTERSTOYS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RT, LB, RT, LEFT, DOWN, RIGHT, UP, LEFT, DOWN, DOWN, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-wanted-clear",
-      "title": "Clear wanted stars",
-      "description": "Activates clear wanted stars.",
+      "title": "Reset the wanted meter",
+      "description": "Reset the wanted meter.",
       "category": "wanted",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -230,25 +523,87 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ASNAEB",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R1, CIRCLE, R2, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R1, CIRCLE, R2, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, R, A, ZR, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RB, B, RT, UP, DOWN, UP, DOWN, UP, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-wanted-never",
-      "title": "Prevent new wanted level",
-      "description": "Activates prevent new wanted level.",
+      "title": "Freeze the current wanted level",
+      "description": "Freeze the current wanted level.",
       "category": "wanted",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -258,25 +613,87 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "IDOASIPLEASE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, RIGHT, CIRCLE, RIGHT, LEFT, SQUARE, TRIANGLE, UP",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, RIGHT, CIRCLE, RIGHT, LEFT, SQUARE, TRIANGLE, UP",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, RIGHT, A, RIGHT, LEFT, Y, X, UP",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, RIGHT, B, RIGHT, LEFT, X, Y, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-parachute",
-      "title": "Equip parachute",
-      "description": "Activates equip parachute.",
+      "title": "Equip a parachute",
+      "description": "Equip a parachute.",
       "category": "equipment",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -286,25 +703,87 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "LETSGOBASEJUMPING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, L1, L2, R1, R2, R2, UP, DOWN, RIGHT, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
             "classic"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, L1, L2, R1, R2, R2, UP, DOWN, RIGHT, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, L, ZL, R, ZR, ZR, UP, DOWN, RIGHT, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, LB, LT, RB, RT, RT, UP, DOWN, RIGHT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-hydra",
-      "title": "Spawn Hydra aircraft",
-      "description": "Activates spawn hydra aircraft.",
+      "title": "Spawn a Hydra",
+      "description": "Spawn a Hydra.",
       "category": "vehicles",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -314,25 +793,45 @@
             "pc"
           ],
           "editionIds": [
-            "classic"
+            "classic",
+            "definitive"
           ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, Y, X, B, A, LB, LB, DOWN, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     },
     {
       "id": "gta-san-andreas-ammo",
-      "title": "Unlimited ammunition",
-      "description": "Activates unlimited ammunition.",
+      "title": "Keep ammunition stocked without reloading",
+      "description": "Keep ammunition stocked without reloading.",
       "category": "weapons",
       "verification": {
         "status": "cross_referenced_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "sa",
-          "sa2"
-        ]
+          "sa2",
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -342,12 +841,5205 @@
             "pc"
           ],
           "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WANRLTW",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, RB, X, RB, LEFT, RT, RB, LEFT, X, DOWN, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-trigger-an-adrenaline-effect",
+      "title": "Trigger an adrenaline effect",
+      "description": "Trigger an adrenaline effect.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MUNASEF",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TAKEACHILLPILL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-increase-cj-s-jump-height",
+      "title": "Increase CJ’s jump height",
+      "description": "Increase CJ’s jump height.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LFGMHAL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "KANGAROO",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, UP, Y, Y, UP, UP, LEFT, RIGHT, X, RT, RT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-allow-full-aiming-from-vehicles",
+      "title": "Allow full aiming from vehicles",
+      "description": "Allow full aiming from vehicles.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OUIQDMW",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "IWANNADRIVEBY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
             "classic"
           ]
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-weapon-skills",
+      "title": "Max out weapon skills",
+      "description": "Max out weapon skills.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "NCSGDAG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "PROFESSIONALKILLER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, X, A, LEFT, RB, RT, LEFT, DOWN, DOWN, LB, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-keep-the-lung-meter-full",
+      "title": "Keep the lung meter full",
+      "description": "Keep the lung meter full.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CVWKXAM",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "MANFROMATLANTIS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, LB, DOWN, DOWN, RT, DOWN, LT, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-body-fat",
+      "title": "Max out body fat",
+      "description": "Max out body fat.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BTCDBCB",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WHOATEALLTHEPIES",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, UP, LEFT, RIGHT, X, B, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-muscle",
+      "title": "Max out muscle",
+      "description": "Max out muscle.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "JYSDSOD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "BUFFMEUP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, UP, LEFT, RIGHT, X, B, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-respect",
+      "title": "Max out respect",
+      "description": "Max out respect.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OGXSDAG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WORSHIPME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, RB, Y, DOWN, RT, A, LB, UP, LT, LT, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-sex-appeal",
+      "title": "Max out sex appeal",
+      "description": "Max out sex appeal.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "EHIBXQS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "HELLOLADIES",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, Y, Y, UP, B, RB, LT, UP, Y, LB, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-max-out-stamina",
+      "title": "Max out stamina",
+      "description": "Max out stamina.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "VKYPQCF",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ICANGOALLNIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-remove-hunger",
+      "title": "Remove hunger",
+      "description": "Remove hunger.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AEDUWNV",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "IAMNEVERHUNGRY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-resist-ordinary-gunfire-and-fire-damage",
+      "title": "Resist ordinary gunfire and fire damage",
+      "description": "Resist ordinary gunfire and fire damage.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BAGUVIX",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "NOONECANHURTME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, CROSS, RIGHT, LEFT, RIGHT, R1, RIGHT, DOWN, UP, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, CROSS, RIGHT, LEFT, RIGHT, R1, RIGHT, DOWN, UP, TRIANGLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, B, RIGHT, LEFT, RIGHT, ZR, RIGHT, DOWN, UP, X",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-strengthen-punches",
+      "title": "Strengthen punches",
+      "description": "Strengthen punches.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IAVENJQ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "STINGLIKEABEE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, LEFT, CROSS, TRIANGLE, R1, CIRCLE, CIRCLE, CIRCLE, L2",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, LEFT, CROSS, TRIANGLE, R1, CIRCLE, CIRCLE, CIRCLE, L2",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, LEFT, B, X, ZR, A, A, A, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, LEFT, A, Y, RB, B, B, B, LT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-remove-body-fat-and-muscle",
+      "title": "Remove body fat and muscle",
+      "description": "Remove body fat and muscle.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "KVGYZQK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "LEANANDMEAN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, UP, LEFT, RIGHT, SQUARE, CIRCLE, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, UP, LEFT, RIGHT, SQUARE, CIRCLE, RIGHT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, UP, UP, LEFT, RIGHT, Y, A, RIGHT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, UP, LEFT, RIGHT, X, B, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-jump-to-six-wanted-stars",
+      "title": "Jump to six wanted stars",
+      "description": "Jump to six wanted stars.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LJSPQK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "BRINGITON",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, RIGHT, CIRCLEE, RIGHT, LEFT, SQUARE, CROSS, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, RIGHT, CIRCLEE, RIGHT, LEFT, SQUARE, CROSS, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, RIGHT, A, RIGHT, LEFT, Y, B, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, RIGHT, B, RIGHT, LEFT, X, A, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-add-two-wanted-stars",
+      "title": "Add two wanted stars",
+      "description": "Add two wanted stars.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OSRBLHH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TURNUPTHEHEAT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R1, CIRCLE, R2, LEFT, RIGHT, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R1, R1, CIRCLE, R2, LEFT, RIGHT, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R, R, A, ZR, LEFT, RIGHT, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, RB, B, RT, LEFT, RIGHT, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-give-cars-nitrous",
+      "title": "Give cars nitrous",
+      "description": "Give cars nitrous.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "COXEFGU",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SPEEDFREAK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, TRIANGLE, R1, L1, UP, SQUARE, TRIANGLE, DOWN, CIRCLEE, L2, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, TRIANGLE, R1, L1, UP, SQUARE, TRIANGLE, DOWN, CIRCLEE, L2, L1, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, X, R, L, UP, Y, X, DOWN, A, ZL, L, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-increase-bicycle-jump-height",
+      "title": "Increase bicycle jump height",
+      "description": "Increase bicycle jump height.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "JHJOECW",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "CJPHONEHOME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, SQUARE, CIRCLE, CIRCLE, SQUARE, CIRCLE, CIRCLE, L1, L2, L2, R1, R2",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, SQUARE, CIRCLE, CIRCLE, SQUARE, CIRCLE, CIRCLE, L1, L2, L2, R1, R2",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, Y, A, A, Y, A, A, L, ZL, ZL, R, ZR",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-let-boats-lift-off",
+      "title": "Let boats lift off",
+      "description": "Let boats lift off.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AFSNMSMW",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "FLYINGFISH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CIRCLE, UP, L1, RIGHT, R1, RIGHT, UP, SQUARE, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CIRCLE, UP, L1, RIGHT, R1, RIGHT, UP, SQUARE, TRIANGLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, A, UP, L, RIGHT, R, RIGHT, UP, Y, X",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-let-cars-lift-off",
+      "title": "Let cars lift off",
+      "description": "Let cars lift off.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "RIPAZHA",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "CHITTYCHITTYBANGBANG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "SQUARE, DOWN, L2, UP, L1, CIRCLE, UP, CROSS, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "SQUARE, DOWN, L2, UP, L1, CIRCLE, UP, CROSS, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, DOWN, ZL, UP, L, A, UP, B, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LB, RB, LB, RIGHT, LEFT, LB, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-protect-the-occupied-car",
+      "title": "Protect the occupied car",
+      "description": "Protect the occupied car.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "JCNRUAD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TOUCHMYCARYOUDIE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-make-struck-cars-float",
+      "title": "Make struck cars float",
+      "description": "Make struck cars float.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BSXSGGC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "BUBBLECARS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-blow-up-vehicles",
+      "title": "Blow up vehicles",
+      "description": "Blow up vehicles.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CPKTNWT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ALLCARSGOBOOM",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, L2, R1, L1, L2, R2, SQUARE, TRIANGLE, CIRCLE, TRIANGLE, L2, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, L2, R1, L1, L2, R2, SQUARE, TRIANGLE, CIRCLE, TRIANGLE, L2, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, ZL, R, L, ZL, ZR, Y, X, A, X, ZL, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, LT, RB, LB, LT, RT, X, Y, B, Y, LT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-hide-vehicle-bodywork",
+      "title": "Hide vehicle bodywork",
+      "description": "Hide vehicle bodywork.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "XICWMD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WHEELSONLYPLEASE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, L1, TRIANGLE, R2, SQUARE, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-sharpen-vehicle-handling",
+      "title": "Sharpen vehicle handling",
+      "description": "Sharpen vehicle handling.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PGGOMOY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "STICKLIKEGLUE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, R1, R1, LEFT, R1, L1, R2, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, R1, R1, LEFT, R1, L1, R2, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, R, R, LEFT, R, L, ZR, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, RB, RB, LEFT, RB, LB, RT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-bloodring-banger",
+      "title": "Spawn a Bloodring Banger",
+      "description": "Spawn a Bloodring Banger.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CQZIJMB",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "OLDSPEEDDEMON",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, R1, CIRCLE, L2, L2, CROSS, R1, L1, LEFT, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, R1, CIRCLE, L2, L2, CROSS, R1, L1, LEFT, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, R, A, ZL, ZL, B, R, L, LEFT, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, RB, B, LT, LT, A, RB, LB, LEFT, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-caddy",
+      "title": "Spawn a Caddy",
+      "description": "Spawn a Caddy.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "RZHSUEW",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "18HOLES",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L1, UP, R1, L2, CROSS, R1, L1, CIRCLE, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L1, UP, R1, L2, CROSS, R1, L1, CIRCLE, CROSS",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, L, UP, R, ZL, B, R, L, A, B",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, LB, UP, RB, LT, A, RB, LB, B, A",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-bulldozer",
+      "title": "Spawn a bulldozer",
+      "description": "Spawn a bulldozer.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "EEGCYXT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ITSALLBULL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, LB, LB, RIGHT, RIGHT, UP, UP, A, LB, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-hotring-racer-a",
+      "title": "Spawn Hotring Racer A",
+      "description": "Spawn Hotring Racer A.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PDNEJOH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "VROCKPOKEY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, B, RT, RIGHT, LB, LT, A, A, X, RB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-hotring-racer-b",
+      "title": "Spawn Hotring Racer B",
+      "description": "Spawn Hotring Racer B.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "VPJTQWV",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, LB, B, RIGHT, LB, RB, RIGHT, UP, B, RT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-monster-truck",
+      "title": "Spawn a monster truck",
+      "description": "Spawn a monster truck.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AGBDLCID",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "MONSTERMASH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, RB, RB, RB, DOWN, Y, Y, A, B, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-quad-bike",
+      "title": "Spawn a quad bike",
+      "description": "Spawn a quad bike.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AKJJYGLC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "FOURWHEELFUN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, DOWN, DOWN, UP, UP, X, B, Y, RB, RT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-hunter",
+      "title": "Spawn a Hunter",
+      "description": "Spawn a Hunter.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OHDUDE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, A, LB, B, B, LB, B, RB, RT, LT, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-rancher",
+      "title": "Spawn a Rancher",
+      "description": "Spawn a Rancher.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "JQNTDMH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "DOUGHNUTHANDICAP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, RIGHT, RIGHT, LB, RIGHT, UP, X, LT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-romero",
+      "title": "Spawn a Romero",
+      "description": "Spawn a Romero.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AQTBCODX",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WHERESTHEFUNERAL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, RT, DOWN, RB, LT, LEFT, RB, LB, LEFT, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-stretch-limo",
+      "title": "Spawn a Stretch limo",
+      "description": "Spawn a Stretch limo.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "KRIJEBR",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "CELEBRITYSTATUS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, UP, LT, LEFT, LEFT, RB, LB, B, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-stunt-plane",
+      "title": "Spawn a stunt plane",
+      "description": "Spawn a stunt plane.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "URKQSRK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "FLYINGTOSTUNT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, UP, LB, LT, DOWN, RB, LB, LB, LEFT, LEFT, A, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-tanker",
+      "title": "Spawn a tanker",
+      "description": "Spawn a tanker.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AMOMHRER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "HITTHEROADJACK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RB, UP, LEFT, RIGHT, RT, UP, RIGHT, X, RIGHT, LT, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-trashmaster",
+      "title": "Spawn a Trashmaster",
+      "description": "Spawn a Trashmaster.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "UBHYZHQ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TRUEGRIME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, RB, B, RB, LEFT, LEFT, RB, LB, B, RIGHT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-spawn-a-vortex-hovercraft",
+      "title": "Spawn a Vortex hovercraft",
+      "description": "Spawn a Vortex hovercraft.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "KGGGDKP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "IWANTTOHOVER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-populate-areas-with-gang-members",
+      "title": "Populate areas with gang members",
+      "description": "Populate areas with gang members.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MROEMZH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ONLYHOMIESALLOWED",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, RIGHT, RIGHT, LEFT, CROSS, DOWN, UP, SQUARE, RIGHT, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, RIGHT, RIGHT, LEFT, CROSS, DOWN, UP, SQUARE, RIGHT, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, RIGHT, RIGHT, RIGHT, LEFT, B, DOWN, UP, Y, RIGHT, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-hand-the-streets-to-gangs",
+      "title": "Hand the streets to gangs",
+      "description": "Hand the streets to gangs.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BIFBUZZ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "BETTERSTAYINDOORS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, UP, R1, R1, LEFT, R1, R1, R2, RIGHT, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, UP, R1, R1, LEFT, R1, R1, R2, RIGHT, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZL, UP, R, R, LEFT, R, R, ZR, RIGHT, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LT, UP, RB, RB, LEFT, RB, RB, RT, RIGHT, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-recruit-pedestrians-with-rocket-launchers",
+      "title": "Recruit pedestrians with rocket launchers",
+      "description": "Recruit pedestrians with rocket launchers.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ZSOXFSQ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ROCKETMAYHEM",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, R2, R2, CROSS, L2, L1, R1, L2, DOWN, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, R2, R2, CROSS, L2, L1, R1, L2, DOWN, CROSS",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, ZR, ZR, B, ZL, L, R, ZL, DOWN, B",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-recruit-pedestrians-with-rifles",
+      "title": "Recruit pedestrians with rifles",
+      "description": "Recruit pedestrians with rifles.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BMTPWHR",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "NOONECANSTOPUS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-recruit-pedestrians-with-pistols",
+      "title": "Recruit pedestrians with pistols",
+      "description": "Recruit pedestrians with pistols.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "SJMAHPE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "WANNABEINMYGANG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, SQUARE, UP, R2, R2, UP, RIGHT, RIGHT, UP",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, SQUARE, UP, R2, R2, UP, RIGHT, RIGHT, UP",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, Y, UP, ZR, ZR, UP, RIGHT, RIGHT, UP",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, X, UP, RT, RT, UP, RIGHT, RIGHT, UP",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-trigger-chaotic-pedestrian-behavior",
+      "title": "Trigger chaotic pedestrian behavior",
+      "description": "Trigger chaotic pedestrian behavior.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AJLOJYQY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ROUGHNEIGHBOURHOOD",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, RIGHT, L1, TRIANGLE, RIGHT, RIGHT, R1, L1, RIGHT, L1, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, RIGHT, L1, TRIANGLE, RIGHT, RIGHT, R1, L1, RIGHT, L1, L1, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZL, RIGHT, L, X, RIGHT, RIGHT, R, L, RIGHT, L, L, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LT, RIGHT, LB, Y, RIGHT, RIGHT, RB, LB, RIGHT, LB, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-dress-pedestrians-as-elvis",
+      "title": "Dress pedestrians as Elvis",
+      "description": "Dress pedestrians as Elvis.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ASBHGRB",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "BLUESUEDESHOES",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, CIRCLE, TRIANGLE, L1, L1, SQUARE, L2, UP, DOWN, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, CIRCLE, TRIANGLE, L1, L1, SQUARE, L2, UP, DOWN, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L, A, X, L, L, Y, ZL, UP, DOWN, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LB, B, Y, LB, LB, X, LT, UP, DOWN, LEFT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-start-a-street-riot",
+      "title": "Start a street riot",
+      "description": "Start a street riot.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IOJUFZN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "STATEOFEMERGENCY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, LEFT, CROSS, R2, R1, L2, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, LEFT, CROSS, R2, R1, L2, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, LEFT, B, ZR, R, ZL, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, LEFT, UP, LEFT, A, RT, RB, LT, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-put-cj-under-attack",
+      "title": "Put CJ under attack",
+      "description": "Put CJ under attack.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BAGOWPG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "STOPPICKINGONME",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, UP, UP, CROSS, R2, R1, L2, L2",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, UP, UP, CROSS, R2, R1, L2, L2",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, UP, UP, B, ZR, R, ZL, ZL",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-send-armed-pedestrians-after-cj",
+      "title": "Send armed pedestrians after CJ",
+      "description": "Send armed pedestrians after CJ.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BGLUAWML",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ATTACKOFTHEVILLAGEPEOPLE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, L1, UP, SQUARE, DOWN, CROSS, L2, TRIANGLE, DOWN, R1, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, L1, UP, SQUARE, DOWN, CROSS, L2, TRIANGLE, DOWN, R1, L1, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, L, UP, Y, DOWN, B, ZL, X, DOWN, R, L, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-arm-pedestrians",
+      "title": "Arm pedestrians",
+      "description": "Arm pedestrians.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FOOOXFT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SURROUNDEDBYNUTTERS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, R1, CROSS, TRIANGLE, CROSS, TRIANGLE, UP, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, R1, CROSS, TRIANGLE, CROSS, TRIANGLE, UP, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, R, B, X, B, X, UP, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-use-a-beach-theme",
+      "title": "Use a beach theme",
+      "description": "Use a beach theme.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CIKGCGX",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "LIFESABEACH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, UP, DOWN, DOWN, SQUARE, CIRCLE, L1, R1, TRIANGLE, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, UP, DOWN, DOWN, SQUARE, CIRCLE, L1, R1, TRIANGLE, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, UP, DOWN, DOWN, Y, A, L, R, X, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, UP, DOWN, DOWN, X, B, LB, RB, Y, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-use-a-carnival-theme",
+      "title": "Use a carnival theme",
+      "description": "Use a carnival theme.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PRIEBJ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "CRAZYTOWN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, TRIANGLE, L1, SQUARE, SQUARE, CIRCLE, SQUARE, DOWN, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, TRIANGLE, L1, SQUARE, SQUARE, CIRCLE, SQUARE, DOWN, CIRCLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, X, L, Y, Y, A, Y, DOWN, A",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, Y, LB, X, X, B, X, DOWN, B",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-use-a-countryside-theme",
+      "title": "Use a countryside theme",
+      "description": "Use a countryside theme.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "FVTMNBZ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "HICKSVILLE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, L1, R1, R1, L2, L1, R2, DOWN, LEFT, UP",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, L1, R1, R1, L2, L1, R2, DOWN, LEFT, UP",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L, L, R, R, ZL, L, ZR, DOWN, LEFT, UP",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-use-a-triad-theme",
+      "title": "Use a triad theme",
+      "description": "Use a triad theme.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AFPHULTL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "NINJATOWN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, CROSS, DOWN, R2, L2, CIRCLE, R1, CIRCLE, SQUARE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, CROSS, DOWN, R2, L2, CIRCLE, R1, CIRCLE, SQUARE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, B, DOWN, ZR, ZL, A, R, A, Y",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-empty-much-of-the-street-traffic",
+      "title": "Empty much of the street traffic",
+      "description": "Empty much of the street traffic.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "THGLOJ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "GHOSTTOWN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, DOWN, UP, R2, DOWN, TRIANGLE, L1, TRIANGLE, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CROSS, DOWN, UP, R2, DOWN, TRIANGLE, L1, TRIANGLE, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, DOWN, UP, ZR, DOWN, X, L, X, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-make-drivers-aggressive",
+      "title": "Make drivers aggressive",
+      "description": "Make drivers aggressive.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "YLTEICZ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "ALLDRIVERSARECRIMINALS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CIRCLE, R1, L2, LEFT, R1, L1, R2, L2",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CIRCLE, R1, L2, LEFT, R1, L1, R2, L2",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, A, R, ZL, LEFT, R, L, ZR, ZL",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-turn-all-traffic-lights-green",
+      "title": "Turn all traffic lights green",
+      "description": "Turn all traffic lights green.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ZEIIVG",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, R1, UP, L2, L2, LEFT, R1, L1, R1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, R1, UP, L2, L2, LEFT, R1, L1, R1, R1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, R, UP, ZL, ZL, LEFT, R, L, R, R",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-turn-traffic-black",
+      "title": "Turn traffic black",
+      "description": "Turn traffic black.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IOWDLAC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SOLONGASITSBLACK",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L2, UP, R1, LEFT, CROSS, R1, L1, LEFT, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L2, UP, R1, LEFT, CROSS, R1, L1, LEFT, CIRCLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, ZL, UP, R, LEFT, B, R, L, LEFT, A",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-turn-traffic-pink",
+      "title": "Turn traffic pink",
+      "description": "Turn traffic pink.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LLQPFBN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "PINKISTHENEWCOOL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L1, DOWN, L2, LEFT, CROSS, R1, L1, RIGHT, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, L1, DOWN, L2, LEFT, CROSS, R1, L1, RIGHT, CIRCLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, L, DOWN, ZL, LEFT, B, R, L, RIGHT, A",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-fill-traffic-with-inexpensive-cars",
+      "title": "Fill traffic with inexpensive cars",
+      "description": "Fill traffic with inexpensive cars.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "BGKGTJH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "EVERYONEISPOOR",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, RIGHT, L1, UP, CROSS, L1, L2, R2, R1, L1, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, RIGHT, L1, UP, CROSS, L1, L2, R2, R1, L1, L1, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZL, RIGHT, L, UP, B, L, ZL, ZR, R, L, L, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-fill-traffic-with-sports-cars",
+      "title": "Fill traffic with sports cars",
+      "description": "Fill traffic with sports cars.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "GUSNDHE",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "EVERYONEISRICH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, L1, R1, UP, RIGHT, UP, CROSS, L2, CROSS, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, L1, R1, UP, RIGHT, UP, CROSS, L2, CROSS, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, L, R, UP, RIGHT, UP, B, ZL, B, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-slow-gameplay",
+      "title": "Slow gameplay",
+      "description": "Slow gameplay.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LIYOAAY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SLOWITDOWN",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, RIGHT, DOWN, SQUARE, R2, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, RIGHT, DOWN, SQUARE, R2, R1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, UP, RIGHT, DOWN, Y, ZR, R",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, X, RT, RB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-speed-up-gameplay",
+      "title": "Speed up gameplay",
+      "description": "Speed up gameplay.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PPGWJHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SPEEDITUP",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, RIGHT, DOWN, L2, L1, SQUARE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "TRIANGLE, UP, RIGHT, DOWN, L2, L1, SQUARE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "X, UP, RIGHT, DOWN, ZL, L, Y",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, UP, RIGHT, DOWN, LT, LB, X",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-accelerate-the-clock",
+      "title": "Accelerate the clock",
+      "description": "Accelerate the clock.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "YSOHNUL",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TIMEJUSTFLIESBY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, CIRCLE, L1, SQUARE, L1, SQUARE, SQUARE, SQUARE, L1, TRIANGLE, CIRCLE, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "CIRCLE, CIRCLE, L1, SQUARE, L1, SQUARE, SQUARE, SQUARE, L1, TRIANGLE, CIRCLE, TRIANGLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "A, A, L, Y, L, Y, Y, Y, L, X, A, X",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "B, B, LB, X, LB, X, X, X, LB, Y, B, Y",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-keep-the-clock-at-9-p-m",
+      "title": "Keep the clock at 9 p.m.",
+      "description": "Keep the clock at 9 p.m..",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "OFVIAC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "DONTBRINGONTHENIGHT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, L2, R1, RIGHT, SQUARE, SQUARE, L1, L2, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, L2, R1, RIGHT, SQUARE, SQUARE, L1, L2, CROSS",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, ZL, R, RIGHT, Y, Y, L, ZL, B",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LEFT, LEFT, LT, RB, RIGHT, X, X, LB, LT, A",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-keep-the-clock-at-midnight",
+      "title": "Keep the clock at midnight",
+      "description": "Keep the clock at midnight.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "XJVSNAJ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "NIGHTPROWLER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "SQUARE, L1, R1, RIGHT, CROSS, UP, L1, LEFT, LEFT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "SQUARE, L1, R1, RIGHT, CROSS, UP, L1, LEFT, LEFT",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "Y, L, R, RIGHT, B, UP, L, LEFT, LEFT",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type the code during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-bring-in-cloud-cover",
+      "title": "Bring in cloud cover",
+      "description": "Bring in cloud cover.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ALNSFMZO",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "DULLDULLDAY",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, DOWN, DOWN, LEFT, SQUARE, LEFT, R2, SQUARE, CROSS, R1, L1, L1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L2, DOWN, DOWN, LEFT, SQUARE, LEFT, R2, SQUARE, CROSS, R1, L1, L1",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZL, DOWN, DOWN, LEFT, Y, LEFT, ZR, Y, B, R, L, L",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "LT, DOWN, DOWN, LEFT, X, LEFT, RT, X, A, RB, LB, LB",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-bring-in-fog",
+      "title": "Bring in fog",
+      "description": "Bring in fog.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CFVFGMJ",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "CANTSEEWHEREIMGOING",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, CROSS",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, CROSS",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, B, L, L, ZL, ZL, ZL, B",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, A",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-make-it-rain",
+      "title": "Make it rain",
+      "description": "Make it rain.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AUIFRVQS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "STAYINANDWATCHTV",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, CIRCLE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, B, L, L, ZL, ZL, ZL, A",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, B",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-start-a-sandstorm",
+      "title": "Start a sandstorm",
+      "description": "Start a sandstorm.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "CWJXUOC",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SANDINMYEARS",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, L1, L1, L2, L2, L1, L2, R1, R2",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, L1, L1, L2, L2, L1, L2, R1, R2",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, L, L, ZL, ZL, L, ZL, R, ZR",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, DOWN, LB, LB, LT, LT, LB, LT, RB, RT",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-set-sunny-weather",
+      "title": "Set sunny weather",
+      "description": "Set sunny weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "MGHXYRM",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "SCOTTISHSUMMER",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, SQUARE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, SQUARE",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, B, L, L, ZL, ZL, ZL, Y",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, X",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-san-andreas-set-very-sunny-weather",
+      "title": "Set very sunny weather",
+      "description": "Set very sunny weather.",
+      "category": "weather",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sa-pcg",
+          "exp-trilogy-xb-vandal"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ICIKPYH",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "typed_code",
+          "value": "TOODAMNHOT",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic",
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, DOWN",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "R2, CROSS, L1, L1, L2, L2, L2, DOWN",
+          "platformIds": [
+            "ps4",
+            "ps5"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "ZR, B, L, L, ZL, ZL, ZL, DOWN",
+          "platformIds": [
+            "switch"
+          ],
+          "editionIds": [
+            "definitive"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "RT, A, LB, LB, LT, LT, LT, DOWN",
+          "platformIds": [
+            "xbox-one",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "definitive"
+          ],
+          "activationInstructions": "Enter the sequence during active Definitive Edition story gameplay using the D-pad for directions."
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Type Windows codes during gameplay, or enter the controller sequence in the listed console edition during gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
     }
   ]
 }

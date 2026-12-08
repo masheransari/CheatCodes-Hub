@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "gameId": "undead-nightmare",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "undead-nightmare-enable-invincibility",
+      "title": "Enable invincibility",
+      "description": "Enable invincibility.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "he gives strength to the weak",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-give-unlimited-dead-eye",
+      "title": "Give unlimited Dead Eye",
+      "description": "Give unlimited Dead Eye.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i don't understand imnfinity",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-give-horses-unlimited-stamina",
+      "title": "Give horses unlimited stamina",
+      "description": "Give horses unlimited stamina.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "make hay while the sun shines",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-give-unlimited-ammunition",
+      "title": "Give unlimited ammunition",
+      "description": "Give unlimited ammunition.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "abundance is everywhere",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-spawn-a-horse",
+      "title": "Spawn a horse",
+      "description": "Spawn a horse.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "beasts and man together",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-equip-the-first-weapon-bundle",
+      "title": "Equip the first weapon bundle",
+      "description": "Equip the first weapon bundle.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "it's my constitutional right",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-equip-the-second-weapon-bundle",
+      "title": "Equip the second weapon bundle",
+      "description": "Equip the second weapon bundle.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i'm an american. i need guns",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-apply-a-sepia-tint",
+      "title": "Apply a sepia tint",
+      "description": "Apply a sepia tint.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "the old ways is the best ways",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    },
+    {
+      "id": "undead-nightmare-give-the-player-a-drunken-effect",
+      "title": "Give the player a drunken effect",
+      "description": "Give the player a drunken effect.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-undead-ireddead"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phrase",
+          "value": "i'm drunk as a skunk and twice as smelly",
+          "platformIds": [
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "standalone"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Pause, open Options → Cheats, enter the phrase including punctuation, and then toggle the entry.",
+      "warnings": [
+        "Some main-story cheats fail in this campaign. Autosaving and trophies or achievements are affected."
+      ]
+    }
+  ]
+}

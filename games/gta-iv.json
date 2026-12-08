@@ -1,24 +1,27 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-iv",
-  "lastReviewed": "2026-11-22",
+  "lastReviewed": "2026-12-08",
   "contentStatus": "research_expanded_not_device_tested",
   "completeness": "partial_base_game_only",
   "cheats": [
     {
       "id": "gta-iv-armor",
-      "title": "Refill health and armor",
-      "description": "Refill health and armor.",
+      "title": "Restore health and body armor",
+      "description": "Restore health and body armor.",
       "category": "health",
       "requiresUnlock": false,
       "onlineOnly": false,
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -30,23 +33,43 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "362-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
+      ],
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
       ]
     },
     {
       "id": "gta-iv-health-weapons",
-      "title": "Refill health and receive weapons",
-      "description": "Refill health and receive weapons.",
+      "title": "Restore health and ammunition",
+      "description": "Restore health and ammunition.",
       "category": "health",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -58,27 +81,47 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "482-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
     },
     {
       "id": "gta-iv-weapons-basic",
-      "title": "Obtain basic weapons",
-      "description": "Obtain basic weapons.",
+      "title": "Equip the basic weapon set",
+      "description": "Equip the basic weapon set.",
       "category": "weapons",
       "requiresUnlock": false,
       "onlineOnly": false,
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -90,25 +133,45 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "486-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
+      ],
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
       ]
     },
     {
       "id": "gta-iv-weapons-advanced",
-      "title": "Obtain advanced weapons",
-      "description": "Obtain advanced weapons.",
+      "title": "Equip the advanced weapon set",
+      "description": "Equip the advanced weapon set.",
       "category": "weapons",
       "requiresUnlock": false,
       "onlineOnly": false,
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -120,23 +183,43 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "486-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
+      ],
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
       ]
     },
     {
       "id": "gta-iv-wanted-clear",
-      "title": "Clear wanted stars",
-      "description": "Clear wanted stars.",
+      "title": "Clear the wanted meter",
+      "description": "Clear the wanted meter.",
       "category": "wanted",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -148,27 +231,47 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "267-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
       ],
       "requiresUnlock": false,
-      "onlineOnly": false
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
     },
     {
       "id": "gta-iv-wanted-up",
-      "title": "Increase wanted stars",
-      "description": "Increase wanted stars.",
+      "title": "Raise the wanted meter",
+      "description": "Raise the wanted meter.",
       "category": "wanted",
       "requiresUnlock": false,
       "onlineOnly": false,
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -180,25 +283,45 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "267-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
+      ],
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
       ]
     },
     {
       "id": "gta-iv-weather",
-      "title": "Change weather",
-      "description": "Change weather.",
-      "category": "world",
+      "title": "Cycle weather",
+      "description": "Cycle weather.",
+      "category": "weather",
       "requiresUnlock": false,
       "onlineOnly": false,
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-22",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
           "iv2",
-          "gta4_gamesradar"
-        ]
+          "gta4_gamesradar",
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "legacy_unclassified_not_device_tested"
       },
       "inputs": [
         {
@@ -210,9 +333,1148 @@
             "xbox-360"
           ],
           "editionIds": [
-            "base"
+            "base",
+            "tlad",
+            "tbogt"
           ]
+        },
+        {
+          "method": "phone_number",
+          "value": "468-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
         }
+      ],
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-enable-explosive-sniper-rounds",
+      "title": "Enable explosive sniper rounds",
+      "description": "Enable explosive sniper rounds.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "486-555-2526",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "486-555-2526",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-the-fib-buffalo",
+      "title": "Spawn the FIB Buffalo",
+      "description": "Spawn the FIB Buffalo.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-cognoscenti",
+      "title": "Spawn a Cognoscenti",
+      "description": "Spawn a Cognoscenti.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-0142",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-0142",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-turismo",
+      "title": "Spawn a Turismo",
+      "description": "Spawn a Turismo.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-0147",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-0147",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-super-gt",
+      "title": "Spawn a Super GT",
+      "description": "Spawn a Super GT.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-0168",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-0168",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-comet",
+      "title": "Spawn a Comet",
+      "description": "Spawn a Comet.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-0175",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-0175",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-an-nrg-900",
+      "title": "Spawn an NRG 900",
+      "description": "Spawn an NRG 900.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "625-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "625-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-sanchez",
+      "title": "Spawn a Sanchez",
+      "description": "Spawn a Sanchez.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "625-555-0150",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "625-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-an-annihilator",
+      "title": "Spawn an Annihilator",
+      "description": "Spawn an Annihilator.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "359-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "359-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-jetmax",
+      "title": "Spawn a Jetmax",
+      "description": "Spawn a Jetmax.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "938-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base",
+            "tlad",
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "938-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": null
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-an-innovation",
+      "title": "Spawn an Innovation",
+      "description": "Spawn an Innovation.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "245-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "245-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-double-t-custom",
+      "title": "Spawn a Double T Custom",
+      "description": "Spawn a Double T Custom.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "245-555-0125",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "245-555-0125",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-hexer",
+      "title": "Spawn a Hexer",
+      "description": "Spawn a Hexer.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "245-555-0150",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "245-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-hakuchou-custom",
+      "title": "Spawn a Hakuchou Custom",
+      "description": "Spawn a Hakuchou Custom.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "245-555-0199",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "245-555-0199",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-slamvan",
+      "title": "Spawn a Slamvan",
+      "description": "Spawn a Slamvan.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "826-555-0100",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "826-555-0100",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-gang-burrito",
+      "title": "Spawn a Gang Burrito",
+      "description": "Spawn a Gang Burrito.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "826-555-0150",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tlad"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "826-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tlad"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-bullet-gt",
+      "title": "Spawn a Bullet GT",
+      "description": "Spawn a Bullet GT.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "227-555-9666",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "227-555-9666",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-an-apc",
+      "title": "Spawn an APC",
+      "description": "Spawn an APC.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "272-555-8265",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "272-555-8265",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-buzzard",
+      "title": "Spawn a Buzzard",
+      "description": "Spawn a Buzzard.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "359-555-2899",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "359-555-2899",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-an-akuma",
+      "title": "Spawn an Akuma",
+      "description": "Spawn an Akuma.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "625-555-0200",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "625-555-0200",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-vader",
+      "title": "Spawn a Vader",
+      "description": "Spawn a Vader.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "625-555-3273",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "625-555-3273",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-spawn-a-floater",
+      "title": "Spawn a Floater",
+      "description": "Spawn a Floater.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "938-555-0150",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "938-555-0150",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-enable-explosive-melee",
+      "title": "Enable explosive melee",
+      "description": "Enable explosive melee.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "276-555-2666",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "276-555-2666",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
+      ]
+    },
+    {
+      "id": "gta-iv-equip-a-parachute",
+      "title": "Equip a parachute",
+      "description": "Equip a parachute.",
+      "category": "equipment",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-iv-sixstars",
+          "exp-iv-sixstar"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "359-555-7272",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "tbogt"
+          ]
+        },
+        {
+          "method": "phone_number",
+          "value": "359-555-7272",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "complete"
+          ],
+          "playableEpisode": "tbogt"
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the in-game phone, open its keypad and dial the number in the specified story episode.",
+      "warnings": [
+        "Some phone codes block specific achievements or trophies in the current session. Use a clean save to pursue them."
       ]
     }
   ]

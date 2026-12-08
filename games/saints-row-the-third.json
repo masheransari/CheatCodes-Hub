@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "gameId": "saints-row-the-third",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "saints-row-the-third-add-100-000",
+      "title": "Add $100,000",
+      "description": "Add $100,000.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr3-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "cheese",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the phone’s Extras menu, add the code under Cheats, and activate the entry.",
+      "warnings": [
+        "Activating cheats can disable autosave and achievements."
+      ]
+    },
+    {
+      "id": "saints-row-the-third-grant-the-weapon-loadout",
+      "title": "Grant the weapon loadout",
+      "description": "Grant the weapon loadout.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr3-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "letsrock",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the phone’s Extras menu, add the code under Cheats, and activate the entry.",
+      "warnings": [
+        "Activating cheats can disable autosave and achievements."
+      ]
+    },
+    {
+      "id": "saints-row-the-third-remove-sprint-limits",
+      "title": "Remove sprint limits",
+      "description": "Remove sprint limits.",
+      "category": "player",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr3-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "runfast",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the phone’s Extras menu, add the code under Cheats, and activate the entry.",
+      "warnings": [
+        "Activating cheats can disable autosave and achievements."
+      ]
+    },
+    {
+      "id": "saints-row-the-third-repair-the-occupied-car",
+      "title": "Repair the occupied car",
+      "description": "Repair the occupied car.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr3-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "repaircar",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the phone’s Extras menu, add the code under Cheats, and activate the entry.",
+      "warnings": [
+        "Activating cheats can disable autosave and achievements."
+      ]
+    },
+    {
+      "id": "saints-row-the-third-increase-police-notoriety",
+      "title": "Increase police notoriety",
+      "description": "Increase police notoriety.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr3-gr"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "pissoffpigs",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Open the phone’s Extras menu, add the code under Cheats, and activate the entry.",
+      "warnings": [
+        "Activating cheats can disable autosave and achievements."
+      ]
+    }
+  ]
+}

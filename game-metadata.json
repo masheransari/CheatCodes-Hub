@@ -1,0 +1,241 @@
+{
+  "sims-4": {
+    "initialReleaseYear": 2014,
+    "developer": "Maxis",
+    "publisher": "Electronic Arts",
+    "edition": "base",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Household life simulation with separate Live and Build tools."
+  },
+  "age-of-empires-ii-de": {
+    "initialReleaseYear": 2019,
+    "developer": "Forgotten Empires and partners",
+    "publisher": "Xbox Game Studios",
+    "edition": "definitive",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Remastered historical strategy game with single-player chat codes."
+  },
+  "age-of-mythology-retold": {
+    "initialReleaseYear": 2024,
+    "developer": "World’s Edge and Forgotten Empires",
+    "publisher": "Xbox Game Studios",
+    "edition": "retold",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Mythological strategy remaster with scenario and chat cheats."
+  },
+  "warcraft-iii": {
+    "initialReleaseYear": 2002,
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "edition": "classic",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Fantasy strategy campaign with chat-entered single-player cheats."
+  },
+  "starcraft": {
+    "initialReleaseYear": 1998,
+    "developer": "Blizzard Entertainment",
+    "publisher": "Blizzard Entertainment",
+    "edition": "classic",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Science-fiction strategy game with campaign and custom-match cheat phrases."
+  },
+  "red-dead-redemption": {
+    "initialReleaseYear": 2010,
+    "developer": "Rockstar San Diego",
+    "publisher": "Rockstar Games",
+    "edition": "story",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Western open-world story with an Options menu for cheat phrases."
+  },
+  "undead-nightmare": {
+    "initialReleaseYear": 2010,
+    "developer": "Rockstar San Diego",
+    "publisher": "Rockstar Games",
+    "edition": "standalone",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Horror campaign set in the Red Dead Redemption world."
+  },
+  "gta-liberty-city-stories": {
+    "initialReleaseYear": 2005,
+    "developer": "Rockstar Leeds and Rockstar North",
+    "publisher": "Rockstar Games",
+    "edition": "classic",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Portable Liberty City campaign with gameplay button sequences."
+  },
+  "gta-vice-city-stories": {
+    "initialReleaseYear": 2006,
+    "developer": "Rockstar Leeds and Rockstar North",
+    "publisher": "Rockstar Games",
+    "edition": "classic",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Vice City prequel with portable and PS2 controller inputs."
+  },
+  "gta-chinatown-wars": {
+    "initialReleaseYear": 2009,
+    "developer": "Rockstar Leeds and Rockstar North",
+    "publisher": "Rockstar Games",
+    "edition": "base",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Liberty City adventure with device-specific cheat entry methods."
+  },
+  "doom-1993": {
+    "initialReleaseYear": 1993,
+    "developer": "id Software",
+    "publisher": "id Software",
+    "edition": "original-dos",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Original DOS release of the first-person action game."
+  },
+  "doom-ii": {
+    "initialReleaseYear": 1994,
+    "developer": "id Software",
+    "publisher": "GT Interactive",
+    "edition": "original-dos",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Original DOS release of the first-person action game."
+  },
+  "skyrim": {
+    "initialReleaseYear": 2011,
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "edition": "original-pc",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Fantasy role-playing game with a Windows developer console."
+  },
+  "fallout-4": {
+    "initialReleaseYear": 2015,
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda Softworks",
+    "edition": "base",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Open-world role-playing game with a Windows developer console."
+  },
+  "sims-2-legacy": {
+    "initialReleaseYear": 2025,
+    "developer": "Maxis",
+    "publisher": "Electronic Arts",
+    "edition": "legacy",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Windows rerelease of the household simulation with an in-game cheat bar."
+  },
+  "sims-3": {
+    "initialReleaseYear": 2009,
+    "developer": "Maxis / The Sims Studio",
+    "publisher": "Electronic Arts",
+    "edition": "base",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Household simulation with an in-game cheat console."
+  },
+  "saints-row-2": {
+    "initialReleaseYear": 2008,
+    "developer": "Volition",
+    "publisher": "THQ",
+    "edition": "base",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Stilwater campaign with phone-dialed cheats."
+  },
+  "saints-row-the-third": {
+    "initialReleaseYear": 2011,
+    "developer": "Volition",
+    "publisher": "THQ",
+    "edition": "original",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Steelport campaign with codes entered in the in-game phone."
+  },
+  "saints-row-iv": {
+    "initialReleaseYear": 2013,
+    "developer": "Volition",
+    "publisher": "Deep Silver",
+    "edition": "original",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Open-world simulation campaign with text cheats in the Extras menu."
+  },
+  "doom-3": {
+    "initialReleaseYear": 2004,
+    "developer": "id Software",
+    "publisher": "Activision",
+    "edition": "original",
+    "metadataScope": "initial release and selected edition; platform list is scoped to reviewed availability",
+    "description": "Horror action game with a PC console and separate Xbox inputs."
+  },
+  "gta-iii": {
+    "initialReleaseYear": 2001,
+    "developer": "DMA Design",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "classic",
+      "definitive"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "gta-vice-city": {
+    "initialReleaseYear": 2002,
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "classic",
+      "definitive"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "gta-san-andreas": {
+    "initialReleaseYear": 2004,
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "classic",
+      "definitive"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "gta-iv": {
+    "initialReleaseYear": 2008,
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "base",
+      "tlad",
+      "tbogt",
+      "complete"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "gta-v": {
+    "initialReleaseYear": 2013,
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "story"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "gta-vi": {
+    "initialReleaseYear": 2026,
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "base"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "rdr2": {
+    "initialReleaseYear": 2018,
+    "developer": "Rockstar Games",
+    "publisher": "Rockstar Games",
+    "editionIds": [
+      "story"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  },
+  "minecraft": {
+    "initialReleaseYear": 2011,
+    "developer": "Mojang Studios",
+    "publisher": "Mojang Studios / Xbox Game Studios",
+    "editionIds": [
+      "java",
+      "bedrock"
+    ],
+    "metadataScope": "Original commercial release year, plus reviewed editions. Minecraft Java official release year; early public builds predate it."
+  }
+}

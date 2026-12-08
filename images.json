@@ -65,6 +65,166 @@
       "coverImageUrl": null,
       "source": "generated_original",
       "rightsStatus": "review_before_release"
+    },
+    "sims-4": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "age-of-empires-ii-de": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "age-of-mythology-retold": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "warcraft-iii": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "starcraft": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "red-dead-redemption": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "undead-nightmare": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "gta-liberty-city-stories": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "gta-vice-city-stories": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "gta-chinatown-wars": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "doom-1993": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "doom-ii": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "skyrim": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "fallout-4": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "sims-2-legacy": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "sims-3": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "saints-row-2": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "saints-row-the-third": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "saints-row-iv": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
+    },
+    "doom-3": {
+      "iconLocal": "assets/games/reference/icon.webp",
+      "coverLocal": "assets/games/reference/cover.webp",
+      "iconUrl": null,
+      "coverImageUrl": null,
+      "source": "original_neutral_art",
+      "rightsStatus": "original_generic_art"
     }
   }
 }

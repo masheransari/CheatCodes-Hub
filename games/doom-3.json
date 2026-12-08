@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "gameId": "doom-3",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "doom-3-toggle-invulnerability",
+      "title": "Toggle invulnerability",
+      "description": "Toggle invulnerability.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom3-ca"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "god",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Alt+tilde to open the console, type the command and press Enter."
+    },
+    {
+      "id": "doom-3-pass-through-level-geometry",
+      "title": "Pass through level geometry",
+      "description": "Pass through level geometry.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom3-ca"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "noclip",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Alt+tilde to open the console, type the command and press Enter."
+    },
+    {
+      "id": "doom-3-make-enemies-ignore-the-player",
+      "title": "Make enemies ignore the player",
+      "description": "Make enemies ignore the player.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-doom3-ca"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "notarget",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "original"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Alt+tilde to open the console, type the command and press Enter."
+    }
+  ]
+}

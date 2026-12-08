@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "gameId": "sims-3",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "sims-3-add-1-000-simoleons",
+      "title": "Add 1,000 Simoleons",
+      "description": "Add 1,000 Simoleons.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims3-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "kaching",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C on Windows, type the code and press Enter."
+    },
+    {
+      "id": "sims-3-add-50-000-simoleons",
+      "title": "Add 50,000 Simoleons",
+      "description": "Add 50,000 Simoleons.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims3-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "motherlode",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C on Windows, type the code and press Enter."
+    },
+    {
+      "id": "sims-3-remove-normal-object-placement-restrictions",
+      "title": "Remove normal object placement restrictions",
+      "description": "Remove normal object placement restrictions.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims3-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "moveobjects on",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C on Windows, type the code and press Enter."
+    },
+    {
+      "id": "sims-3-enable-testing-cheats",
+      "title": "Enable testing cheats",
+      "description": "Enable testing cheats.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims3-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "testingcheatsenabled true",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C on Windows, type the code and press Enter."
+    },
+    {
+      "id": "sims-3-remove-the-price-barrier-when-moving-into-a-lot",
+      "title": "Remove the price barrier when moving into a lot",
+      "description": "Remove the price barrier when moving into a lot.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sims3-pcg"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "command",
+          "value": "freerealestate",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Ctrl+Shift+C on Windows, type the code and press Enter."
+    }
+  ]
+}

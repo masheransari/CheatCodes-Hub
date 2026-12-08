@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "gameId": "saints-row-2",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "saints-row-2-add-cash",
+      "title": "Add cash",
+      "description": "Add cash.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#2274666399",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-restore-health",
+      "title": "Restore health",
+      "description": "Restore health.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#1",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-increase-vehicle-mass",
+      "title": "Increase vehicle mass",
+      "description": "Increase vehicle mass.",
+      "category": "vehicles",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#2",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-enable-infinite-ammunition",
+      "title": "Enable infinite ammunition",
+      "description": "Enable infinite ammunition.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#11",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-enable-invulnerability",
+      "title": "Enable invulnerability",
+      "description": "Enable invulnerability.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#36",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-set-time-to-noon",
+      "title": "Set time to noon",
+      "description": "Set time to noon.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#1200",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-set-time-to-midnight",
+      "title": "Set time to midnight",
+      "description": "Set time to midnight.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#2400",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    },
+    {
+      "id": "saints-row-2-reduce-gravity",
+      "title": "Reduce gravity",
+      "description": "Reduce gravity.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-sr2-supercheats"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "phone_number",
+          "value": "#18",
+          "platformIds": [
+            "pc",
+            "ps3",
+            "xbox-360"
+          ],
+          "editionIds": [
+            "base"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Dial the number with its leading # in the in-game phone, then enable the added entry from Cheats.",
+      "warnings": [
+        "Most activated cheats disable autosave and achievements and can mark the save."
+      ]
+    }
+  ]
+}

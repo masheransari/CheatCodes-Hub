@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "gameId": "gta-liberty-city-stories",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "gta-liberty-city-stories-refill-health",
+      "title": "Refill health",
+      "description": "Refill health.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, R, CROSS, L, R, SQUARE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, R1, CROSS, L1, R1, SQUARE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-refill-armor",
+      "title": "Refill armor",
+      "description": "Refill armor.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, R, CIRCLE, L, R, CROSS, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, R1, CIRCLE, L1, R1, CROSS, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-collect-250-000",
+      "title": "Collect $250,000",
+      "description": "Collect $250,000.",
+      "category": "money",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, R, TRIANGLE, L, R, CIRCLE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, R1, TRIANGLE, L1, R1, CIRCLE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-change-toni-s-appearance",
+      "title": "Change Toni’s appearance",
+      "description": "Change Toni’s appearance.",
+      "category": "visual",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, L, LEFT, L, L, RIGHT, SQUARE, TRIANGLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, L1, LEFT, L1, L1, RIGHT, SQUARE, TRIANGLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-equip-weapon-bundle-one",
+      "title": "Equip weapon bundle one",
+      "description": "Equip weapon bundle one.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, SQUARE, SQUARE, DOWN, LEFT, SQUARE, SQUARE, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, SQUARE, SQUARE, DOWN, LEFT, SQUARE, SQUARE, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-equip-weapon-bundle-two",
+      "title": "Equip weapon bundle two",
+      "description": "Equip weapon bundle two.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, CIRCLE, CIRCLE, DOWN, LEFT, CIRCLE, CIRCLE, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, CIRCLE, CIRCLE, DOWN, LEFT, CIRCLE, CIRCLE, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-equip-weapon-bundle-three",
+      "title": "Equip weapon bundle three",
+      "description": "Equip weapon bundle three.",
+      "category": "weapons",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "UP, CROSS, CROSS, DOWN, LEFT, CROSS, CROSS, RIGHT",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "UP, CROSS, CROSS, DOWN, LEFT, CROSS, CROSS, RIGHT",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-raise-the-wanted-meter",
+      "title": "Raise the wanted meter",
+      "description": "Raise the wanted meter.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, R, SQUARE, L, R, TRIANGLE, L, R",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, R1, SQUARE, L1, R1, TRIANGLE, L1, R1",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-prevent-wanted-stars",
+      "title": "Prevent wanted stars",
+      "description": "Prevent wanted stars.",
+      "category": "wanted",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, L, TRIANGLE, R, R, CROSS, SQUARE, CIRCLE",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, L1, TRIANGLE, R1, R1, CROSS, SQUARE, CIRCLE",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    },
+    {
+      "id": "gta-liberty-city-stories-show-the-media-attention-meter",
+      "title": "Show the media attention meter",
+      "description": "Show the media attention meter.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-lcs-gtaside"
+        ],
+        "evidenceClass": "single_source_reported"
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "L, UP, RIGHT, R, TRIANGLE, SQUARE, DOWN, X",
+          "platformIds": [
+            "psp"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        },
+        {
+          "method": "button_sequence",
+          "value": "L1, UP, RIGHT, R1, TRIANGLE, SQUARE, DOWN, X",
+          "platformIds": [
+            "ps2"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press the sequence during unpaused story gameplay.",
+      "warnings": [
+        "Keep a clean save. Some effects may persist or interfere with missions."
+      ]
+    }
+  ]
+}

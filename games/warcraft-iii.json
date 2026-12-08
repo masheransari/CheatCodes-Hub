@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "gameId": "warcraft-iii",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "research_not_device_tested",
+  "completeness": "partial",
+  "cheats": [
+    {
+      "id": "warcraft-iii-accelerate-construction-and-training",
+      "title": "Accelerate construction and training",
+      "description": "Accelerate construction and training.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "WarpTen",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-speed-up-death-and-decay",
+      "title": "Speed up death and decay",
+      "description": "Speed up death and decay.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IocainePowder",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-enable-invulnerability",
+      "title": "Enable invulnerability",
+      "description": "Enable invulnerability.",
+      "category": "health",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "WhosYourDaddy",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-remove-food-caps",
+      "title": "Remove food caps",
+      "description": "Remove food caps.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "PointBreak",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-give-units-unlimited-mana",
+      "title": "Give units unlimited mana",
+      "description": "Give units unlimited mana.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "ThereIsNoSpoon",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-prevent-defeat",
+      "title": "Prevent defeat",
+      "description": "Prevent defeat.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "StrengthAndHonor",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-lose-the-mission-immediately",
+      "title": "Lose the mission immediately",
+      "description": "Lose the mission immediately.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "SomebodySetUpUsTheBomb",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-win-the-mission-immediately",
+      "title": "Win the mission immediately",
+      "description": "Win the mission immediately.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "AllYourBaseAreBelongToUs",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-enable-research",
+      "title": "Enable research",
+      "description": "Enable research.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "WhoIsJohnGalt",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-apply-research-upgrades",
+      "title": "Apply research upgrades",
+      "description": "Apply research upgrades.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "SharpAndShiny",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-reveal-the-battlefield",
+      "title": "Reveal the battlefield",
+      "description": "Reveal the battlefield.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "IseeDeadPeople",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-remove-tech-tree-requirements",
+      "title": "Remove tech tree requirements",
+      "description": "Remove tech tree requirements.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "Synergy",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-set-the-time-to-dawn",
+      "title": "Set the time to dawn",
+      "description": "Set the time to dawn.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "RiseAndShine",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-set-the-time-to-dusk",
+      "title": "Set the time to dusk",
+      "description": "Set the time to dusk.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "LightsOut",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    },
+    {
+      "id": "warcraft-iii-toggle-clock-progression",
+      "title": "Toggle clock progression",
+      "description": "Toggle clock progression.",
+      "category": "world",
+      "verification": {
+        "status": "single_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "exp-wc-blizzard"
+        ],
+        "evidenceClass": "officially_documented"
+      },
+      "inputs": [
+        {
+          "method": "typed_code",
+          "value": "DayLightSavings",
+          "platformIds": [
+            "pc"
+          ],
+          "editionIds": [
+            "classic"
+          ]
+        }
+      ],
+      "requiresUnlock": false,
+      "onlineOnly": false,
+      "activationInstructions": "Press Enter in a solo mission or custom map, type the code and press Enter again."
+    }
+  ]
+}
