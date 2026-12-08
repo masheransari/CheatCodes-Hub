@@ -231,6 +231,27 @@
       "url": "https://github.com/teekamsuthar/awesome-gta-6",
       "reusePermission": "repo_claims_CC0_verify_per_file",
       "purpose": "factual_input_cross_reference_only"
+    },
+    {
+      "id": "gta6_gamesradar_dec2026",
+      "title": "GamesRadar+ GTA VI Cheats",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+      "reusePermission": "reference_only_no_page_copy",
+      "purpose": "Research corroboration; original descriptions written for CheatCodes Hub"
+    },
+    {
+      "id": "gta6_powerpyx_dec2026",
+      "title": "PowerPyx GTA VI All Cheats",
+      "url": "https://www.powerpyx.com/gta-6-all-cheats",
+      "reusePermission": "reference_only_no_page_copy",
+      "purpose": "Research corroboration; original descriptions written for CheatCodes Hub"
+    },
+    {
+      "id": "gta6_cc0_data_dec2026",
+      "title": "Community CC0 GTA VI dataset",
+      "url": "https://github.com/teekamsuthar/awesome-gta-6",
+      "reusePermission": "repository_claims_CC0_verify_per_file",
+      "purpose": "Research corroboration; original descriptions written for CheatCodes Hub"
     }
   ]
 }

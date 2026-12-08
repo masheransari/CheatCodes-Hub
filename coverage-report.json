@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-23",
+  "generatedAt": "2026-12-08",
   "gameCounts": {
     "gta-iii": 8,
     "gta-vice-city": 8,
     "gta-san-andreas": 11,
     "gta-iv": 7,
     "gta-v": 36,
-    "gta-vi": 20,
+    "gta-vi": 61,
     "rdr2": 4,
     "minecraft": 3
   },
-  "totalEntries": 97,
+  "totalEntries": 138,
   "deviceTestedGtaVI": 0,
-  "reportedGtaVI": 20
+  "reportedGtaVI": 61
 }

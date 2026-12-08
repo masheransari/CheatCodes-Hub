@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "gameId": "gta-vi",
-  "lastReviewed": "2026-11-23",
-  "contentStatus": "reported_inputs_not_device_tested",
-  "completeness": "partial_20_reported_inputs_more_not_published",
+  "lastReviewed": "2026-12-08",
+  "contentStatus": "published_reports_not_device_tested",
+  "completeness": "61_published_inputs_ps5_xbox",
   "cheats": [
     {
       "id": "gta-vi-money-250k",
@@ -12,11 +12,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -33,7 +32,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Complete the main story.",
+      "unlockRequirement": "Finish main story",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -44,11 +43,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -65,7 +63,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Spend $2,500 on alcohol.",
+      "unlockRequirement": "Spend $2,500 on alcohol",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -76,11 +74,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -97,7 +94,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Escape a three-star wanted level 25 times.",
+      "unlockRequirement": "Lose 3-star wanted level 25 times",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -108,11 +105,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -129,7 +125,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Escape a three-star wanted level 50 times.",
+      "unlockRequirement": "Lose 3-star wanted level 50 times",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -140,11 +136,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -161,8 +156,70 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Complete the main story.",
+      "unlockRequirement": "Finish main story",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-no-fall-damage",
+      "title": "No Fall Damage",
+      "description": "Activates the no fall damage effect.",
+      "category": "player",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, UP, UP, UP, UP, UP, UP, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Survive a 40-foot freefall 20 times",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-parachute",
+      "title": "Parachute",
+      "description": "Activates the parachute effect.",
+      "category": "player",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 50 skydives or BASE jumps of 300+ ft",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -172,11 +229,10 @@
       "category": "player",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -193,8 +249,70 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Complete 100 workouts.",
+      "unlockRequirement": "Complete 100 workouts",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-repair-vehicle",
+      "title": "Repair Vehicle",
+      "description": "Activates the repair vehicle effect.",
+      "category": "player",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Win 10 qualifying races",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-unlimited-nitrous",
+      "title": "Unlimited Nitrous",
+      "description": "Activates the unlimited nitrous effect.",
+      "category": "player",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, DOWN, DOWN, RIGHT, DOWN, RIGHT, RIGHT, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 50 stunt jumps",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -204,11 +322,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -225,7 +342,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Shooting-range medal requirement is disputed between sources.",
+      "unlockRequirement": "Earn 25 Bronze-or-better shooting-range medals",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -236,11 +353,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -257,7 +373,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Earn 25 silver-or-better shooting-range medals.",
+      "unlockRequirement": "Earn 25 Silver-or-better shooting-range medals",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -268,11 +384,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -289,8 +404,163 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Earn 25 shooting-range gold medals.",
+      "unlockRequirement": "Earn 25 Gold shooting-range medals",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-all-explosive-weapons",
+      "title": "All Explosive Weapons",
+      "description": "Activates the all explosive weapons effect.",
+      "category": "combat",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Throw 100 grenades",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-incendiary-ammo",
+      "title": "Incendiary Ammo",
+      "description": "Activates the incendiary ammo effect.",
+      "category": "combat",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Burn 100 enemies with fire damage",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-exploding-bottles",
+      "title": "Exploding Bottles",
+      "description": "Activates the exploding bottles effect.",
+      "category": "combat",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, LEFT, LEFT, RIGHT, DOWN, DOWN, UP, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Throw 100 Molotovs",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-explosive-shotgun",
+      "title": "Explosive Shotgun",
+      "description": "Activates the explosive shotgun effect.",
+      "category": "combat",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT, DOWN, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Hit 100 enemies with explosive damage",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-hauners-h-at",
+      "title": "Hauners H-AT",
+      "description": "Activates the hauners h-at effect.",
+      "category": "combat",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "RIGHT, UP, LEFT, UP, RIGHT, UP, LEFT, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Destroy 100 vehicles",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -300,11 +570,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -321,7 +590,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Complete the main story.",
+      "unlockRequirement": "Finish main story",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -332,11 +601,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -353,7 +621,7 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Damage 20 enemies with explosives.",
+      "unlockRequirement": "Hit 20 enemies with explosive damage",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
       "onlineOnly": false
     },
@@ -364,11 +632,10 @@
       "category": "combat",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -385,8 +652,132 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Defeat 25 enemies using a vehicle.",
+      "unlockRequirement": "Kill 25 targets using a vehicle",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-interstate-ambulance",
+      "title": "Interstate Ambulance",
+      "description": "Spawns the Interstate Ambulance vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Discover the vehicle in Progress menu",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-airboat-09",
+      "title": "Airboat 09",
+      "description": "Spawns the Airboat 09 vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 survival challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-bravado-banshee",
+      "title": "Bravado Banshee",
+      "description": "Spawns the Bravado Banshee vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all combat challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-tuff-bmx",
+      "title": "Tuff BMX",
+      "description": "Spawns the Tuff BMX vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 fitness challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -396,11 +787,10 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -417,8 +807,132 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Complete five shopping challenges.",
+      "unlockRequirement": "Complete 5 shopping challenges",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-nagasaki-carbon-rs",
+      "title": "Nagasaki Carbon RS",
+      "description": "Spawns the Nagasaki Carbon RS vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all exploration challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-65-vapid-dominator",
+      "title": "'65 Vapid Dominator",
+      "description": "Spawns the '65 Vapid Dominator vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all fitness challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-progen-emerus",
+      "title": "Progen Emerus",
+      "description": "Spawns the Progen Emerus vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all vehicle challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-inflatable-flamingo",
+      "title": "Inflatable Flamingo",
+      "description": "Spawns the Inflatable Flamingo vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Destroy 50 cocaine flamingos",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -428,11 +942,10 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -449,8 +962,70 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Discover the vehicle in the Progress menu.",
+      "unlockRequirement": "Discover MTL Pumper in Progress menu",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-vapid-stanier-g2-taxi",
+      "title": "Vapid Stanier G2 Taxi",
+      "description": "Spawns the Vapid Stanier G2 Taxi vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, RIGHT, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 sports challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-hauners-p-996-lazer",
+      "title": "Hauners P-996 Lazer",
+      "description": "Spawns the Hauners P-996 Lazer vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -460,11 +1035,10 @@
       "category": "vehicles",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -481,8 +1055,319 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Discover the vehicle in the Progress menu.",
+      "unlockRequirement": "Discover Bulldozer in Progress menu",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-lapwing-mallard",
+      "title": "Lapwing Mallard",
+      "description": "Spawns the Lapwing Mallard vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 vehicle challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-brimstone-golfer",
+      "title": "Brimstone Golfer",
+      "description": "Spawns the Brimstone Golfer vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all sports challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-hauners-rhino-tank",
+      "title": "Hauners Rhino Tank",
+      "description": "Spawns the Hauners Rhino Tank vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "reported_with_source_conflict_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, LEFT, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all survival challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false,
+      "researchConflict": "PowerPyx prints a conflicting sequence; GamesRadar+ uses the sequence provided here."
+    },
+    {
+      "id": "gta-vi-maibatsu-sanchez",
+      "title": "Maibatsu Sanchez",
+      "description": "Spawns the Maibatsu Sanchez vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, RIGHT, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 criminal challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-nagasaki-sea-sparrow",
+      "title": "Nagasaki Sea Sparrow",
+      "description": "Spawns the Nagasaki Sea Sparrow vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, UP, UP, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 exploration challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-speeder-700-gt",
+      "title": "Speeder 700 GT",
+      "description": "Spawns the Speeder 700 GT vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, DOWN, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 5 combat challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-truffade-thrax",
+      "title": "Truffade Thrax",
+      "description": "Spawns the Truffade Thrax vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, RIGHT, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all shopping challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-western-zombie-bobber",
+      "title": "Western Zombie Bobber",
+      "description": "Spawns the Western Zombie Bobber vehicle.",
+      "category": "vehicles",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "LEFT, UP, RIGHT, DOWN, LEFT, LEFT, UP, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete all criminal challenges",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-move-time-forward",
+      "title": "Move Time Forward",
+      "description": "Activates the move time forward effect.",
+      "category": "environment",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, RIGHT, UP, DOWN, RIGHT, UP, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Find 10 collectible watches",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-pause-time-of-day",
+      "title": "Pause Time of Day",
+      "description": "Activates the pause time of day effect.",
+      "category": "environment",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, RIGHT, UP, DOWN, RIGHT, UP, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Find 20 collectible watches",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -491,12 +1376,11 @@
       "description": "Switches to another weather condition.",
       "category": "weather",
       "verification": {
-        "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "status": "reported_with_source_conflict_not_device_tested",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -513,28 +1397,28 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Unlock requirement disputed: story completion or full-map discovery.",
+      "unlockRequirement": "Requirement disputed: reveal entire map OR finish the story",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "researchConflict": "Sources disagree about unlock requirement: map reveal or story completion."
     },
     {
-      "id": "gta-vi-cataclysm",
-      "title": "Cataclysm",
-      "description": "Applies a smoky scene filter.",
-      "category": "visual",
+      "id": "gta-vi-golden-hour",
+      "title": "Golden Hour",
+      "description": "Activates the golden hour effect.",
+      "category": "filters",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
         {
           "method": "button_sequence",
-          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, RIGHT",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, UP",
           "platformIds": [
             "ps5",
             "xbox-series"
@@ -545,28 +1429,27 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Discover Martha’s Vamos in the Progress menu.",
-      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "unlockRequirement": "Spend 4 hours holding hands",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
-      "id": "gta-vi-dollhouse",
-      "title": "Dollhouse",
-      "description": "Applies a saturated narrow-frame visual effect.",
-      "category": "visual",
+      "id": "gta-vi-powdered-sugar",
+      "title": "Powdered Sugar",
+      "description": "Activates the powdered sugar effect.",
+      "category": "filters",
       "verification": {
         "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
         {
           "method": "button_sequence",
-          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, RIGHT",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, RIGHT",
           "platformIds": [
             "ps5",
             "xbox-series"
@@ -577,40 +1460,8 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Spend eight hours with your partner.",
-      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
-      "onlineOnly": false
-    },
-    {
-      "id": "gta-vi-faded-glory",
-      "title": "Faded Glory",
-      "description": "Applies a vintage color-television visual effect.",
-      "category": "visual",
-      "verification": {
-        "status": "multi_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
-        "sourceIds": [
-          "gta6_heistintel_ps",
-          "gta6_vicecitytracker",
-          "gta6_heistintel_xbox"
-        ]
-      },
-      "inputs": [
-        {
-          "method": "button_sequence",
-          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, RIGHT",
-          "platformIds": [
-            "ps5",
-            "xbox-series"
-          ],
-          "editionIds": [
-            "story"
-          ]
-        }
-      ],
-      "requiresUnlock": true,
-      "unlockRequirement": "Rob 50 stores with your partner.",
-      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "unlockRequirement": "Scan all space debris with WAiNK",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     },
     {
@@ -619,10 +1470,11 @@
       "description": "Applies a pinhole-camera visual effect.",
       "category": "visual",
       "verification": {
-        "status": "single_source_not_device_tested",
-        "lastReviewed": "2026-11-23",
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
         "sourceIds": [
-          "gta6_vicecitytracker"
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
         ]
       },
       "inputs": [
@@ -639,8 +1491,411 @@
         }
       ],
       "requiresUnlock": true,
-      "unlockRequirement": "Clear 25 gang operations with your partner.",
+      "unlockRequirement": "Clear 25 gang operations with partner",
       "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-neon-jungle",
+      "title": "Neon Jungle",
+      "description": "Activates the neon jungle effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, UP, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Discover all 16 Girlypop vehicles",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-yesteryear",
+      "title": "Yesteryear",
+      "description": "Activates the yesteryear effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Discover the Ridgway",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-cataclysm",
+      "title": "Cataclysm",
+      "description": "Applies a smoky scene filter.",
+      "category": "visual",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Discover Martha's Vamos",
+      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-videotape",
+      "title": "Videotape",
+      "description": "Activates the videotape effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 50 partner activities",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-dark-mirror",
+      "title": "Dark Mirror",
+      "description": "Activates the dark mirror effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, RIGHT, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Earn $500,000 selling vehicles",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-migraine",
+      "title": "Migraine",
+      "description": "Activates the migraine effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Survive 6 minutes at 6-star wanted level",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-dollhouse",
+      "title": "Dollhouse",
+      "description": "Applies a saturated narrow-frame visual effect.",
+      "category": "visual",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Spend 8 hours with partner",
+      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-bubblegum",
+      "title": "Bubblegum",
+      "description": "Activates the bubblegum effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Find all 24 Vice City Flamingos cards",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-fast-forward",
+      "title": "Fast Forward",
+      "description": "Activates the fast forward effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, DOWN, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Complete 50 meditations",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-fisheye",
+      "title": "Fisheye",
+      "description": "Activates the fisheye effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, UP",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Catch 100 fish",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-faded-glory",
+      "title": "Faded Glory",
+      "description": "Applies a vintage color-television visual effect.",
+      "category": "visual",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, RIGHT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Rob 50 stores with partner",
+      "activationInstructions": "To enter: complete the story and the cheat-specific unlock condition; open the in-game phone with D-pad Up, use L1/R1 on PS5 or LB/RB on Xbox Series X|S, then enter the directional sequence. Published guides differ on shoulder-button timing.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-pixel-art",
+      "title": "Pixel Art",
+      "description": "Activates the pixel art effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, DOWN",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Earn $250,000 selling collectibles",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
+      "onlineOnly": false
+    },
+    {
+      "id": "gta-vi-hellscape",
+      "title": "Hellscape",
+      "description": "Activates the hellscape effect.",
+      "category": "filters",
+      "verification": {
+        "status": "multi_source_not_device_tested",
+        "lastReviewed": "2026-12-08",
+        "sourceIds": [
+          "gta6_gamesradar_dec2026",
+          "gta6_powerpyx_dec2026"
+        ]
+      },
+      "inputs": [
+        {
+          "method": "button_sequence",
+          "value": "DOWN, DOWN, UP, RIGHT, RIGHT, UP, LEFT, LEFT, LEFT, LEFT",
+          "platformIds": [
+            "ps5",
+            "xbox-series"
+          ],
+          "editionIds": [
+            "story"
+          ]
+        }
+      ],
+      "requiresUnlock": true,
+      "unlockRequirement": "Steal 100 police vehicles",
+      "activationInstructions": "Story mode only. Complete the story and the cheat unlock task. Open phone with D-pad Up, hold L1+R1 (PS5) or LB+RB (Xbox Series), then enter the D-pad sequence.",
       "onlineOnly": false
     }
   ]

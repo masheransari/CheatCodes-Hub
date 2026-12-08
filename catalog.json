@@ -158,12 +158,12 @@
         "base"
       ],
       "dataFile": "games/gta-vi.json",
-      "dataStatus": "reported_not_device_tested",
+      "dataStatus": "research_only_reported_codes_not_device_tested",
       "localIconAsset": "assets/games/gta-vi/icon.webp",
       "localCoverAsset": "assets/games/gta-vi/cover.webp",
       "imageAttribution": "Original generated illustration; not official game artwork",
-      "cheatCoverage": "20_published_sequences_not_tested;_more_unpublished",
-      "displayCheatCount": 20,
+      "cheatCoverage": "61 published PS5/Xbox inputs; none device-tested; no native PC version",
+      "displayCheatCount": 61,
       "platformDisplayPolicy": "show_only_if_inputs_exist"
     },
     {
