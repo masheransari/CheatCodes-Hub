@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.11.22.handoff1",
+  "dataVersion": "2026.11.23.gta6-reported1",
   "catalogPath": "catalog.json",
   "sourcesPath": "sources.json",
   "gameFiles": {
@@ -14,47 +14,47 @@
     "minecraft": "games/minecraft.json"
   },
   "updateStrategy": "cache_first_background_revalidate",
-  "contentStatus": "partial_research_sample_not_release_ready",
+  "contentStatus": "research_only_reported_codes_not_device_tested",
   "files": {
     "catalog.json": {
-      "sha256": "e2ffb7b4b68571491f6cb5b9409db8eb9aeb9460907fade912f62ee2e6d666e8",
-      "bytes": 7566
+      "sha256": "66f2cf37dfa3c9ae471fcc51fd7e9eb35c767e427afddc4c8f2a566f9f3942cb",
+      "bytes": 7699
     },
     "sources.json": {
-      "sha256": "bf41e972bdec2d6c67114e3b04c1d62d54c1398ef6b8d681dc837a538791d8cb",
-      "bytes": 4204
+      "sha256": "fd9b5b364ac5865e53fc76c61364ab0cf76b5ceea81fb39b75f3cda6e56fb461",
+      "bytes": 8151
     },
     "games/rdr2.json": {
-      "sha256": "e569fd65d4e19db25f9480d634b36ae0e434c9add57834c033f97388719677fe",
-      "bytes": 2935
+      "sha256": "bf346b76bf73edb0644697b8c41da22e2daa6bc3fc65e79dd47191933a8fd4b8",
+      "bytes": 2936
     },
     "games/gta-v.json": {
-      "sha256": "d4a2f634bec45a5a35a46da18341113d44f61781cf93182df6f9bac5c89aa27c",
-      "bytes": 6884
+      "sha256": "ffeec119f8a19185d345547d7eb81d6ebe57708d018d203796edb04d63057db0",
+      "bytes": 53173
     },
     "games/minecraft.json": {
-      "sha256": "ce4710a8172ebd5144b471b003570455deb2bdc7d69e3a27f9227ec18892d245",
-      "bytes": 2086
+      "sha256": "847bac0987fb3d3e395ad4c10c434ced5903cb70c731213b04e3b2fda8521361",
+      "bytes": 2087
     },
     "games/gta-vice-city.json": {
-      "sha256": "244ebda0c3dda7e5c9d6e0b2aca2aaab29fefee2600da3602125d6d80ace6f60",
-      "bytes": 5360
+      "sha256": "c7ddfa0dedb726ef432663914bc5a3fa11ae65eef7865fb77a165bf38b79dacc",
+      "bytes": 7887
     },
     "games/gta-iv.json": {
-      "sha256": "4c49f28e457483b6572d598c0be1c1eca0f636b7ceb93257800cea91d6f4a7d9",
-      "bytes": 2254
+      "sha256": "ab926141f0fe2baa2d751c213b853e3dea462ad25264531fec007ac0640029b2",
+      "bytes": 5074
     },
     "games/gta-vi.json": {
-      "sha256": "dbc94dafdfb79ff8a43f496cefbd38c7cb94234fea08c071345e5ea37921a048",
-      "bytes": 163
+      "sha256": "33b60af4fe81022f71b8fe4eb02a72324060436ab846dfd7ede5ba3a88dc79e1",
+      "bytes": 22664
     },
     "games/gta-san-andreas.json": {
-      "sha256": "370bb8c67498ac2287b7067eadeb055219ccb4319011a341ff7b534e56fc961c",
-      "bytes": 7346
+      "sha256": "f43013e2785abfc7752afa024138e01e344a101d9b07395c408d6ea4d65bec1e",
+      "bytes": 8346
     },
     "games/gta-iii.json": {
-      "sha256": "0ca8fa7e0462f0998a86a2dd19057bc2965c91470425767a000ea0f0167710f9",
-      "bytes": 5364
+      "sha256": "692d3c54786c18cd0d55f680cb40ce92fee5bb2be98e1d98edaaaeb8aebb6a42",
+      "bytes": 7578
     }
   }
 }

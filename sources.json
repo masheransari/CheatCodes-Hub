@@ -126,6 +126,111 @@
       "url": "https://github.com/haithamaouati/GTAsa",
       "reusePermission": "not_verified",
       "purpose": "reference_only"
+    },
+    {
+      "id": "gta5_gamesradar",
+      "title": "GamesRadar GTA 5 platform cheats",
+      "url": "https://www.gamesradar.com/gta-5-cheats/",
+      "reusePermission": "not_verified",
+      "purpose": "fact_cross_reference_only"
+    },
+    {
+      "id": "gta5_ps",
+      "title": "GTABase GTA 5 PlayStation",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/gta-5-cheats-ps5-ps4-ps3-cheat-codes",
+      "reusePermission": "not_verified",
+      "purpose": "fact_cross_reference_only"
+    },
+    {
+      "id": "gta5_xbox",
+      "title": "GTABase GTA 5 Xbox",
+      "url": "https://www.gtabase.com/grand-theft-auto-v/gta-5-cheats-xbox-one-series-xs-360-cheat-codes",
+      "reusePermission": "not_verified",
+      "purpose": "fact_cross_reference_only"
+    },
+    {
+      "id": "gta4_gamesradar",
+      "title": "GamesRadar GTA IV cheats",
+      "url": "https://www.gamesradar.com/games/action/gta-4-cheats-codes/",
+      "reusePermission": "not_verified",
+      "purpose": "fact_cross_reference_only"
+    },
+    {
+      "id": "gta3_rockstar",
+      "title": "Rockstar Games: GTA III game tips",
+      "url": "https://support.rockstargames.com/articles/amrO8u2KVt6HQxxChPzT0/game-tips-for-grand-theft-auto-3",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "gta3_ps_vandal",
+      "title": "Vandal GTA III PS2 codes",
+      "url": "https://vandal.elespanol.com/en/grand-theft-auto-3/grand-theft-auto-3-ps2-cheats.html",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "vc_ps_gtaplace",
+      "title": "The GTA Place Vice City PS2 cheats",
+      "url": "https://thegtaplace.com/vicecity/ps2-cheats/",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "vc_ps_vandal",
+      "title": "Vandal Vice City PS2",
+      "url": "https://vandal.elespanol.com/en/grand-theft-auto-vice-city/grand-theft-auto-vice-city-ps2-cheats.html",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "sa_ps_gtamaster",
+      "title": "GTA Master San Andreas",
+      "url": "https://gtamaster.com/san-andreas/100-percent-walkthrough/cheats/",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "sa_ps_vandal",
+      "title": "Vandal San Andreas PS2",
+      "url": "https://vandal.elespanol.com/en/grand-theft-auto-san-andreas/grand-theft-auto-san-andreas-ps2-cheats.html",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_reference"
+    },
+    {
+      "id": "gta6_heistintel_ps",
+      "title": "HeistIntel — GTA VI PS5 cheat reference",
+      "url": "https://heistintel.com/gta-6/cheats/ps5/",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_cross_reference_only"
+    },
+    {
+      "id": "gta6_heistintel_xbox",
+      "title": "HeistIntel — GTA VI Xbox reference",
+      "url": "https://heistintel.com/gta-6/cheats/xbox/",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_cross_reference_only"
+    },
+    {
+      "id": "gta6_vicecitytracker",
+      "title": "Vice City Tracker — GTA VI cheat research",
+      "url": "https://www.vicecitytracker.com/cheats",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_cross_reference_only"
+    },
+    {
+      "id": "gta6_rankeno",
+      "title": "Rankeno — GTA VI cheat research",
+      "url": "https://rankeno.com/gta-6/cheats",
+      "reusePermission": "not_verified",
+      "purpose": "factual_input_cross_reference_only"
+    },
+    {
+      "id": "gta6_cc0_github",
+      "title": "Awesome GTA 6 public domain dataset (not imported)",
+      "url": "https://github.com/teekamsuthar/awesome-gta-6",
+      "reusePermission": "repo_claims_CC0_verify_per_file",
+      "purpose": "factual_input_cross_reference_only"
     }
   ]
 }
